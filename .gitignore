@@ -1,8 +1,1 @@
-```
-# Executables
-find_max
-
-# Temporary files
-*.tmp
-*.txt
-```
+Nothing should be ignored in this case, as the added files are source code files (.py) without any build artifacts, dependencies, or temporary files in the changes.
