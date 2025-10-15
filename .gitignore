@@ -1,4 +1,36 @@
 ```
-# GraphQL schema files
-schema.graphql
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+
+# Dependencies
+lib/
+libs/
+jars/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build directories
+target/
+build/
+dist/
+
+# Package managers
+node_modules/
+.gradle/
 ```
