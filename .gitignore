@@ -1,0 +1,9 @@
+```
+# Environment files
+.env
+.env.local
+.env.*
+
+# Configuration files with sensitive data
+server_config_*.json
+```
