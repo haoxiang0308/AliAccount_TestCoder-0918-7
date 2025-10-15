@@ -1,1 +1,4 @@
-(server_20251015.js is a source file, not a build artifact or dependency, so no .gitignore rules needed)
+```
+# GraphQL schema files
+schema.graphql
+```
