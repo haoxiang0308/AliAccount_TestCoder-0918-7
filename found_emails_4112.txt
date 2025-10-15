@@ -1,0 +1,4 @@
+Found email addresses:
+- support@example.com
+- john.doe@company.org
+- feedback@website.net
