@@ -1,4 +1,1 @@
-```
-*.tmp
-*.hcl
-```
+Nothing should be ignored since only a Ruby source file (.rb) was added, which is a source code file that should be tracked in version control.
