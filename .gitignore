@@ -1,12 +1,19 @@
 ```
-# Swap result files
-swap_result_*.txt
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-# Temporary files
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-*.swo
 
-# Logs
-*.log
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
