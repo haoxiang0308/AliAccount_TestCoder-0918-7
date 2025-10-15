@@ -1,13 +1,1 @@
-```
-# Temporary shell scripts
-*.sh~
-
-# Logs and temp files
-*.tmp
-*.log
-
-# Backup files
-*~
-*.bak
-*.backup
-```
+(random_closure_1760546971561879518.groovy is a source code file, not a build artifact, dependency, or temp file, so it should not be ignored)
