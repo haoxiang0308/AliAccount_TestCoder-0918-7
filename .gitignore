@@ -1,53 +1,38 @@
 ```
-# Temporary files
-*.tmp
+# TypeScript/JavaScript build artifacts
+*.js
+*.tsbuildinfo
+dist/
+build/
+out/
+lib/
 
-# Logs
-*.log
+# Dependencies
+node_modules/
 
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
+# Environment
+.env
+.env.local
+*.env.*
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Compiled files
-*.pyc
-*.class
-*.o
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
+# Logs
+*.log
 
 # Coverage
 coverage/
 htmlcov/
-.coverage
+*.coverage
+
+# Temporary files
+*.tmp
+Thumbs.db
+.DS_Store
 
 # Compressed files
 *.zip
