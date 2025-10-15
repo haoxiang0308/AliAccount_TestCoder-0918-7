@@ -1,9 +1,43 @@
 ```
-# Environment files
+# Julia specific
+*.ji
+*.jl.cov
+*.jl.mem
+.julia/
+.JuliaFormatter.toml
+
+# Dependencies
+.julia/
+deps/
+test/
+
+# Build artifacts
+build/
+dist/
+*.so
+*.dylib
+*.dll
+
+# Environment
 .env
 .env.local
 *.env.*
 
-# User data files
-user_data_*.json
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# System
+.DS_Store
+Thumbs.db
 ```
