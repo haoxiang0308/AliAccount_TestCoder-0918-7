@@ -1,45 +1,8 @@
+```toml
+# Configuration file
+app_config.toml
 ```
-# Kubernetes/Docker related
-*.yaml
-*.yml
 
-# Temporary/backup files
-*.tmp
-*~
+Wait, I need to reconsider. The file `app_config.toml` is a source/config file that was added, not a build artifact or temporary file. According to rule #7, I should not ignore source code or config files unless they are clearly generated or sensitive. Since there's no indication this is generated or sensitive, it should not be ignored.
 
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Build artifacts and dependencies (if any)
-dist/
-build/
-target/
-node_modules/
-.venv/
-venv/
-__pycache__/
-*.pyc
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-```
+(empty — output nothing)
