@@ -1,9 +1,25 @@
 ```
-# Environment files
-.env
-.env.local
-.env.*
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-# Configuration files with sensitive data
-server_config_*.json
+# Assembly-specific
+*.lst
+*.map
+*.bin
+*.hex
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
