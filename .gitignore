@@ -1,29 +1,5 @@
 ```
-# Compiled and build artifacts
-*.mex*
-*.o
-*.obj
-*.out
-
-# Dependencies
-*.m
-sine_wave_plot.m
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# Generated from file changes
+*.thrift~
+*.thrift.bak
 ```
