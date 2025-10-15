@@ -1,1 +1,47 @@
-(random_closure_1760546971561879518.groovy is a source code file, not a build artifact, dependency, or temp file, so it should not be ignored)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.bin
+*.hex
+
+# Dependencies
+*.lib
+*.a
+*.so
+*.dll
+*.dylib
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+*.bak
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Simulation/EDA tools
+*.vcd
+*.fst
+*.ghw
+*.vvp
+iverilog/
+modelsim/
+questa/
+vivado/
+*.pb
+
+# Build directories
+build/
+dist/
+target/
+```
