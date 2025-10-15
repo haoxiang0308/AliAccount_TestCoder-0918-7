@@ -1,12 +1,27 @@
 ```
-# Swap result files
-swap_result_*.txt
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Tests
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
+
+# Environment
+.venv/
+venv/
+env/
+.ENV
+
+# Logs
+*.log
 
 # Temporary files
 *.tmp
 *.swp
-*.swo
-
-# Logs
-*.log
+*~
 ```
