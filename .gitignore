@@ -1,10 +1,37 @@
 ```
-# Dependency directories
-zig-linux-x86_64-0.13.0/
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Temporary and hidden files
-.fuse_hidden*
+# Dependencies
+target/
+**/target/
 
-# Archives
-*.tar.xz
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Rust-specific
+Cargo.lock
+**/Cargo.lock
 ```
