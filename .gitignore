@@ -1,15 +1,53 @@
 ```
-# Elixir compiled files
-*.beam
-
-# Temporary compilation files
-*.ex~
-*.exs~
-
-# Build artifacts
-_build/
-ebin/
+# Compiled and build artifacts
+*.mex*
+*.o
+*.obj
+*.dll
+*.so
+*.a
+*.lib
+*.dylib
+*.exe
 
 # Dependencies
-deps/
+*.mat
+*.fig
+*.log
+
+# MATLAB specific
+*.slx
+*.mdl
+*.mexw64
+*.mexw32
+*.mexa64
+*.mexmaci64
+*.mexmaca64
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swo
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+*.coverage
+
+# Build directories
+build/
+dist/
+target/
 ```
