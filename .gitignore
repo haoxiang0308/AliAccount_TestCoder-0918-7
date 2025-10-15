@@ -1,5 +1,4 @@
-(red-background-styles.css is a source file, so no .gitignore rules needed)
-
-```gitignore
-
+```
+# Ansible artifacts
+.retry
 ```
