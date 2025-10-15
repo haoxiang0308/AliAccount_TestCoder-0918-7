@@ -1,37 +1,28 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+*.fsx~
+*.fsx.bak
+*.fsi
+*.fsi~
 
 # Dependencies
-target/
-**/target/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+.paket/
+packages/
+bin/
+obj/
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
 
 # Environment
 .env
 .env.local
 *.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Rust-specific
-Cargo.lock
-**/Cargo.lock
 ```
