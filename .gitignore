@@ -1,1 +1,4 @@
-(service-config.yaml is a config file, so it should not be ignored)
+```
+# Kubernetes config
+k8s-service-random.yaml
+```
