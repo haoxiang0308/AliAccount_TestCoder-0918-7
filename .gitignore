@@ -1,1 +1,8 @@
-(random_view_284739.py is a source file, and there are no build artifacts, dependencies, or temp files in the changes)
+```
+# Executables
+find_max
+
+# Temporary files
+*.tmp
+*.txt
+```
