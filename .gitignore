@@ -1,36 +1,35 @@
 ```
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+# Lua-specific ignores
+*.luac
+?.lua
 
-# Images
-*.jpg
-*.jpeg
-*.png
-*.gif
-*.bmp
-*.webm
+# Dependencies
+?.lua/
+
+# Backup files
+*~
+*.bak
+*.swp
 
 # Environment
-.venv/
-venv/
-env/
+.env
+.env.local
+*.env.*
 
 # Logs
 *.log
 
-# Temp files
+# Temporary files
 *.tmp
+*.temp
+
+# Editor/IDE
+.vscode/
+.idea/
 *.swp
 *.swo
 
-# OS
+# OS generated files
 .DS_Store
 Thumbs.db
-
-# Editors
-.vscode/
-.idea/
 ```
