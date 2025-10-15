@@ -1,0 +1,3 @@
+support@example.com
+sales@company.org
+newsletter@sub.domain.co.uk
