@@ -1,29 +1,10 @@
 ```
-# Compiled and build artifacts
-*.mex*
-*.o
-*.obj
-*.out
+# Dependency directories
+zig-linux-x86_64-0.13.0/
 
-# Dependencies
-*.m
-sine_wave_plot.m
+# Temporary and hidden files
+.fuse_hidden*
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# Archives
+*.tar.xz
 ```
