@@ -1,14 +1,12 @@
 ```
-# VBA/Excel related
-*.tmp
-*.log
+# Swap result files
+swap_result_*.txt
 
-# Editor/IDE files
+# Temporary files
+*.tmp
 *.swp
 *.swo
-*.tmp
 
-# System files
-.DS_Store
-Thumbs.db
+# Logs
+*.log
 ```
