@@ -1,1 +1,15 @@
-Nothing should be ignored since only a Vue source file was added without any build artifacts, dependencies, or temporary files.
+```
+# Elixir compiled files
+*.beam
+
+# Temporary compilation files
+*.ex~
+*.exs~
+
+# Build artifacts
+_build/
+ebin/
+
+# Dependencies
+deps/
+```
