@@ -1,12 +1,36 @@
 ```
-# VBA/Excel related
+# Compiled files
+*.pp
+
+# Temporary files
 *.tmp
+*.temp
+
+# Logs
 *.log
 
-# Editor/IDE files
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 *.swp
 *.swo
-*.tmp
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
 
 # System files
 .DS_Store
