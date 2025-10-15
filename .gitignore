@@ -1,28 +1,3 @@
-```
-# Compiled and build artifacts
-*.fsx~
-*.fsx.bak
-*.fsi
-*.fsi~
+(date-format.pipe.ts is a source file, and there are no build artifacts, dependencies, or temp files in the changes)
 
-# Dependencies
-.paket/
-packages/
-bin/
-obj/
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Environment
-.env
-.env.local
-*.env.*
-```
+(empty — output nothing)
