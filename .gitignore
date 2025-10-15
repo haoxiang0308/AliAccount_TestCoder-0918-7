@@ -1,10 +1,9 @@
 ```
 # Compiled and build artifacts
+*.class
 *.pyc
-__pycache__/
 *.o
 *.obj
-*.class
 *.exe
 *.dll
 *.so
@@ -15,40 +14,34 @@ __pycache__/
 node_modules/
 venv/
 .venv/
-.env
-.env.local
-.env.*
+__pycache__/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
 
-# Build directories
-dist/
-build/
-target/
-.gradle/
-
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
-.eggs/
-
-# Coverage reports
+# Coverage
 coverage/
 htmlcov/
 .coverage
@@ -76,46 +69,4 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# Flutter specific
-.dart_tool/
-.flutter-plugins
-.flutter-plugins-dependencies
-.ios/
-android/
-build/
-ios/
-lib/main.dart.dill
-lib/*.g.dart
-test/*.g.dart
-integration_test/*.g.dart
-*.iws
-*.lock
-*.tmp
-*.bak
-*.swp
-*~
-.DS_Store
-/.dart_tool
-/.flutter-plugins
-/.flutter-plugins-dependencies
-/ios/Flutter/.last_build_id
-/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
-/ios/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme
-/ios/Pods
-/ios/.symlinks
-/ios/Flutter/ephemeral
-/ios/build
-/ios/Podfile.lock
-/android/.gradle
-/android/local.properties
-/android/app/build
-/android/app/intermediates
-/android/app/src/main/kotlin/**/*.kt
-/android/gradle.properties
-/android/gradlew
-/android/gradlew.bat
-/android/build.gradle
-/android/gradle
-/pubspec.lock
 ```
