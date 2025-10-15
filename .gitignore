@@ -1,1 +1,12 @@
-Nothing to ignore - the added file 'check_even.ml' is a source code file (.ml extension indicates OCaml source code) and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Script files
+*.sh
+
+# Temporary and generated files
+*.tmp
+*.swp
+*.swo
+
+# Logs
+*.log
+```
