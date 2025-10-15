@@ -1,36 +1,37 @@
 ```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
+# Elixir/Erlang compiled files
+*.beam
+*.ez
+*.plt
+*.dump
+
+# Elixir build artifacts
+ebin/
+_build/
+cover/
 
 # Dependencies
-lib/
-libs/
-jars/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+deps/
+mix.lock
 
 # Environment
 .env
 .env.local
 .env.*
 
-# Editors
+# Editor/IDE
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Build directories
-target/
-build/
-dist/
+# System files
+.DS_Store
+Thumbs.db
 
-# Package managers
-node_modules/
-.gradle/
+# Logs
+*.log
+
+# Temporary files
+*.tmp
 ```
