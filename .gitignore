@@ -1,43 +1,8 @@
 ```
-# Compiled and build artifacts
-*.mex*
-*.o
-*.obj
-*.dll
-*.so
-*.a
-*.lib
-*.dylib
-*.exe
-
-# Dependencies
-octave-workspace/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# MATLAB/Octave specific
-*.mat
-*.fig
-*.m~
-*~
-```
-
-Wait, looking at the file changes again - only `.m` files (MATLAB/Octave source files) are being added, no build artifacts, dependencies, or temp files. These are source code files that should be tracked.
-
-```
-
+# R-specific ignores
+*.rds
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
 ```
