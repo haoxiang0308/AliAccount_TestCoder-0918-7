@@ -1,5 +1,1 @@
-(nodejs-deployment.yaml is a configuration file, not a build artifact, dependency, or temp file - so no ignores needed)
-
-```text
-
-```
+Nothing to output - the changes contain only a Scala source file (.scala) which should not be ignored.
