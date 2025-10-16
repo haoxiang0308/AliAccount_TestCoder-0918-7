@@ -1,29 +1,37 @@
 ```
 # Compiled and build artifacts
-*.mex*
-*.o
-*.obj
-*.out
+*.class
+*.jar
+*.war
+*.ear
+*.groovy.class
 
 # Dependencies
-*.m
-sine_wave_plot.m
+.gradle/
+build/
+target/
 
 # Logs and temp files
 *.log
 *.tmp
+
+# Editors
+.vscode/
+.idea/
 *.swp
+*.swo
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
-# OS generated files
+# System
 .DS_Store
 Thumbs.db
 ```
