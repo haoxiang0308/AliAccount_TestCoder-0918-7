@@ -1,5 +1,4 @@
 ```
-# Configuration files
-*.toml
-!app_config_*.toml
+# Compiled and build artifacts
+*.fs
 ```
