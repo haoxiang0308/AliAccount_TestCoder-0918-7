@@ -1,3 +1,30 @@
-(focus-input-directive.vue is a source file, so no ignores needed)
+```
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
 
-(empty — output nothing)
+# Dependencies
+lib/
+target/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+__pycache__/
+
+# System files
+.DS_Store
+Thumbs.db
+```
