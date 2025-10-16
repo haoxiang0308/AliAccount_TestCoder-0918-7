@@ -1,11 +1,33 @@
 ```
 # Compiled and build artifacts
-*.cr
+*.m
+*.pyc
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+.venv/
+venv/
+__pycache__/
+node_modules/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
@@ -16,68 +38,32 @@
 .vscode/
 .idea/
 
-# Dependencies
-.julia/
-zig*/
-target/
-.gradle/
+# System files
+.DS_Store
+Thumbs.db
 
-# Python specific
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
+# Coverage
+coverage/
+htmlcov/
 .coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-.git/
-.mypy_cache/
-.pytest_cache/
-.hypothesis/
 
-# Node.js specific
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-node_modules/
-dist/
-build/
-*.min.js
-*.min.css
-
-# Ruby specific
-*.gem
-*.rbc
-.bundle/
-.coverage/
-api/coverage/
-test/tmp/
-test/version_tmp/
-tmp/
-*.gem
-*.rbc
-.bundle
-.config
-.yardoc
-_yardoc
-doc/
-.rdoc
-.rspec
-Guardfile
-Rakefile
-README.md
-Gemfile
-Gemfile.lock
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
 ```
