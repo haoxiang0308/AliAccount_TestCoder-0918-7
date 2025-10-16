@@ -1,33 +1,43 @@
 ```
-# Perl-specific
-*.pl~
+# Jenkins artifacts
+*.jpi
+*.hpi
+*.war
+**/target/
+**/build/
 
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Dependencies
-lib/
-blib/
-
-# Logs and temp files
+# Logs
 *.log
-*.tmp
-*.swp
+**/logs/
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
+# Dependencies
+node_modules/
+**/node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+**/.gradle/
+**/target/
+
+# Editor/IDE
 .vscode/
 .idea/
 *.swp
 *.swo
+*.tmp
 
-# System files
+# OS
 .DS_Store
 Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 ```
