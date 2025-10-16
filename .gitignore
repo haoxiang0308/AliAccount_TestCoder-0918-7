@@ -1,27 +1,64 @@
 ```
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+# Compiled and binary files
+*.o
+*.obj
+*.out
+*.ali
 
-# Tests
-.pytest_cache/
-.coverage
-coverage/
-htmlcov/
+# Dependencies and build artifacts
+lib/
+obj/
+build/
+dist/
+target/
 
-# Environment
-.venv/
-venv/
-env/
-.ENV
+# Environment and config
+.env
+.env.local
+*.env.*
+
+# Editors and IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 
 # Logs
 *.log
 
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python specific (if applicable)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# MyPy cache
+.mypy_cache/
+
+# Pytest cache
+.pytest_cache/
+
+# Gradle
+.gradle/
+
 # Temporary files
 *.tmp
-*.swp
 *~
+```
+
+Wait, I need to reconsider this. The input shows only Ada source files (.adb, .ads) were added, with no build artifacts or temporary files. According to rule #6, if the change list contains only source files and no build artifacts, dependencies, or temp files, I should output an empty .gitignore.
+
+```
+
 ```
