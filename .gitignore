@@ -1,13 +1,12 @@
 ```
 # Compiled and build artifacts
-*.mex*
-*.o
-*.obj
-*.out
+*.pyc
+__pycache__/
 
 # Dependencies
-*.m
-sine_wave_plot.m
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
@@ -23,7 +22,31 @@ sine_wave_plot.m
 .vscode/
 .idea/
 
-# OS generated files
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+.tox/
+.coverage/
+
+# Distribution
+dist/
+build/
+*.egg
+*.whl
+
+# System files
 .DS_Store
 Thumbs.db
 ```
