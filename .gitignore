@@ -1,7 +1,1 @@
-```xml
-# XML files that appear to be build artifacts or generated config
-*.xml
-
-# If these are generated application config files
-app_config.xml
-```
+Nothing should be ignored in this case, as the changes only include Python source files (.py) and an image file (.jpg), which are not build artifacts, dependencies, or temporary files that should be ignored.
