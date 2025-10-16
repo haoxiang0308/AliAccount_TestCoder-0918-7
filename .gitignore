@@ -1,29 +1,27 @@
 ```
-# Compiled and build artifacts
-*.mex*
-*.o
-*.obj
-*.out
+# VBA/Excel related
+*.vba
+*.bas
+*.cls
+*.frm
+*.vbp
+*.vbw
+*.xlsm
+*.xlam
+*.xla
+*.xltm
+*.xlt
+*.xlsb
+*.xltx
+*.xlt
+*.xlam
+*.xla
 
-# Dependencies
-*.m
-sine_wave_plot.m
-
-# Logs and temp files
-*.log
+# Excel backup and temp files
 *.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# OS generated files
+*~.tmp
+*.tmp
+~$*
 .DS_Store
 Thumbs.db
 ```
