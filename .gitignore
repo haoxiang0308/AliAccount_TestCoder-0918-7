@@ -1,1 +1,30 @@
-Nothing should be ignored based on the provided file changes. The added file `mysql_select_4bkj9k0e.py` is a source code file that should be tracked in version control.
+```
+# R-specific files
+*.rds
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
+.Rprofile.swp
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
