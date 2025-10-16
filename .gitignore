@@ -1,1 +1,4 @@
-Nothing to ignore - the added file `useCounter.jsx` is a source code file and should be tracked in version control.
+```
+*.tmp
+tmp.*
+```
