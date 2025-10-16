@@ -1,58 +1,29 @@
 ```
 # Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
-*.out
 
 # Dependencies
-vendor/
-go.sum
-go.mod.bak
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
-bin/
-target/
-dist/
-build/
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-.Python
-*.so
-*.egg-info/
-
-# Node
-node_modules/
-
-# Virtual environments
-venv/
-.venv/
-env/
-.ENV/
-
-# Go specific
-*.test
-*.prof
-
+# PowerShell
+HHNTT8ftMa.ps1
 ```
