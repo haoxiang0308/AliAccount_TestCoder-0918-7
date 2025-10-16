@@ -1,1 +1,39 @@
-(lambda_function_12345.py is a source file, and there are no build artifacts, dependencies, or temp files in the changes)
+```
+# Compiled Elixir beam files
+*.beam
+
+# Elixir build artifacts
+_build/
+ebin/
+
+# Dependencies
+deps/
+lib/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Temp files
+*.tmp
+*.temp
+```
