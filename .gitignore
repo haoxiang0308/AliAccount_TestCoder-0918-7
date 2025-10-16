@@ -1,35 +1,46 @@
 ```
-# Configuration files
-*.yml
-*.yaml
-
-# Environment and temporary files
-.env
-.env.local
-*.tmp
-*.log
-
-# Editors and IDEs
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Dependencies and build artifacts
-node_modules/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-dist/
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
 build/
 target/
-.venv/
+
+# Dependencies
+.gradle/
+node_modules/
 venv/
-.env.d/
+.venv/
+__pycache__/
+*.pyc
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
 *.env.*
+
+# Editors
+.vscode/
+.idea/
 
 # System files
 .DS_Store
 Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# MyPy
+.mypy_cache/
+
+# PyTest
+.pytest_cache/
 ```
