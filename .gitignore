@@ -1,0 +1,44 @@
+```
+# Compiled and build artifacts
+*.css
+*.js
+*.min.css
+*.min.js
+*.bundle.js
+dist/
+build/
+out/
+coverage/
+htmlcov/
+.nyc_output/
+*.log
+*.tmp
+*.swp
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+target/
+.gradle/
+.pip/
+.conda/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
+```
