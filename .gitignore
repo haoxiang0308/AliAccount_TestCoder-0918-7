@@ -1,46 +1,58 @@
 ```
-# Puppet-specific ignores
-*.pp.bak
-*.pp~
-*.rb.bak
-*.rb~
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-# General ignores
+# Build artifacts
+dist/
+build/
+*.so
+*.o
+*.a
+*.obj
+*.out
+
+# Logs and temp files
 *.log
 *.tmp
 *.swp
-*~
-.DS_Store
-Thumbs.db
+*.swo
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
 *.swp
-*.swo
 
-# Dependencies and build artifacts
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
+# System
+.DS_Store
+Thumbs.db
+
+# Coverage
 coverage/
 htmlcov/
 .coverage
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
 
 # Compressed files
 *.zip
