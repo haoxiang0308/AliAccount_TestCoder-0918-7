@@ -1,47 +1,49 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
+# Executables
+max_finder
 
-# Virtual environments
-.venv/
-venv/
-env/
+# Output files
+*.txt
+!*.txt  # Keep source .txt files, only ignore generated ones like output_*.txt
+output_*.txt
 
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Python cache
-*.pyo
-*.pyd
-.Python
+# Compiled files
+*.o
+*.obj
+*.exe
+*.dll
 *.so
+*.a
+*.out
 
 # Build directories
 build/
 dist/
-*.egg
-*.egg-info/
+target/
 
-# OS generated files
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.gradle/
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# System files
 .DS_Store
 Thumbs.db
+.env
+.env.local
+*.env.*
 ```
