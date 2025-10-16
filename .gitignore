@@ -1,9 +1,13 @@
 ```
-# Compiled and binary files
-*.f
+# Compiled and build artifacts
+*.class
 *.o
 *.obj
-*.out
+
+# Dependencies
+lib/
+libs/
+target/
 
 # Logs and temp files
 *.log
@@ -18,4 +22,13 @@
 .env
 .env.local
 *.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# System files
+.DS_Store
+Thumbs.db
 ```
