@@ -2,13 +2,13 @@
 # Compiled and build artifacts
 *.pyc
 __pycache__/
+*.class
 *.o
 *.obj
-*.class
+*.exe
 *.dll
 *.so
 *.a
-*.exe
 *.out
 
 # Dependencies
@@ -23,6 +23,9 @@ venv/
 dist/
 build/
 target/
+.gradle/
+
+# Logs and temp files
 *.log
 *.tmp
 *.swp
@@ -44,9 +47,6 @@ htmlcov/
 # Python specific
 .mypy_cache/
 .pytest_cache/
-
-# Gradle
-.gradle/
 
 # Compressed files
 *.zip
