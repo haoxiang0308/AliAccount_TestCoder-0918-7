@@ -1,1 +1,22 @@
-(lambda_function_12345.py is a source file, and there are no build artifacts, dependencies, or temp files in the changes)
+```
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.dvi
+*.ps
+*.pdf
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.auxlock
+*.synctex(busy)
+```
