@@ -1,4 +1,23 @@
 ```
-# XML files
-*.xml
+# Compiled files
+*.mex*
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.out
+
+# MATLAB/Octave specific
+*.fig
+*.mat
+*.m~
+*~
 ```
+
+Wait, I need to reconsider. The files `jxhh6GytTG.m` and `sine_plot.m` appear to be MATLAB/Octave source files (`.m` extension), not build artifacts. Since these are source code files, they should not be ignored. Let me check again.
+
+The files added are `.m` files which are MATLAB/Octave source files - these are source code and should not be ignored.
+
+Output: (empty)
