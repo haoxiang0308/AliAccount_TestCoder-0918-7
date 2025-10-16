@@ -1,36 +1,39 @@
 ```
 # Compiled and build artifacts
-*.class
-*.dex
+*.exe
+*.dll
 *.so
-*.aar
+*.a
+*.obj
+*.out
+*.pdb
+*.ilk
 
 # Dependencies
-.gradle/
-build/
-app/build/
-target/
+packages/
+bin/
+obj/
+Debug/
+Release/
+.vs/
+.nuget/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.
 
 # Editors
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
 ```
