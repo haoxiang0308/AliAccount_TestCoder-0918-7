@@ -1,1 +1,8 @@
-Nothing should be ignored since the added file 'greeting_module.ex' is a source code file (.ex is an Elixir source file extension) and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Temporary files
+*.tmp
+
+# Configuration files with random suffixes
+*_[A-Za-z0-9][A-Za-z0-9][A-Za-z0-9][A-Za-z0-9][A-Za-z0-9][A-Za-z0-9].ini
+tmp.*.ini
+```
