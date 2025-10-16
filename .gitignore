@@ -1,28 +1,5 @@
-```
-# Compiled and build artifacts
-*.fsx~
-*.fsx.bak
-*.fsi
-*.fsi~
+(recipe.rb is a source code file, so no ignores needed)
 
-# Dependencies
-.paket/
-packages/
-bin/
-obj/
+```ruby
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Environment
-.env
-.env.local
-*.env.*
 ```
