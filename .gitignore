@@ -1,1 +1,15 @@
-(random_closure_1760546971561879518.groovy is a source code file, not a build artifact, dependency, or temp file, so it should not be ignored)
+```
+# Julia specific
+julia-*/.DS_Store
+julia-*/build/
+julia-*/lib/
+julia-*/bin/
+julia-*/share/
+
+# Compressed files
+*.tar.gz
+
+# System files
+.DS_Store
+Thumbs.db
+```
