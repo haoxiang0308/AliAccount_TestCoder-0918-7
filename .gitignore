@@ -1,24 +1,9 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# Kubernetes/OpenShift deployment files
+*.yaml
+*.yml
 
-# Dependencies
-vendor/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
+# If this is a Kubernetes deployment, you might want to ignore other generated files
+# but for now, just ignoring the deployment file since it contains timestamp
+nginx-deployment-*.yaml
 ```
