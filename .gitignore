@@ -1,33 +1,23 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Dependencies
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
+# Environment files
 .env
 .env.local
-.env.
+*.env.*
 
-# Logs and temp files
-*.log
+# Configuration files (if they contain sensitive data)
+*config*.toml
+app_config_*.toml
+config_*.toml
+
+# Temporary files
 *.tmp
 *.swp
 *.swo
 
-# Editors
+# Logs
+*.log
+
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
@@ -36,18 +26,6 @@ venv/
 # System files
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
-build/
-dist/
-*.egg-info/
-target/
-.gradle/
 
 # Compressed files
 *.zip
