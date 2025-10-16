@@ -1,5 +1,19 @@
-(red-background-styles.css is a source file, so no .gitignore rules needed)
+```
+# Compiled files
+*.mex*
+*.o
+*.obj
+*.out
 
-```gitignore
+# MATLAB specific
+*.fig
+*.mat
+*.m~
+*~
+```
+
+Wait, I need to reconsider this. The files added are `.m` files, which appear to be MATLAB files. MATLAB `.m` files are source code files, not build artifacts. Following rule #6, if the change list contains only source files (like `.m` files), I should output an empty .gitignore.
+
+```
 
 ```
