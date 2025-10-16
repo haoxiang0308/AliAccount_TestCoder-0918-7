@@ -1,1 +1,5 @@
-Nothing should be ignored - the added files are Ruby source code files (.rb) which are source files and should not be ignored.
+(join_users_orders.sql is a SQL source file, so no ignores needed)
+
+```sql
+
+```
