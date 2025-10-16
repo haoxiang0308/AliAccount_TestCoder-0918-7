@@ -1,1 +1,10 @@
-Nothing should be ignored since the added files are only Python source files (.py) which are source code files and not build artifacts, dependencies, or temporary files.
+```
+#Temp files
+*.tmp
+*.temp
+tmp.*
+
+#PHP specific
+*.php~
+*.php.bak
+```
