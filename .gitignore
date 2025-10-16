@@ -1,7 +1,18 @@
 ```
-# Compiled and build artifacts
-*.asm
-*.o
-*.obj
-*.out
+# Docker-related
+*.dockerignore
+.dockerenv
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+.env.*
 ```
