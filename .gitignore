@@ -1,106 +1,33 @@
 ```
-# Zig compiler distribution
-zig-*/**
-
-# Temporary files
-*.tmp
-*.temp
-
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Build artifacts (if any Zig build artifacts appear)
-zig-cache/
-zig-out/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Python cache (if Python is used alongside Zig)
-__pycache__/
+# Compiled and build artifacts
 *.pyc
-*.pyo
-*.pyd
+__pycache__/
 
-# Node.js (if Node.js is used alongside Zig)
+# Dependencies
+.venv/
+venv/
 node_modules/
 
-# Virtual environments
-venv/
-.venv/
-
-# MyPy cache
-.mypy_cache/
-
-# Pytest cache
-.pytest_cache/
-
-# Gradle
-.gradle/
-target/
-
-# Rust (if Rust is used alongside Zig)
-target/
-
-# Temporary text files
+# Logs and temp files
+*.log
 *.tmp
-*.temp
+*.swp
 
-# Local configuration files
-*.local
+# Environment
+.env
+.env.local
+*.env.*
 
-# Backup files
-*~
-*.bak
-*.backup
+# Editors
+.vscode/
+.idea/
 
-# Lock files
-*.lock
+# Coverage
+.coverage
+coverage/
+htmlcov/
 
-# OS generated files
-.DS_Store
-ehthumbs.db
-Icon?
-Thumbs.db
+# Python cache
+.mypy_cache/
+.pytest_cache/
 ```
