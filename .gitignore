@@ -5,7 +5,9 @@
 *.out
 
 # Dependencies
-vendor/
+.Packages/
+.build/
+DerivedData/
 
 # Logs and temp files
 *.log
@@ -21,4 +23,7 @@ vendor/
 .vscode/
 .idea/
 
+# System files
+.DS_Store
+Thumbs.db
 ```
