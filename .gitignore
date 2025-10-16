@@ -1,5 +1,4 @@
 ```
-# Docker-related
-Dockerfile_*
-flask_docker_content
+# Compiled files
+*.fs
 ```
