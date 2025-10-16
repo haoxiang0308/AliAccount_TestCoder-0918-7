@@ -1,36 +1,4 @@
 ```
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Images
-*.jpg
-*.jpeg
-*.png
-*.gif
-*.bmp
-*.webm
-
-# Environment
-.venv/
-venv/
-env/
-
-# Logs
-*.log
-
-# Temp files
-*.tmp
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Editors
-.vscode/
-.idea/
+# GraphQL schema files
+*.graphql
 ```
