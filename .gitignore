@@ -1,64 +1,28 @@
-```
-# Compiled and binary files
-*.o
-*.obj
-*.out
-*.ali
+```php
+# PHP compiled files
+*.phpc
+*.php~
 
-# Dependencies and build artifacts
-lib/
-obj/
-build/
-dist/
-target/
-
-# Environment and config
-.env
-.env.local
-*.env.*
-
-# Editors and IDE
-.vscode/
-.idea/
+# Cache and temp files
+*.tmp
 *.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
+*~
 
 # Logs
 *.log
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Environment
+.env
+.env.local
+.env.*
 
-# Python specific (if applicable)
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
+# Editor/IDE files
+.vscode/
+.idea/
+*.swo
+*.swp
 
-# MyPy cache
-.mypy_cache/
-
-# Pytest cache
-.pytest_cache/
-
-# Gradle
-.gradle/
-
-# Temporary files
-*.tmp
-*~
-```
-
-Wait, I need to reconsider this. The input shows only Ada source files (.adb, .ads) were added, with no build artifacts or temporary files. According to rule #6, if the change list contains only source files and no build artifacts, dependencies, or temp files, I should output an empty .gitignore.
-
-```
-
+# Backup files
+*.bak
+*.backup
 ```
