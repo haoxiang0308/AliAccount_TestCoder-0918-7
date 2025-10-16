@@ -1,5 +1,18 @@
 ```
-# Docker-related
-Dockerfile_*
-flask_docker_content
+# PowerShell session files
+*.ps1
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.
+
+# Editors
+.vscode/
+.idea/
 ```
