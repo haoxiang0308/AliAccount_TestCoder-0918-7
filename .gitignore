@@ -1,11 +1,10 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
+# Compiled files
+*.cr
 
 # Dependencies
-.venv/
-venv/
+julia-*/
+zig*/
 
 # Logs and temp files
 *.log
