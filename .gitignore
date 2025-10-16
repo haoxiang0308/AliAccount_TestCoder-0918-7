@@ -1,47 +1,5 @@
-```
-# Compiled files
-*.o
-*.obj
-*.hi
-*.chi
-*.chs
+(latex_example.tex is a source file, so no .gitignore rules needed)
 
-# Haskell specific
-*.dyn_o
-*.dyn_hi
-*.p_o
-*.p_hi
-*.hie
-*.dump-hi
-*.dump-boot
-*.dump-iface
-*.eventlog
-*.prof
-*.aux
-*.hp
-*.pdf
-*.ps
+```gitignore
 
-# Dependencies
-dist/
-dist-newstyle/
-.cabal-sandbox/
-cabal-dev/
-*.cabal/packages/
-*.cabal/dist/
-*.cabal/dist-*
-cabal.config
-cabal.project.local
-cabal.project.local~
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# System
-.DS_Store
-Thumbs.db
 ```
