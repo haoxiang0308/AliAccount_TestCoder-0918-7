@@ -1,27 +1,60 @@
 ```
-# Shell script backup/swap files
-*.sh.swp
-*.sh.swo
-
-# Temporary files
-*.tmp
-*.temp
-
-# Logs
-*.log
-
-# Environment
+# Environment files
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editors
-.vscode/
-.idea/
+# Temporary and cache files
+*.tmp
 *.swp
 *.swo
+*.log
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.pyc
+__pycache__/
+
+# Build artifacts and dependencies
+dist/
+build/
+node_modules/
+.venv/
+venv/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+coverage/
+htmlcov/
+.coverage
 
 # System files
 .DS_Store
 Thumbs.db
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
