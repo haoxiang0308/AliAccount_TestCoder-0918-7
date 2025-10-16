@@ -1,4 +1,45 @@
 ```
+# Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.aar
+*.so
+*.dll
+*.exe
+*.out
+
+# Dependencies
+.gradle/
+build/
+target/
+dist/
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.iws
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
 *.tmp
-tmp.*
+*.temp
+*.cache
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
