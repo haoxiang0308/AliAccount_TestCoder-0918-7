@@ -1,30 +1,44 @@
 ```
-# Compiled and build artifacts
-*.fsx
-*.fsi
-*.dll
-*.exe
-*.pdb
-*.optdata
-*.s
-*.obj
+# VBA/Office files
+*.vba
+*.bas
+*.xlsm
+*.xls
+*.xlsx
+*.doc
+*.docx
+*.ppt
+*.pptx
 
-# Dependencies
-.paket/
-packages/
-bin/
-obj/
-
-# Logs and temp files
-*.log
+# Backup files
+*.bak
 *.tmp
-*.swp
+*~
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 ```
