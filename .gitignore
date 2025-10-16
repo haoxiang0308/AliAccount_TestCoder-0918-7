@@ -1,21 +1,30 @@
 ```
-# Dart tooling
-.dart_tool/
-
-# Compiled files
-*.dart.js
-*.dart.js.map
-*.so
-*.dylib
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
 *.dll
+*.so
+*.a
+*.out
 
 # Dependencies
-pubspec.lock
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+node_modules/
+target/
+.gradle/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
@@ -26,7 +35,36 @@ pubspec.lock
 .vscode/
 .idea/
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
