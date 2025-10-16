@@ -1,4 +1,16 @@
 ```
-# SQL query files - assuming these are source files and not build artifacts
-# No ignores needed as these appear to be source SQL files
+# Temporary files
+*.fs
+tmp.*
+
+# Package files
+*.deb
+
+# Logs and temp files
+*.tmp
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
 ```
