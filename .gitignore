@@ -1,1 +1,22 @@
-Nothing should be ignored in this case, as the added file 'user_schema.graphql' is a source code file and does not fall under any of the categories that should be ignored according to the rules provided. Therefore, the .gitignore file should remain empty.
+```
+# Compiled files
+*.class
+
+# Dependencies
+__pycache__/
+*.pyc
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+.env.*
+```
