@@ -1,1 +1,3 @@
-Nothing should be ignored based on the provided file changes. The added file 'NdykdEQL2q.groovy' is a source code file that should be tracked in version control.
+(restart_service_playbook.yml is a source/config file, no build artifacts, dependencies, or temp files in the changes)
+
+(empty - output nothing)
