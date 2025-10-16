@@ -1,4 +1,12 @@
 ```
-# Build system
-Makefile.random123
+# Shell script artifacts
+*.sh.swp
+*.sh~
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
 ```
