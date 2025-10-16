@@ -1,49 +1,7 @@
 ```
-# Executables
-max_finder
-
-# Output files
-*.txt
-!*.txt  # Keep source .txt files, only ignore generated ones like output_*.txt
-output_*.txt
-
-# Compiled files
+# Compiled and build artifacts
+*.asm
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
 *.out
-
-# Build directories
-build/
-dist/
-target/
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-.gradle/
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# Logs
-*.log
-
-# System files
-.DS_Store
-Thumbs.db
-.env
-.env.local
-*.env.*
 ```
