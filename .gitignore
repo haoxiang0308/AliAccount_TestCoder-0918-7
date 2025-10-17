@@ -1,54 +1,38 @@
-```python
-# Compiled Python files
-*.pyc
-__pycache__/
+```
+# Compiled and build artifacts
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.cmxs
+*.exe
+*.out
+*.o
+*.obj
 
-# Virtual environments
-venv/
-.venv/
-env/
+# Dependencies
+_opam/
+.dune/
+.dune-release/
 
-# Logs
+# Logs and temp files
 *.log
-
-# Temporary files
 *.tmp
 *.swp
-
-# Environment files
-.env
-.env.local
-*.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Python cache
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-
-# Testing
-.pytest_cache/
-.mypy_cache/
-
-# Distribution / packaging
-dist/
-build/
-*.egg
-*.egg-info/
-.eggs/
-pip-log.txt
-pip-delete-this-directory.txt
-
-# System files
-.DS_Store
-Thumbs.db
+# OCaml specific
+*.annot
+*.cmt
+*.cmti
+*.diff
+*.run
+*.native
+*.byte
 ```
