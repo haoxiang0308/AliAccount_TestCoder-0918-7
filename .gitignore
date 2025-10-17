@@ -1,1 +1,56 @@
-Nothing needs to be added to .gitignore for this change list, as it only contains a single Lua source file being added without any build artifacts, dependencies, or temporary files.
+```
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+libs/
+lib/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build directories (common for Maven/Gradle projects)
+target/
+build/
+dist/
+out/
+
+# Package manager caches
+node_modules/
+.npm/
+.yarn/
+.pnpm-store/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
