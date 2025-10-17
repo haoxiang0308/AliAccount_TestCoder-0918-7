@@ -1,22 +1,40 @@
 ```
-# LaTeX build artifacts
-*.aux
+# Image files
+*.png
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Temporary files
+*.tmp
+*.temp
+*~
+.swp
+.swo
+
+# Logs
 *.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.idx
-*.ind
-*.ilg
-*.dvi
-*.ps
-*.pdf
-*.synctex.gz
-*.fls
-*.fdb_latexmk
-*.auxlock
-*.synctex(busy)
+
+# Environment
+.env
+.env.local
+.env.
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
 ```
