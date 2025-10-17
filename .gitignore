@@ -1,1 +1,36 @@
-Nothing to ignore - the added file 'check_even.ml' is a source code file (.ml extension indicates OCaml source code) and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Docker-related
+*.dockerignore
+.dockerenv
+
+# Temporary and build files
+*.tmp
+*.temp
+*.log
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies and build artifacts
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+dist/
+build/
+target/
+.venv/
+venv/
+.envrc
+.DS_Store
+Thumbs.db
+```
