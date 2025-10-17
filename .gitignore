@@ -1,8 +1,36 @@
 ```
-# VBA/Excel files
-*.vba
-*.bas
+# Compiled files
+*.class
 
-# Backup and temporary files
-*_[0-9]*_*.vba
+# Dependencies
+lib/
+libs/
+jars/
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+*.temp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build directories
+build/
+target/
+out/
+dist/
+
+# Package manager
+node_modules/
 ```
