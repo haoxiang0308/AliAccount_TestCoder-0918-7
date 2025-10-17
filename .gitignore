@@ -1,5 +1,36 @@
-(groovy_closure.groovy is a source code file, so no ignores needed)
+```
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
 
-```gitignore
+# Dependencies
+lib/
+libs/
+jars/
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# System files
+.DS_Store
+Thumbs.db
 ```
