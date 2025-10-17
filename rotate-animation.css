@@ -1,0 +1,27 @@
+/* 旋转动画样式 */
+.rotating-element {
+  width: 100px;
+  height: 100px;
+  background: linear-gradient(45deg, #3498db, #e74c3c);
+  border-radius: 10px;
+  animation: rotate 2s linear infinite;
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* 可选：让动画更平滑 */
+.smooth-rotate {
+  animation: rotate 3s ease-in-out infinite;
+}
+
+/* 快速旋转 */
+.fast-rotate {
+  animation: rotate 0.5s linear infinite;
+}
