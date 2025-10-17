@@ -1,37 +1,7 @@
 ```
-# Elixir/Erlang compiled files
-*.beam
-*.ez
-*.plt
-*.dump
-
-# Elixir build artifacts
-ebin/
-_build/
-cover/
-
-# Dependencies
-deps/
-mix.lock
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
+# R-specific files
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
 ```
