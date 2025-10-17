@@ -1,4 +1,1 @@
-```
-# SQL query files - assuming these are source files and not build artifacts
-# No ignores needed as these appear to be source SQL files
-```
+Nothing should be ignored since only a source code file (.java) was added.
