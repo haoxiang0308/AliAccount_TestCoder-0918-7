@@ -1,27 +1,7 @@
 ```
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+# SQL query files (if they contain sensitive data or are auto-generated)
+*.sql
 
-# Tests
-.pytest_cache/
-.coverage
-coverage/
-htmlcov/
-
-# Environment
-.venv/
-venv/
-env/
-.ENV
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-*~
+# If this SQL file is auto-generated or contains sensitive data
+insert_users_query_*.sql
 ```
