@@ -1,6 +1,4 @@
 ```
-# Temporary files
-*.tmp
-*.cr
-*.rb
+# GraphQL schema files are source code - don't ignore them
+# user_schema.graphql should be tracked in version control
 ```
