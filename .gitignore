@@ -1,1 +1,47 @@
-Nothing should be ignored based on the provided file changes. The added file 'uvh5xqivx6.cs' is a source code file (.cs extension indicates C# source code) and should not be added to .gitignore according to the rules.
+```
+# Temporary files
+*.tmp
+tmp.*
+
+# Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Build artifacts
+dist/
+build/
+target/
+*.o
+*.obj
+*.out
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# System
+.DS_Store
+Thumbs.db
+```
