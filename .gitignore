@@ -1,13 +1,44 @@
 ```
-# Temporary shell scripts
-*.sh~
+# SQL query files - if generated or temporary
+*.sql
+
+# If this is a database project with build artifacts
+*.db
+*.sqlite
+*.sqlite3
 
 # Logs and temp files
-*.tmp
 *.log
+*.tmp
+*.temp
 
-# Backup files
-*~
-*.bak
-*.backup
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies (if any database tools create these)
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Build/dist directories (if applicable)
+dist/
+build/
+target/
+
+# Coverage and test files
+.coverage
+coverage/
+htmlcov/
+.pytest_cache/
+.mypy_cache/
 ```
