@@ -1,6 +1,12 @@
 ```
 # Compiled and build artifacts
-*.cr
+*.pyc
+__pycache__/
+
+# Dependencies
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
@@ -16,68 +22,54 @@
 .vscode/
 .idea/
 
-# Dependencies
-.julia/
-zig*/
-target/
-.gradle/
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
 
 # Python specific
-__pycache__/
-*.pyc
 *.pyo
 *.pyd
 .Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-.git/
-.mypy_cache/
-.pytest_cache/
-.hypothesis/
+*.so
+*.egg-info/
 
-# Node.js specific
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-node_modules/
+# Build directories
 dist/
 build/
-*.min.js
-*.min.css
+*.egg
+*.whl
 
-# Ruby specific
-*.gem
-*.rbc
-.bundle/
-.coverage/
-api/coverage/
-test/tmp/
-test/version_tmp/
-tmp/
-*.gem
-*.rbc
-.bundle
-.config
-.yardoc
-_yardoc
-doc/
-.rdoc
-.rspec
-Guardfile
-Rakefile
-README.md
-Gemfile
-Gemfile.lock
+# Cache directories
+.mypy_cache/
+.pytest_cache/
+.tox/
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
