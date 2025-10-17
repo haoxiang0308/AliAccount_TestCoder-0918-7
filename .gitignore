@@ -1,59 +1,27 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
-
-# Django specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-*.db
-*.log
-*.pot
-*.mo
-*.pot~
-*.mo~
-*.pot.*
-*.mo.*
-*.py[co]
-*$py.class
+# Compiled and build artifacts
+*.nimble
+*.nims
 *.so
-.DS_Store
-db.sqlite3
-db.sqlite3-journal
+*.dll
+*.exe
+*.out
 
-# Environment
-.venv/
-venv/
-env/
-ENV/
+# Dependencies
+.nimble/
+nimcache/
 
-# Logs
+# Logs and temp files
 *.log
-
-# Temporary files
 *.tmp
-*.temp
-*~
-.DS_Store
-Thumbs.db
+*.swp
 
-# Coverage
-.coverage
-htmlcov/
-.coverage.*
-.coverage.xml
-coverage.xml
-
-# IDE
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Build artifacts
-build/
-dist/
-*.egg-info/
+# Environment
+.env
+.env.local
+*.env.*
 ```
