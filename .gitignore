@@ -1,26 +1,41 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.exe
 *.out
 
 # Dependencies
-vendor/
-*.mod
-*.sum
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
+.opam/
+_dune/
+esy.lock/
 
 # Editors
+.editorconfig
+.vim/
 .vscode/
 .idea/
 
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# OCaml-specific
+*.annot
+*.cmt
+*.cmti
+*.spot
+*.spit
+*.merlin
 ```
