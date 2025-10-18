@@ -1,5 +1,5 @@
 ```
-# Generated from file changes
-*.thrift~
-*.thrift.bak
+# Database files
+*.ads
+*.adb
 ```
