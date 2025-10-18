@@ -1,27 +1,51 @@
 ```
+# Julia-specific ignores
+*.jl.cov
+*.jl.mem
+*.jl.info
+*.jl.prof
+*.jl.trace
+*.jl.lcov
+*.jl.out
+*.jl.err
+
 # Compiled and build artifacts
 *.o
 *.obj
-*.hi
-*.chi
-*.chs
+*.so
+*.dll
+*.exe
+*.out
 
-# Dependencies
-.stack-work/
-.cabal-sandbox/
+# Dependencies and build directories
+.julia/
+build/
 dist/
-dist-newstyle/
+target/
+_deps/
+.cmake/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Editors
 .vscode/
 .idea/
 
-# System files
+# Environment
+.env
+.env.local
+.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# OS
 .DS_Store
 Thumbs.db
 ```
