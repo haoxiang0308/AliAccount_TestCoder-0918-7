@@ -1,41 +1,18 @@
-```python
-# Compiled Python files
-*.pyc
-__pycache__/
+```
+# Prolog compiled files
+*.pl~
 
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs
+# Logs and temp files
+*.tmp
 *.log
 
-# Temporary files
-*.tmp
+# Editor/IDE files
 *.swp
-
-# Editors
+*.swo
 .vscode/
 .idea/
 
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Build artifacts
-dist/
-build/
-target/
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Cache directories
-.mypy_cache/
-.pytest_cache/
-.gradle/
+# System files
+.DS_Store
+Thumbs.db
 ```
