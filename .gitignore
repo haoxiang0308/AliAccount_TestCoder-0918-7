@@ -1,26 +1,20 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.hi
-
-# Dependencies
-.stack-work/
-.cabal-sandbox/
-dist/
-dist-newstyle/
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
+*.temp
+tmp.*
 
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.out
+*.bbl
+*.blg
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.synctex
 ```
