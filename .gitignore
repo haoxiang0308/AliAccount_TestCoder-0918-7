@@ -1,17 +1,21 @@
-```python
-# Compiled Python files
-*.pyc
-__pycache__/
+```
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
+*.jar
+*.war
+*.ear
+target/
 
-# Environment files
-.env
-.env.local
-*.env.*
+# Dependencies
+lib_managed/
+project/
+*.lock
 
-# Logs
+# Logs and temp files
 *.log
-
-# Temporary files
 *.tmp
 *.swp
 
@@ -19,23 +23,7 @@ __pycache__/
 .vscode/
 .idea/
 
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Build artifacts
-dist/
-build/
-target/
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Cache directories
-.mypy_cache/
-.pytest_cache/
-.gradle/
+# System files
+.DS_Store
+Thumbs.db
 ```
