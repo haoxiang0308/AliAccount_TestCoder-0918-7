@@ -1,1 +1,9 @@
-Nothing should be ignored since the added files are Python source code files (.py) which are not build artifacts, dependencies, or temporary files.
+```
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Configuration files (if they contain sensitive data)
+*config*.ini
+```
