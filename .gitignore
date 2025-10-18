@@ -1,5 +1,13 @@
 ```
-# PowerShell script backup/swap files
-*.ps1~
-*~
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Tests
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
 ```
