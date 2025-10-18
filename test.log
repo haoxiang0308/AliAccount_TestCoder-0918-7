@@ -1,0 +1,11 @@
+2023-05-01 10:00:01 INFO Application started
+2023-05-01 10:05:23 ERROR Database connection failed
+2023-05-01 10:06:45 INFO User login successful
+2023-05-01 10:07:12 WARN Slow query detected
+2023-05-01 10:08:30 ERROR Failed to process request
+2023-05-01 10:09:45 INFO User logout
+2023-05-01 10:10:15 CRITICAL System overload
+2023-05-01 10:11:22 ERROR Authentication failure
+2023-05-01 10:12:30 INFO Backup completed
+2023-05-01 10:13:40 WARN High memory usage
+2023-05-01 10:14:50 FATAL Server crash
