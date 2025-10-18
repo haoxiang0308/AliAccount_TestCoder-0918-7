@@ -1,3 +1,43 @@
 ```
-*.thrift
+# Zig build artifacts and dependencies
+zig-*/
+!zig-*.tar.xz
+
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+build/
+dist/
+target/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.gradle/
+.cargo/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
+zig.tar.xz
