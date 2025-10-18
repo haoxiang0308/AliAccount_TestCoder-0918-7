@@ -4,23 +4,30 @@
 __pycache__/
 *.o
 *.obj
+*.so
+*.dll
+*.exe
+*.class
 *.out
 
 # Dependencies
 .venv/
 venv/
 node_modules/
-dist/
-build/
+julia-*/
+zig*/
 target/
 .gradle/
 .mypy_cache/
 .pytest_cache/
+dist/
+build/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
