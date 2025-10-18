@@ -1,5 +1,1 @@
-(book.xml is a source/config file, so no ignores needed)
-
-```gitignore
-
-```
+(get_processes.ps1 is a PowerShell script file, which is a source code file, so no .gitignore rules are needed)
