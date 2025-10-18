@@ -1,33 +1,19 @@
 ```
-# Compiled and build artifacts
-*.cr
-*.pyc
-*.class
+# Compiled Ada files
 *.o
-*.exe
-*.dll
-*.so
-*.a
+*.ali
+*.ao
+
+# Build artifacts
+obj/
 *.obj
-*.out
+*.exe
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-
-# Logs and temp files
-*.log
-*.tmp
+# Editor/IDE files
 *.swp
 *.swo
+*.tmp
+*.log
 
 # Environment
 .env
@@ -38,14 +24,12 @@ target/
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
+# Coverage and testing
 coverage/
 htmlcov/
-.coverage
+*.coverage
+.pytest_cache/
+.mypy_cache/
 
 # Compressed files
 *.zip
