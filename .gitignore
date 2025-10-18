@@ -1,67 +1,43 @@
 ```
-# Prolog specific
-*.pl~
-*.plt
-*.qlf
-
 # Compiled and build artifacts
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+*.class
+*.pyc
+__pycache__/
+*.swiftmodule
 
 # Dependencies
-__pycache__/
-*.pyc
-*.pyo
-.Python
-env/
+node_modules/
 venv/
 .venv/
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-julia-*/
-zig*/
+.env
+.env.local
+*.env.*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
-*.bak
-*.backup
-
-# Environment
-.env
-.env.local
-.env.
-*.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Build systems
-build/
-dist/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-coverage/
-htmlcov/
-.coverage
-
-# System
+# System files
 .DS_Store
 Thumbs.db
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Build directories
+dist/
+build/
+target/
+.gradle/
 
 # Compressed files
 *.zip
