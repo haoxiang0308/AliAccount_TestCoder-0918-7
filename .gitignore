@@ -1,1 +1,25 @@
-(circle_area_1760760052150159449.lua)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.mod
+*.f90~
+*~
+
+# Dependencies
+__pycache__/
+*.pyc
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
