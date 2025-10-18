@@ -1,15 +1,4 @@
 ```
-# Lua compiled files
-*.luac
-
-# Backup and swap files
-*.bak
-*.swp
-*.swo
-
-# Log files
-*.log
-
-# Temporary files
-*.tmp
+# Compiled and build artifacts
+*.r
 ```
