@@ -1,23 +1,5 @@
-```
-# VBA specific ignores
-*.bas.bak
-*.bas~
-*~.bas
-*.frx
+(person_class.rb is a source code file, so no .gitignore rules needed)
 
-# Backup files
-*.bak
-*.backup
-*.old
-*.orig
+```ruby
 
-# Temp files
-*.tmp
-*~
-.swp
-.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
 ```
