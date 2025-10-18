@@ -1,27 +1,7 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.hi
-*.chi
-*.chs
+# CI/CD
+.gitlab-ci.yml
 
-# Dependencies
-.stack-work/
-dist/
-cabal-dist/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
+# Test files
+random_tests_*.yml
 ```
