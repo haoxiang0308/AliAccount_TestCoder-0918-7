@@ -1,18 +1,30 @@
 ```
-# Generated files
-*.json
+# Compiled and build artifacts
+*.fsi
+*.fsx
+*.exe
+*.dll
+*.so
+*.o
+*.obj
+*.out
 
-# Python
-*.pyc
-__pycache__/
-*.py[cod]
-*$py.class
+# Dependencies
+.paket/
+packages/
+bin/
+obj/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# Environment
-.env
-.env.local
-.env.*
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
