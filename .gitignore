@@ -1,14 +1,1 @@
-```
-#Temp files
-*.tmp
-*.temp
-tmp.*
-
-#Logs
-*.log
-
-#Environment
-.env
-.env.local
-.env.*
-```
+Nothing to output - the added file 'print_numbers.go' is a source code file and should not be ignored.
