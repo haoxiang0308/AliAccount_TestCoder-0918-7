@@ -1,1 +1,10 @@
-Nothing to ignore - only a Ruby source file was added.
+```
+# Backup files
+backup_*
+
+# Script files
+*.sh
+
+# Test files
+test_file.txt
+```
