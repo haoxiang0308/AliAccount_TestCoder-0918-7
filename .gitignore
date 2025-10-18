@@ -1,16 +1,13 @@
 ```
-# Swap files and temporary data
-swap_data_*.txt
-swap_template
-
-# Compiled files
+# Compiled and build artifacts
+*.plc
+*.plx
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+
+# Dependencies
+lib/
+blib/
 
 # Logs and temp files
 *.log
@@ -20,6 +17,8 @@ swap_template
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
