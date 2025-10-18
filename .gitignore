@@ -1,14 +1,19 @@
 ```
-#Temp files
-*.tmp
-*.temp
-tmp.*
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-#Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-#Environment
+# Environment
 .env
 .env.local
-.env.*
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
