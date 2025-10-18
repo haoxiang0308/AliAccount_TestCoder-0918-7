@@ -1,4 +1,26 @@
 ```
-# Temporary shell scripts
-*_*.sh
+# Compiled and build artifacts
+*.class
+*.groovy.class
+
+# Dependencies
+.gradle/
+build/
+target/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
