@@ -1,1 +1,25 @@
-(empty)
+```
+# Swap files and temporary data
+swap_data_*.txt
+swap_template
+
+# Compiled files
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+```
