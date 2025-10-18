@@ -1,3 +1,22 @@
 ```
-*.json
+# Compiled files
+*.mex*
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+
+# MATLAB specific
+*.fig
+*.mat
+*.m~
+*~
+```
+
+Wait, let me reconsider. The added files are `.m` files which are MATLAB source files, not build artifacts. Since these are source code files, they should not be ignored.
+
+```
+
 ```
