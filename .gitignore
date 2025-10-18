@@ -1,24 +1,23 @@
 ```
-# Compiled and build artifacts
-*.js.map
-*.min.js
-dist/
-build/
-
-# Dependencies
-node_modules/
-
-# Logs and temp files
+# LaTeX build artifacts
+*.aux
 *.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.pdf
+*.dvi
+*.ps
+*.synctex.gz
+
+# Temporary files
 *.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
+*.bak
+*.backup
 ```
