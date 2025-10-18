@@ -1,36 +1,32 @@
-```
-# Temporary files
-*.tmp
-*.temp
+```typescript
+# Compiled and build artifacts
+*.js
+*.js.map
+*.tsbuildinfo
 
-# Logs
+# Dependencies
+node_modules/
+
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# Environment files
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
+# Build outputs
 dist/
 build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
+coverage/
+htmlcov/
+.nyc_output/
 ```
