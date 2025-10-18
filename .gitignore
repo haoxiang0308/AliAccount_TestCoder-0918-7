@@ -1,1 +1,11 @@
-Nothing should be ignored since the added file 'user_creation_recipe.rb' is a source code file and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Temporary files
+*.tmp
+temp_*
+
+# Database files
+*.sql
+
+# Logs
+*.log
+```
