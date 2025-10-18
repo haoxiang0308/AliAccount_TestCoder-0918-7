@@ -1,35 +1,33 @@
 ```
-# Compiled and build artifacts
-*.plc
-*.plx
-*.pmc
-*.pbc
+# Compiled Python files
+*.pyc
+__pycache__/
 
-# Dependencies
-cpan/
-local/
+# Virtual environments
+venv/
+.venv/
+env/
 
-# Logs and temp files
+# Logs
 *.log
+
+# Temporary files
 *.tmp
 *.swp
 *.swo
 
-# Editors
-.vscode/
-.idea/
-
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Coverage and testing
-.coverage
-coverage/
-htmlcov/
+# Editor/IDE files
+.vscode/
+.idea/
+*.pyc
+__pycache__/
 
-# System files
-.DS_Store
-Thumbs.db
+# Build/dist directories
+dist/
+build/
 ```
