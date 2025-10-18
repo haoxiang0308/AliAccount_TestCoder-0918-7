@@ -1,47 +1,54 @@
 ```
-# Configuration files
-*.toml
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-# Environment
-.env
-.env.local
-.env.*
+# Dependencies
+vendor/
+*.mod
+*.sum
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
 .vscode/
 .idea/
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-
-# Build artifacts
-dist/
-build/
-target/
-*.pyc
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# System files
+# OS
 .DS_Store
 Thumbs.db
+
+# Coverage
 coverage/
 htmlcov/
 .coverage
+
+# Python (if present)
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.so
+*.egg-info/
+.eggs/
+
+# Node.js (if present)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Go specific
+*.test
+*.prof
+
 ```
