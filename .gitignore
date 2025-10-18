@@ -1,1 +1,27 @@
-(empty)
+```
+# Compiled and build artifacts
+*.js
+*.min.js
+*.bundle.js
+dist/
+build/
+*.o
+*.obj
+
+# Dependencies
+node_modules/
+.bower_components/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
