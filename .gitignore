@@ -1,6 +1,29 @@
 ```
-# Temp files
+# Compiled Python files
+*.pyc
+__pycache__/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Logs
+*.log
+
+# Temporary files
 *.tmp
-*.temp
-*.tgc7AnP1lZ.toml
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.pyc
+__pycache__/
 ```
