@@ -1,3 +1,1 @@
-```
-*.json
-```
+Nothing should be ignored in this case, as the added files are both Lua source code files (.lua) which are legitimate source files that should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
