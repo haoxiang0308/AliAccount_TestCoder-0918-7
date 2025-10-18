@@ -1,25 +1,32 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.mod
-*.f90~
-*~
+# Elixir compiled files
+*.beam
+*.ez
+ebin/
 
 # Dependencies
-__pycache__/
-*.pyc
+deps/
+_build/
 
-# Logs and temp files
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
 *.log
+
+# Temporary files
 *.tmp
 *.swp
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# System files
+# OS
 .DS_Store
 Thumbs.db
 ```
