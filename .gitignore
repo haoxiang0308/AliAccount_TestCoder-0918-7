@@ -1,33 +1,5 @@
-```python
-# Compiled Python files
-*.pyc
-__pycache__/
+(book.xml is a source/config file, so no ignores needed)
 
-# Virtual environments
-venv/
-.venv/
-env/
+```gitignore
 
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# Dependencies and build artifacts
-node_modules/
-dist/
-build/
-*.o
-*.obj
-*.out
 ```
