@@ -1,21 +1,14 @@
 ```
-# Compiled and build artifacts
-*.cr
-
 # Dependencies
-lib/
+node_modules/
 
-# Logs and temp files
-*.log
+# Package lock file
+package-lock.json
+
+# Temporary files
 *.tmp
-*.swp
+temp_*.txt
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
+# Logs
+*.log
 ```
