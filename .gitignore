@@ -1,31 +1,53 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# Scala compiled files
+*.class
+*.jar
+*.scala_bak
+*.sc_bak
+
+# Build artifacts
+target/
+dist/
+build/
 
 # Dependencies
-vendor/
-*.mod
-*.sum
+lib_managed/
+project/project/
+*.lock
 
-# Logs and temp files
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Logs
 *.log
+logs/
+
+# Temporary files
 *.tmp
 *.swp
+*~
 
 # Environment
 .env
 .env.local
 .env.*
 
-# Editors
-.vscode/
-.idea/
+# Coverage
+coverage/
+htmlcov/
+*.coverage
 
-# Go-specific
-*.exe
-*.dll
-*.so
-*.a
+# Package manager
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# System files
+.DS_Store
+Thumbs.db
 ```
