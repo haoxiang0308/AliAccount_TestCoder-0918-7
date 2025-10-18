@@ -1,35 +1,27 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
+# Compiled and build artifacts
+*.beam
+*.ez
+*.plt
+*.dump
+ebin/
 
-# Virtual environments
-venv/
-.venv/
-env/
+# Dependencies
+deps/
+_build/
 
-# Logs
+# Logs and temp files
 *.log
-
-# Temporary files
-*.tmp
-*.swp
-
-# Environment files
-.env
-.env.local
-*.env.*
+erl_crash.dump
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Coverage reports
-.coverage
-coverage/
-htmlcov/
-
-# Python cache
-.mypy_cache/
-.pytest_cache/
+# Environment
+.env
+.env.local
+.env.*
 ```
