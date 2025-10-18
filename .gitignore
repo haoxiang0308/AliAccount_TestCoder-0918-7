@@ -1,5 +1,4 @@
 ```
-# Generated from file changes
-*.thrift~
-*.thrift.bak
+__pycache__/
+*.pyc
 ```
