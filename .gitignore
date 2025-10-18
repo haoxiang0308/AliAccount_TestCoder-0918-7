@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The file 'ldxscspbpd.m' appears to be a source code file (likely a MATLAB or Mathematica file) and should not be added to .gitignore.
+```
+# Compiled and build artifacts
+*.m
+```
