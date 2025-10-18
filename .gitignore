@@ -1,26 +1,30 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-
-# Logs and temp files
+*.vcd
+*.fst
 *.log
 *.tmp
-*.swp
+*.out
 
-# Environment
-.env
-.env.local
-*.env.*
+# Simulation and synthesis outputs
+sim/
+syn/
+work/
+modelsim/
+questa/
+*.sdf
+*.sdc
+*.svf
+*.vstf
 
-# Editors
+# IDE and editor files
+.vim/
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# VBA/Office files
-*.vba
-*.bas
-*.xlsm
-*.xls
-*.xlsx
+# System files
+.DS_Store
+Thumbs.db
 ```
