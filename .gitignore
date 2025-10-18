@@ -1,13 +1,16 @@
 ```
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+# Environment files
+.env
+.env.local
+.env.*
 
-# Tests
-.pytest_cache/
-.coverage
-coverage/
-htmlcov/
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
 ```
