@@ -1,32 +1,4 @@
 ```
-# Temp files and user data
 *.tmp
-*.temp
-user_data_*.txt
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Rust
-target/
-Cargo.lock
-
-# OS
-.DS_Store
-Thumbs.db
+tmp.*
 ```
