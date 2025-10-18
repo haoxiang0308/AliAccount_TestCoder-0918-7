@@ -1,16 +1,1 @@
-```
-# Compiled files
-*.pl~
-
-# Logs and temp files
-*.tmp
-*.log
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-```
+(circle_area_1760760052150159449.lua)
