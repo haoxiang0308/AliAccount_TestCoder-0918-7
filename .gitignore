@@ -1,21 +1,18 @@
 ```
-# Compiled and build artifacts
-*.cr
+# Compiled Scala files
+*.class
 
 # Dependencies
-lib/
+target/
 
-# Logs and temp files
+# IDE
+.idea/
+.vscode/
+
+# Logs
 *.log
+
+# Temp files
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
 ```
