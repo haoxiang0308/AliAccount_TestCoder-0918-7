@@ -1,14 +1,43 @@
 ```
-#Temp files
-*.tmp
-*.temp
-tmp.*
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-#Logs
+# Dependencies
+.venv/
+venv/
+env/
+
+# Logs and temp files
 *.log
+*.tmp
 
-#Environment
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
 .env
 .env.local
-.env.*
+*.env.*
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+.Python
+*.so
+
+# Testing
+.pytest_cache/
+.mypy_cache/
 ```
