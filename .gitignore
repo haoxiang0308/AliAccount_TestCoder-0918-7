@@ -1,39 +1,34 @@
 ```
-# Data files
-*.csv
-
-# Python
+# Compiled and build artifacts
 *.pyc
 __pycache__/
-*.pyo
-*.pyd
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
-.venv/
-venv/
-env/
-.ENV
+.env
+.env.local
+*.env.*
 
-# Logs
-*.log
+# Editors
+.vscode/
+.idea/
 
-# OS
+# System files
 .DS_Store
 Thumbs.db
 
-# Editor
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Distribution
+# Dependencies
+node_modules/
+venv/
+.venv/
+.mypy_cache/
+.pytest_cache/
 dist/
 build/
-*.egg-info/
+target/
+.gradle/
 ```
