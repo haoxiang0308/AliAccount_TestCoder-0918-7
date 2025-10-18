@@ -1,29 +1,7 @@
 ```
-# Configuration files
-*.yaml
-*.yml
-
-# Kubernetes/Deployment files
-*.yaml
-nginx-deployment.yaml
-
-# Environment and temporary files
-.env
-.env.local
-*.tmp
-*.log
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Dependencies and build artifacts
-node_modules/
-__pycache__/
+# Compiled and build artifacts
 *.pyc
-*.class
+__pycache__/
 *.o
 *.obj
 *.exe
@@ -31,15 +9,63 @@ __pycache__/
 *.so
 *.a
 *.out
+
+# Dependencies
+.venv/
+venv/
+node_modules/
 dist/
 build/
 target/
-.venv/
-venv/
+.gradle/
 .mypy_cache/
 .pytest_cache/
-.coverage
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
 coverage/
 htmlcov/
-.gradle/
+.coverage
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
