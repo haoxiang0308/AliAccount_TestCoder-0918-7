@@ -1,27 +1,29 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.ez
-*.plt
-*.dump
-ebin/
-
-# Dependencies
-deps/
-_build/
-
-# Logs and temp files
-*.log
-erl_crash.dump
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Environment
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.venv*/
+.ENV/
+.ENV*/
+.ENV.*
 .env
-.env.local
 .env.*
+.env.local
+.venv/
+.venv*/
+.venv/*
+.venv*/**
+pyvenv.cfg
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Generated files
+6f8a8c9e-1b4d-4e6f-9f2a-3c8e9f2a3c8e.py
+
 ```
