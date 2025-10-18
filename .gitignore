@@ -1,5 +1,10 @@
 ```
-# R plots and generated files
-*.pdf
-*.png
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Random files
+random_*.txt
+random_*.dat
 ```
