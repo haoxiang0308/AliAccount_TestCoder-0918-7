@@ -1,16 +1,23 @@
 ```
-# PowerShell session files
-*.ps1
+# Compiled and build artifacts
+*.fsx
+*.fsscript
+*.fsi
+*.dll
+*.exe
+*.pdb
+*.cache
+
+# Dependencies
+.paket/
+packages/
+bin/
+obj/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-*.env.*
 
 # Editors
 .vscode/
