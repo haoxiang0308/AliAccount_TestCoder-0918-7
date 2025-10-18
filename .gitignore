@@ -1,31 +1,50 @@
 ```
 # Compiled and build artifacts
-*.vcd
-*.fst
-*.log
-*.tmp
-*.out
-*.bin
-*.obj
 *.o
+*.obj
+*.out
 
-# Simulation and build directories
-sim/
-build/
-target/
-dist/
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+# Dependencies
+vendor/
 
 # Logs and temp files
 *.log
 *.tmp
 
-# Backup files
-*~
-\#*\#
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
