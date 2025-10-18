@@ -1,10 +1,14 @@
-```
-# XML files
-*.xml
+```bash
+# Temporary shell scripts
+*.sh~
 
-# Temporary files
-*.tmp
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
