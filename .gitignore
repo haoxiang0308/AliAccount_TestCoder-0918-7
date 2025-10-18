@@ -1,42 +1,75 @@
 ```
-# Rust build artifacts
-target/
-Cargo.lock
-
-# Python build artifacts
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-
-# Dependencies
-.venv/
-venv/
-env/
-pip-log.txt
-pip-selfcheck.json
+# Environment files
+.env
+.env.local
+.env.*
 
 # Logs
 *.log
 
 # Temporary files
 *.tmp
-*.temp
-*~
+*.swp
+*.swo
 
-# Environment files
-.env
-.env.local
-.env.*
-!.env.example
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+coverage/
+htmlcov/
+.coverage
 
-# Editor files
+# Compiled files
+*.pyc
+*.class
+*.o
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
+
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
