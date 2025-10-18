@@ -1,15 +1,21 @@
 ```
-# LaTeX build artifacts
-*.aux
+# PowerShell session files
+*.ps1
+*.psc1
+*.psd1
+*.psm1
+
+# Logs and temp files
 *.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
