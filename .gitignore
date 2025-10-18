@@ -1,1 +1,13 @@
-Nothing should be ignored based on the provided file changes. The added file `check_memory.sh` is a shell script source file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.css.map
+*.css.gz
+*.css.br
+
+# Temp files
+*.tmp
+*.temp
+
+# Logs
+*.log
+```
