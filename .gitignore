@@ -1,42 +1,31 @@
 ```
-# Dependency directories
-libs/
-.gradle/
-target/
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
 
-# Build artifacts
-*.jar
-build/
-dist/
+# Dependencies
+.venv/
+venv/
+node_modules/
 
-# IDE files
-.idea/
-.vscode/
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Editors
+.vscode/
+.idea/
 
-# Python temp files (from the Python script in changes)
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Test and cache directories
-.pytest_cache/
-.mypy_cache/
+# Distribution and build directories
+dist/
+build/
+target/
 ```
