@@ -1,1 +1,4 @@
-(todo_list_component.jsx is a source file, so no ignores needed)
+```
+# Compiled and binary files
+*.ex
+```
