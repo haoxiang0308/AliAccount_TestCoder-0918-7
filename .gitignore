@@ -1,28 +1,30 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-# Dependencies
-.julia/
-.zig-cache/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Tests
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
 
 # Environment
+.venv/
+venv/
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editors
+# Logs
+*.log
+
+# Editor/IDE
 .vscode/
 .idea/
-
-# System files
-.DS_Store
-Thumbs.db
+*.swp
+*.swo
+*.tmp
 ```
