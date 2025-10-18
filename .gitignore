@@ -1,54 +1,23 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# VBA specific ignores
+*.bas.bak
+*.bas~
+*~.bas
+*.frx
 
-# Dependencies
-vendor/
-*.mod
-*.sum
+# Backup files
+*.bak
+*.backup
+*.old
+*.orig
 
-# Logs and temp files
-*.log
+# Temp files
 *.tmp
-*.swp
+*~
+.swp
+.swo
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# OS
+# OS generated files
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python (if present)
-__pycache__/
-*.pyc
-*.pyo
-.Python
-*.so
-*.egg-info/
-.eggs/
-
-# Node.js (if present)
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Go specific
-*.test
-*.prof
-
 ```
