@@ -1,21 +1,12 @@
 ```
-# R-specific files
-*.RData
-*.Rhistory
-*.Rproj.user/
-.Rproj.user/
-.Rapp.history
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
 # Dependencies
-library/
-packrat/
-renv/
-
-# Compiled files
-*.so
-*.o
-*.dll
-*.dylib
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
@@ -30,15 +21,20 @@ renv/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Coverage and testing
+# Coverage
+.coverage
 coverage/
 htmlcov/
-.coverage
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Python specific
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+*.whl
 ```
