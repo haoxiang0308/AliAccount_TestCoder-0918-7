@@ -1,1 +1,6 @@
-Nothing should be ignored since the added files are VBA source files (.bas) which are source code files and not build artifacts, dependencies, or temporary files.
+```
+*.csproj.user
+*.userosscache
+*.sln.docstates
+*.user
+```
