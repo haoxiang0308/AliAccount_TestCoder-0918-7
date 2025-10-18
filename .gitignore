@@ -1,1 +1,5 @@
-(error_stats.pl and log_parser.pl are Perl source files, which are source code files that should not be ignored according to rule 7, and there are no build artifacts, dependencies, or temp files in the change list, so following rule 6, output nothing)
+(reverse_list_function.ex is a source file, so no .gitignore rules needed)
+
+```elixir
+
+```
