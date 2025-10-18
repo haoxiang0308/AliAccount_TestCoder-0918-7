@@ -1,5 +1,27 @@
 ```
-# Generated from file changes
-*.thrift~
-*.thrift.bak
+# Compiled and build artifacts
+*.o
+*.obj
+*.hi
+*.chi
+*.chs
+
+# Dependencies
+.stack-work/
+dist/
+cabal-dist/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
