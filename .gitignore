@@ -1,4 +1,1 @@
-```
-# Protobuf files
-*.proto
-```
+Nothing should be ignored since the added file 'greeting_module.ex' is a source code file (Elixir module) and there are no build artifacts, dependencies, or temporary files in the changes.
