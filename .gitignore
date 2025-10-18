@@ -1,14 +1,12 @@
 ```
 # Compiled and build artifacts
-*.cr
-*.pyc
 *.class
 *.o
+*.obj
 *.exe
 *.dll
 *.so
 *.a
-*.obj
 *.out
 
 # Dependencies
