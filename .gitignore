@@ -1,10 +1,31 @@
 ```
-# XML files
-*.xml
+# Compiled and build artifacts
+*.vcd
+*.fst
+*.log
+*.tmp
+*.out
+*.bin
+*.obj
+*.o
 
-# Temporary files
+# Simulation and build directories
+sim/
+build/
+target/
+dist/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
 *.tmp
 
-# Logs
-*.log
+# Backup files
+*~
+\#*\#
 ```
