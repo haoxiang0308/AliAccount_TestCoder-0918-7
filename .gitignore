@@ -1,1 +1,14 @@
-Nothing to ignore - only a Ruby source file was added.
+```
+# Temporary files
+*.tmp
+temp_*
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# CI/CD
+.gitlab-ci.yml
+*.yml
+```
