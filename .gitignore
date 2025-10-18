@@ -2,7 +2,15 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.out
+*.hi
+*.chi
+*.chs
+
+# Dependencies
+.stack-work/
+.cabal-sandbox/
+dist/
+dist-newstyle/
 
 # Logs and temp files
 *.log
@@ -12,4 +20,8 @@
 # Editors
 .vscode/
 .idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
