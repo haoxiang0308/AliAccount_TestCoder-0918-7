@@ -1,27 +1,15 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.hi
-*.chi
-*.chs
+# Lua compiled files
+*.luac
 
-# Dependencies
-.stack-work/
-.cabal-sandbox/
-dist/
-dist-newstyle/
-
-# Logs and temp files
-*.log
-*.tmp
+# Backup and swap files
+*.bak
 *.swp
+*.swo
 
-# Editors
-.vscode/
-.idea/
+# Log files
+*.log
 
-# System files
-.DS_Store
-Thumbs.db
+# Temporary files
+*.tmp
 ```
