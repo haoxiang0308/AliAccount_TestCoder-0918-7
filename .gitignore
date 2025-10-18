@@ -1,5 +1,4 @@
-(person_class.rb is a source code file, so no .gitignore rules needed)
-
-```ruby
-
+```
+# Configuration and deployment files
+k8s_service_config_random.yaml
 ```
