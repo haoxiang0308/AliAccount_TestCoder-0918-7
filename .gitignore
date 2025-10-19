@@ -1,32 +1,4 @@
-```typescript
-# Compiled and build artifacts
-*.js
-*.js.map
-*.tsbuildinfo
-
-# Dependencies
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Build outputs
-dist/
-build/
-coverage/
-htmlcov/
-.nyc_output/
+```
+# XML files
+*.xml
 ```
