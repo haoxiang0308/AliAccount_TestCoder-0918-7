@@ -1,3 +1,30 @@
-(config_17429179.toml is a config file, so it should not be ignored)
+```
+# Deployment files
+*.yaml
+*.yml
 
-(empty — output nothing)
+# Node.js specific
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*~
+.swp
+.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
