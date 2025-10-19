@@ -1,73 +1,17 @@
-```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.class
+*.ml~*
+*.mli~*
+*.cmo
+*.cmi
+*.cma
+*.cmxa
+*.cmxs
 *.exe
-*.dll
-*.so
-*.a
 *.out
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-.env.*
-
-# Build directories
-dist/
-build/
-target/
-.gradle/
-
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
+*.o
+*.a
 *.so
-.Python
-*.egg-info/
-.eggs/
-.mypy_cache/
-.pytest_cache/
-.coverage
-coverage/
-htmlcov/
-
-# JavaScript/Node
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-jspm_packages/
-
-# Logs
-*.log
-
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
-
-# Editor files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# Compressed files
+*.dll
+*.dylib
 *.zip
 *.gz
 *.tar
@@ -90,15 +34,33 @@ Thumbs.db
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# Coverage
+*.log
+*.tmp
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+*.class
+node_modules/
+venv/
+.venv/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
+.env
+.env.local
+*.env.*
 coverage/
-*.coverage
+htmlcov/
 .coverage
-
-# Distribution / packaging
-.Python
-*.egg
-*.tar.gz
-*.whl
-```
+*.swp
+*.swo
+*.tmp
+*.log
