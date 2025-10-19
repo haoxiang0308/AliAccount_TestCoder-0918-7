@@ -1,34 +1,33 @@
 ```
-# Terraform files
-*.tf
-*.tfvars
-.terraform/
-terraform.tfstate
-terraform.tfstate.backup
-*.tfstate*
-*.tfplan
-*.tflock
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-# Temporary files
-tmp.*/
-*.tmp
-*.temp
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editor/IDE
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python cache
+.mypy_cache/
+.pytest_cache/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
 ```
