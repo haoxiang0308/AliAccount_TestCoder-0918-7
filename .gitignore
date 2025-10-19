@@ -1,23 +1,5 @@
 ```
-# LaTeX build artifacts
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.idx
-*.ind
-*.ilg
-*.pdf
-*.dvi
-*.ps
-*.synctex.gz
-
-# Temporary files
-*.tmp
-*.bak
-*.backup
+# CI/CD
+.gitlab-ci.yml
+*.yml
 ```
