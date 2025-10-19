@@ -3,6 +3,10 @@
 *.pyc
 __pycache__/
 
+# Dependencies
+.venv/
+venv/
+
 # Logs and temp files
 *.log
 *.tmp
@@ -25,9 +29,4 @@ htmlcov/
 # Python cache
 .mypy_cache/
 .pytest_cache/
-
-# Distribution / packaging
-dist/
-build/
-*.egg-info/
 ```
