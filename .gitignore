@@ -1,288 +1,45 @@
-```
+```ruby
 # Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.ear
-*.scala
-*.sbt
-project/
-target/
+*.o
+*.obj
+*.so
+*.a
+*.dylib
+*.dll
 
 # Dependencies
-lib_managed/
-project/project/
-.sbt/
-.sbt.history
+vendor/bundle/
+.bundle/
 
-# Editors
-.idea/
-.vscode/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Coverage reports
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Python artifacts (if any Python files exist)
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
-.egg
+# Gems cache
+*.gem
+.bundle/
 
-# Node artifacts (if any JS/TS files exist)
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Virtual environments
-venv/
-.venv/
-env/
-ENV/
-
-# Testing
-.pytest_cache/
-.mypy_cache/
-.tox/
-.coverage
-coverage.xml
-
-# Compressed files
-*.zip
-*.tar.gz
-*.gz
-*.rar
-*.7z
-*.bz2
-*.xz
-*.tgz
-
-# Temp files
-*.tmp
-*.temp
-*~
-.swp
-.swo
-
-# Gradle
-.gradle/
-build/
-
-# Maven
-target/
-
-# C/C++
-*.o
-*.obj
-*.a
-*.so
-*.dll
-*.exe
-*.out
-
-# Rust
-target/
-Cargo.lock
-
-# Go
-*.o
-*.a
-*.so
-*.exe
-*.out
-go.sum
-go.mod
-
-# Java
-*.class
-*.jar
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-*.war
-*.ear
-......
+# Yard documentation
+.yardoc
 ```
