@@ -1,3 +1,1 @@
-Nothing should be ignored in this case, as the added files are Python source code files (.py) which are source files and should be tracked in version control. There are no build artifacts, dependencies, or temporary files in the change list that would warrant adding ignore rules.
-
-Therefore, the .gitignore should remain empty.
+Nothing to ignore - the change list contains only a shell script file (.sh) which is source code and should not be ignored.
