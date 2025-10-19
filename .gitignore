@@ -1,29 +1,6 @@
 ```
 # Compiled and build artifacts
-*.fsx
-*.fsscript
-*.fsi
-*.dll
-*.exe
-*.pdb
-*.cache
-
-# Dependencies
-.paket/
-packages/
-bin/
-obj/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# OS generated files
-.DS_Store
-Thumbs.db
+*.o
+*.obj
+*.asm
 ```
