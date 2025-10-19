@@ -1,51 +1,35 @@
 ```
-# SQL query files
-*.sql
+# Zig build artifacts
+zig-*/
 
-# Compiled and build artifacts
-*.pyc
-*.class
-*.o
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-dist/
+# Dependencies and build directories
 build/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
+dist/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment files
+.env
+.env.local
+*.env.*
 
 # Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
-*.tmp
 
 # System files
 .DS_Store
 Thumbs.db
-.env
-.env.local
-*.env.*
 
-# Logs and coverage
-*.log
+# Coverage reports
 coverage/
 htmlcov/
-.coverage
 
-# Compressed files
+# Common compressed files
 *.zip
 *.gz
 *.tar
