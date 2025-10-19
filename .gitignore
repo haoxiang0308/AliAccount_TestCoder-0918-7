@@ -1,1 +1,19 @@
-Nothing to output - the added file 'print_numbers.go' is a source code file and should not be ignored.
+```
+# Compiled and build artifacts
+*.css.map
+*.min.css
+*.bundle.css
+
+# Temp files
+*.tmp
+*.temp
+```
+
+Wait, let me reconsider this. The file `7s0vygfsh5.css` appears to be a generated/minified CSS file based on its naming pattern (random string). However, since it's a CSS file and could be a source file, I should be more careful. Let me reconsider:
+
+```
+# Build artifacts
+*.min.css
+*.bundle.css
+*.css.map
+```

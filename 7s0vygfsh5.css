@@ -1,0 +1,50 @@
+/* Rotation animation */
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.rotating-element {
+  animation: rotate 2s linear infinite;
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  margin: 50px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+/* Additional styling for a nice visual effect */
+.rotating-element:hover {
+  animation-duration: 0.5s; /* Faster rotation on hover */
+}
+
+/* Alternative rotation animation with easing */
+@keyframes rotate-ease {
+  0% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(90deg);
+  }
+  50% {
+    transform: rotate(180deg);
+  }
+  75% {
+    transform: rotate(270deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.rotating-ease {
+  animation: rotate-ease 3s ease-in-out infinite;
+}
