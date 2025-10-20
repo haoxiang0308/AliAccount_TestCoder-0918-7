@@ -1,9 +1,19 @@
 ```
-# Environment files
+# Shell script related
+*.sh.swp
+*.sh.swo
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Configuration files
-*.ini
+# Editors
+.vscode/
+.idea/
 ```
