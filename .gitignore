@@ -1,28 +1,19 @@
 ```
-# Configuration files
-*.yml
-*.yaml
-
-# Serverless framework
-.serverless/
-.sls/
-.serverless_plugins/
-
-# Environment
-.env
-.env.local
-*.env.*
+# Rust/Cargo
+target/
+Cargo.lock
+*.rs.bk
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-dist/
-build/
-target/
-.gradle/
+**/node_modules/
+**/.venv/
+**/venv/
+**/__pycache__/
+**/.mypy_cache/
+**/.pytest_cache/
+**/.gradle/
+**/dist/
+**/build/
 
 # Logs and temp files
 *.log
@@ -30,13 +21,16 @@ target/
 *.swp
 *.swo
 
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# OS
+# System
 .DS_Store
 Thumbs.db
 
@@ -44,14 +38,6 @@ Thumbs.db
 coverage/
 htmlcov/
 .coverage
-
-# Python
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-*.so
 
 # Compressed files
 *.zip
@@ -72,4 +58,8 @@ __pycache__/
 *.Z
 *.lz
 *.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
