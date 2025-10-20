@@ -1,21 +1,30 @@
 ```
-# Zig build artifacts
-zig-*/
+# Compiled files
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sib~
+*.sil
+*.sil~
+*.bc
+*.o
+*.obj
 
-# Dependencies and build directories
-build/
-dist/
+# Build artifacts
+.build/
+DerivedData/
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
-# Environment files
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
 *.swp
@@ -24,32 +33,4 @@ dist/
 # System files
 .DS_Store
 Thumbs.db
-
-# Coverage reports
-coverage/
-htmlcov/
-
-# Common compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```
