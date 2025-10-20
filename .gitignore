@@ -1,55 +1,5 @@
-```
-# Compiled Python files
-*.pyc
-__pycache__/
+(variable_block.hcl is a source/config file, so no ignores needed)
 
-# Virtual environments
-venv/
-.venv/
-env/
+```hcl
 
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.pyc
-*.pyo
-*.pyd
-
-# Build/dist directories
-dist/
-build/
-*.egg-info/
-
-# Coverage reports
-.coverage
-htmlcov/
-coverage/
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# MyPy cache
-.mypy_cache/
-
-# Pytest cache
-.pytest_cache/
-
-# Byte-compiled files
-*.pyc
-*.pyo
-__pycache__/
 ```
