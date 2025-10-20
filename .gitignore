@@ -1,25 +1,41 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.app
-*.ez
-ebin/
-_build/
+# OCaml compiled files
+*.cmi
+*.cmo
+*.cmx
+*.cma
+*.cmxa
+*.cmxs
+*.exe
+*.out
+
+# OCaml build artifacts
+_dbuild/
+*.native
+*.byte
 
 # Dependencies
-rebar3/
-.erlang.cookie
+.opam/
+.dune/
+_build/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Coverage
+_coverage/
+htmlcov/
+.coverage
 
 # Environment
 .env
