@@ -1,43 +1,25 @@
 ```
 # Compiled and build artifacts
-*.css
-*.js
-*.min.css
-*.min.js
-*.bundle.js
-dist/
-build/
-out/
-coverage/
-htmlcov/
-.nyc_output/
+*.o
+*.obj
+*.out
+
+# Dependencies
+lib/
+deps/
+.crystal/
+
+# Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-.pytest_cache/
-.mypy_cache/
-.tox/
-.coverage
+# Editors
+.vscode/
+.idea/
 
 # Environment
 .env
 .env.local
 .env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System
-.DS_Store
-Thumbs.db
 ```
