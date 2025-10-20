@@ -1,3 +1,30 @@
-Nothing should be ignored in this case, as the only added file is a Haskell source file (.hs) which is source code and should be tracked in version control. There are no build artifacts, dependencies, or temporary files in the changes that would warrant adding ignore rules.
+```
+# Compiled and build artifacts
+*.tsbuildinfo
+*.js
+*.js.map
+*.d.ts
 
-(empty output)
+# Dependencies
+node_modules/
+
+# Editors
+.vscode/
+.idea/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage and test results
+coverage/
+htmlcov/
+.nyc_output/
+.jest/
+```
