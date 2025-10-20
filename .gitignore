@@ -1,36 +1,26 @@
-```
-# Compiled and build artifacts
-*.swiftmodule
-*.swiftdoc
-*.sib
-*.sib~
-*.bc
-*.o
-*.obj
+```erlang
+% Compiled Erlang files
+*.beam
+*.app
+*.appup
+*.rel
 
-# Dependencies
-Packages/
-.build/
-.derived/
-.Packages/
+% Dependencies
+deps/
+ebin/
 
-# Logs and temp files
+% Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
+% Editors
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# OS
+% System files
 .DS_Store
 Thumbs.db
 ```
