@@ -1,12 +1,1 @@
-```
-# Temporary shell scripts
-*.sh~
-
-# Logs and temp files
-*.tmp
-*.log
-
-# Backup files
-*~
-*.bak
-```
+Nothing should be ignored since only a source code file (.zig) was added.
