@@ -1,49 +1,39 @@
 ```
-# LaTeX build artifacts
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.idx
-*.ind
-*.ilg
-*.pdf
-*.dvi
-*.ps
-*.synctex.gz
-*.fls
-*.fdb_latexmk
-*.synctex
-*.synctex(busy)
-*.nav
-*.snm
-*.vrb
-*.run.xml
-*.bcf
-*.ist
-*.glo
-*.gls
-*.acn
-*.acr
-*.alg
-*.glg
-*.glx
-*.glv
-*.synctex.gz(busy)
-*~
+# Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.ear
+*.apk
+*.aar
 
-# Temporary files
+# Dependencies
+.gradle/
+build/
+target/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Temp files
 *.tmp
-*.bak
-*.backup
-*.swp
-*.swo
+*.temp
+*.log
 
-# System files
+# Environment
+.env
+.env.local
+.env.
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# System
 .DS_Store
 Thumbs.db
 ```
