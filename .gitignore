@@ -1,33 +1,23 @@
 ```
 # Compiled and build artifacts
-*.beam
-*.dump
-*.core
-*.plt
-*.tab
-*.erl~*
+*.o
+*.obj
+*.out
 
 # Dependencies
-_deps/
-_build/
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+nimcache/
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
 
 # Environment
 .env
 .env.local
 *.env.*
-
-# Coverage and test
-.coverage
-coverage/
-eunit/
 ```
