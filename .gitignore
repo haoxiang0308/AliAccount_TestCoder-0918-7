@@ -1,3 +1,49 @@
-(date-format.pipe.ts is a TypeScript source file, which should not be ignored)
+```
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.pdf
+*.dvi
+*.ps
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.synctex
+*.synctex(busy)
+*.nav
+*.snm
+*.vrb
+*.run.xml
+*.bcf
+*.ist
+*.glo
+*.gls
+*.acn
+*.acr
+*.alg
+*.glg
+*.glx
+*.glv
+*.synctex.gz(busy)
+*~
 
-(empty - no output)
+# Temporary files
+*.tmp
+*.bak
+*.backup
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
