@@ -1,10 +1,27 @@
 ```
-# Logs and temp files
-*.log
+# VBA/Office files
+*.bas
+*.vba
+*.vbs
+*.db
+*.accdb
+*.mdb
+*.xls
+*.xlsx
+*.xlsm
+*.xlam
+*.ppt
+*.pptx
+*.doc
+*.docx
+*.dot
+*.dotx
 *.tmp
-*.swp
-
-# Random files
-random_*.txt
-random_*.dat
+*.~*
+*.bak
+*.old
+*.cache
+*.log
+Thumbs.db
+desktop.ini
 ```
