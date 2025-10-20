@@ -1,19 +1,17 @@
 ```
 # Compiled and build artifacts
-*.fsx
-*.fsi
+*.o
+*.obj
 *.exe
 *.dll
 *.so
-*.o
-*.obj
+*.a
 *.out
 
 # Dependencies
-.paket/
-packages/
-bin/
-obj/
+vendor/
+*.mod
+*.sum
 
 # Logs and temp files
 *.log
@@ -24,7 +22,8 @@ obj/
 .vscode/
 .idea/
 
-# OS
-.DS_Store
-Thumbs.db
+# Environment
+.env
+.env.local
+*.env.*
 ```
