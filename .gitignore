@@ -1,28 +1,4 @@
 ```
-# Logs and temp files
-*.log
-server.log
-
-# Temp files
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# System files
-.DS_Store
-Thumbs.db
+# Compiled and build artifacts
+*.v
 ```
