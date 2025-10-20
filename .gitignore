@@ -1,1 +1,5 @@
-(linear_regression_model_2025.py is a source file, no build artifacts, dependencies, or temp files in the changes, so output nothing)
+```
+# Configuration files
+*.yml
+*.yaml
+```
