@@ -1,28 +1,79 @@
 ```
-# Logs and temp files
-*.log
-server.log
+# Julia specific
+*.ji
+*.jl.c
+*.jl.o
+*.jl.so
+*.jl.dylib
+*.jl.dll
+*.jl.lib
+*.jl.a
+*.jl.obj
+*.jl.out
 
-# Temp files
+# Temporary files
 *.tmp
+*.temp
 *.swp
+*.swo
+
+# Logs
+*.log
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Python
+# Build artifacts
+build/
+dist/
+target/
+out/
+
+# Dependencies
+.julia/
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
+node_modules/
+venv/
+.venv/
+.mypy_cache/
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
 
 # System files
 .DS_Store
 Thumbs.db
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
