@@ -1,1 +1,23 @@
-Nothing should be ignored based on the provided file changes, as they only contain source code files (.lua files) without any build artifacts, dependencies, or temporary files.
+```
+# PowerShell and shell script related
+*.ps1
+*.sh
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
