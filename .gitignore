@@ -1,5 +1,33 @@
-(flask_route_gjbhz1ly.py is a source file, so no ignores needed)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-```python
+# Dependencies
+vendor/
+*.mod
+*.sum
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
