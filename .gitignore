@@ -3,6 +3,11 @@
 *.pyc
 __pycache__/
 
+# Dependencies
+.venv/
+venv/
+node_modules/
+
 # Logs and temp files
 *.log
 *.tmp
@@ -17,10 +22,19 @@ __pycache__/
 .vscode/
 .idea/
 
-# VBA/Office files
-*.vba
-*.bas
-*.xlsm
-*.xls
-*.xlsx
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+
+# Build directories
+build/
+dist/
 ```
