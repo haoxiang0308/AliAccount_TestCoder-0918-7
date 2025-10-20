@@ -1,1 +1,4 @@
-Nothing should be ignored since only a single Kotlin source file (.kt) was added and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# GraphQL schema files
+*.graphql
+```
