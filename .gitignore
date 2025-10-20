@@ -1,23 +1,26 @@
-```
-# Erlang/OTP specific
-.eunit/
-.coverage/
-ebin/
-*.beam
-*.dump
-erl_crash.dump
-*.plt
-.erlang.cookie
+```julia
+# Julia-specific ignores
+*.ji
+*.jl.cov
+*.jl.mem
+*.so
+*.dll
+*.dylib
+*.o
+*.a
+*.obj
+
+# Julia build artifacts
+.julia/
+build/
+dist/
 
 # Dependencies
-rebar3
-.rebar3/
-_build/
+deps/
+*.tar.gz
 
-# Logs and temp files
+# Logs
 *.log
-*.tmp
-*.swp
 
 # Environment
 .env
@@ -30,7 +33,11 @@ _build/
 *.swp
 *.swo
 
-# OS specific
+# System files
 .DS_Store
 Thumbs.db
+
+# Coverage
+coverage/
+*.cov
 ```
