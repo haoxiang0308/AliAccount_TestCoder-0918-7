@@ -1,25 +1,4 @@
 ```
-# Build artifacts
-zig-cache/
-zig-out/
-
-# Dependencies
-deps/
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# Compiled and build artifacts
+*.ex
 ```
