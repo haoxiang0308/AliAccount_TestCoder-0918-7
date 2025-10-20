@@ -1,32 +1,39 @@
 ```
-# Temp files and user data
-*.tmp
-*.temp
-user_data_*.txt
+# OCaml build artifacts
+*.cmi
+*.cmo
+*.cmx
+*.cma
+*.cmxa
+*.cmxs
+*.o
+*.a
+*.so
+*.exe
+
+# Dune build directory
+_build/
+_dbuild/
+
+# OPAM local switch
+.opam/
+
+# Merlin configuration
+.merlin
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 
 # Logs
 *.log
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Rust
-target/
-Cargo.lock
-
-# OS
-.DS_Store
-Thumbs.db
+# Temporary files
+*.tmp
 ```
