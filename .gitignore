@@ -1,4 +1,7 @@
 ```
-__pycache__/
-*.pyc
+# JSON files that might be temporary/api responses
+*.json
+
+# If these are API response files, they might be temporary
+api_response.json
 ```
