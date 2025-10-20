@@ -1,23 +1,16 @@
 ```
-# VBA specific ignores
-*.bas.bak
-*.bas~
-*~.bas
-*.frx
+# Compiled and build artifacts
+*.asm
+*.o
+*.obj
+*.out
 
-# Backup files
-*.bak
-*.backup
-*.old
-*.orig
-
-# Temp files
+# Logs and temp files
+*.log
 *.tmp
-*~
-.swp
-.swo
+*.swp
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Editors
+.vscode/
+.idea/
 ```
