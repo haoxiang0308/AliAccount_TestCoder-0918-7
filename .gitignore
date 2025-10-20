@@ -1,11 +1,33 @@
 ```
-# Swap result files
-swap_result_*.txt
+# Compiled and build artifacts
+*.beam
+*.dump
+*.core
+*.plt
+*.tab
+*.erl~*
 
-# Temporary files
-*.tmp
-*.temp
+# Dependencies
+_deps/
+_build/
 
-# Logs
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
 *.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage and test
+.coverage
+coverage/
+eunit/
 ```
