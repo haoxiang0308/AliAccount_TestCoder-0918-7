@@ -1,37 +1,5 @@
-```
-# Compiled and build artifacts
-*.o
-*.asm
-*.obj
-*.out
+(binary_classifier_model.py and jmdizybbiw_binary_classifier.py are source code files, not build artifacts or dependencies)
 
-# Dependencies
-node_modules/
-.venv/
-venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
+```python
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
 ```
