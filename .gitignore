@@ -1,5 +1,8 @@
 ```
-# Database files
-*.ads
-*.adb
+# JSON build artifacts
+*.json
+
+# Temp files
+*.tmp
+*.temp
 ```
