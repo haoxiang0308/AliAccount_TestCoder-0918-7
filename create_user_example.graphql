@@ -1,0 +1,28 @@
+# GraphQL Mutation for Creating a User
+mutation CreateUser($input: CreateUserInput!) {
+  createUser(input: $input) {
+    user {
+      id
+      username
+      email
+      firstName
+      lastName
+      createdAt
+    }
+    errors {
+      field
+      message
+    }
+  }
+}
+
+# Example variables:
+# {
+#   "input": {
+#     "username": "john_doe",
+#     "email": "john.doe@example.com",
+#     "firstName": "John",
+#     "lastName": "Doe",
+#     "password": "securePassword123"
+#   }
+# }
