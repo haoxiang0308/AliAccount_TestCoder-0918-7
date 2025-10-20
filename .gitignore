@@ -1,44 +1,5 @@
 ```
-# Jenkins artifacts
-*.xml
-*.log
-*.txt
-*.out
-*.err
-*.pid
-*.lock
-*.tmp
-
-# Common build artifacts
-build/
-dist/
-target/
-out/
-
-# Dependencies
-node_modules/
-.venv/
-venv/
-__pycache__/
-*.egg-info/
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# System
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-*.out
-*.err
+# CI/CD
+.gitlab-ci.yml
+random_test_*.yml
 ```
