@@ -1,7 +1,27 @@
 ```
-# Swap result files
-swap_result_*.txt
+# SQL query files that might be generated
+*.sql
 
-# Swap template directory
-swap_template/
+# Database related
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
