@@ -1,12 +1,1 @@
-```
-# R plots and generated images
-Rplots.pdf
-*.png
-
-# Temporary files
-*.tmp
-*.swp
-
-# Logs
-*.log
-```
+(useCounter.jsx is a source file, no build artifacts, dependencies, or temp files in the changes - output nothing)
