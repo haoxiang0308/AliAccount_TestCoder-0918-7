@@ -1,0 +1,30 @@
+# Application Configuration
+title = "My Application Configuration"
+
+[application]
+name = "SampleApp"
+version = "1.0.0"
+debug = true
+
+[database]
+host = "localhost"
+port = 5432
+username = "admin"
+password = "secret123"
+database_name = "myapp_db"
+
+[server]
+host = "0.0.0.0"
+port = 8080
+timeout = 30
+
+[logging]
+level = "info"
+file = "app.log"
+max_size = "10MB"
+max_backups = 5
+
+[features]
+enable_cache = true
+enable_auth = true
+enable_api = true
