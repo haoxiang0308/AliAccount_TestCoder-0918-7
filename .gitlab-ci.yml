@@ -1,0 +1,15 @@
+# GitLab CI configuration file
+test:
+  stage: test
+  script:
+    - echo "Running tests..."
+    - # Add your test command here, for example:
+    # npm test
+    # pytest
+    # or whatever testing framework you use
+  artifacts:
+    when: always
+    paths:
+      - test-results.xml  # Adjust path to your test results
+    expire_in: 1 week
+  coverage: '/Coverage: \d+\.\d+%/'

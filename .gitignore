@@ -30,24 +30,37 @@
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
 dist/
 build/
+.mypy_cache/
+.pytest_cache/
 target/
-*.log
-*.tmp
+.gradle/
+
+#Editors and IDEs
+.vscode/
+.idea/
 *.swp
 *.swo
 *.log
-.coverage
-coverage/
-htmlcov/
-.mypy_cache/
-.pytest_cache/
-__pycache__/
+*.tmp
+
+#Environment files
 .env
 .env.local
 .env.*
-.vscode/
-.idea/
+
+#Coverage and test artifacts
+coverage/
+htmlcov/
+.coverage
+
+#System files
 .DS_Store
 Thumbs.db
