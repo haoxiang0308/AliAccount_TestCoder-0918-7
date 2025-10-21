@@ -1,43 +1,61 @@
-```
-# Compiled and build artifacts
-*.js
-*.min.js
-*.bundle.js
+#Compiled and build artifacts
+*.pyc
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 dist/
 build/
+target/
+.mypy_cache/
+.pytest_cache/
 coverage/
+htmlcov/
+.coverage
 
-# Dependencies
+#Dependencies
+venv/
+.venv/
 node_modules/
-.npm/
-.yarn/
-bower_components/
+julia-*/
+zig*/
+.gradle/
 
-# Logs and temp files
-*.log
-*.tmp
-*.temp
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-.env.
-.envrc
-
-# Editors
+#Editors and IDEs
 .vscode/
 .idea/
 *.swp
 *.swo
+*.log
+*.tmp
 
-# OS
-.DS_Store
-Thumbs.db
-
-# Test artifacts
-*.test.js
-*.spec.js
-test-results/
-```
+#Environment files
+.env
+.env.local
+.env.*
