@@ -1,0 +1,16 @@
+# GitLab CI configuration file
+stages:
+  - test
+
+test_job:
+  stage: test
+  script:
+    - echo "Running tests..."
+    - # Add your test commands here, for example:
+    - # npm test
+    - # pytest
+    - # ./gradlew test
+  artifacts:
+    when: always
+    reports:
+      junit: # Add path to JUnit test results if available
