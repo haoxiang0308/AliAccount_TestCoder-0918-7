@@ -8,6 +8,10 @@
 *.so
 *.a
 *.out
+*.log
+*.tmp
+*.swp
+*.swo
 *.zip
 *.gz
 *.tar
@@ -30,15 +34,6 @@
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-*.log
-*.tmp
-*.swp
-*.swo
-.DS_Store
-Thumbs.db
-coverage/
-htmlcov/
-.coverage
 
 #Dependencies
 node_modules/
@@ -60,3 +55,12 @@ target/
 .env
 .env.local
 .env.*
+
+#Coverage and test artifacts
+coverage/
+htmlcov/
+.coverage
+
+#System files
+.DS_Store
+Thumbs.db
