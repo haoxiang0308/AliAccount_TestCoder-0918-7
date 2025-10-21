@@ -1,42 +1,76 @@
-```
-# Dependency directories
-libs/
-.gradle/
-target/
-
-# Build artifacts
-*.jar
-build/
-dist/
-
-# IDE files
-.idea/
-.vscode/
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Python temp files (from the Python script in changes)
+#Compiled and build artifacts
 *.pyc
-__pycache__/
-*.pyo
-*.pyd
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.class
+*.jar
+*.war
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
-# Coverage reports
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+target/
+.gradle/
+.julia/
+.julia-*/
+.jl/
+julia-*/
+zig*/
+
+#Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+*.cache
+*.coverage
 coverage/
 htmlcov/
-.coverage
 
-# Test and cache directories
-.pytest_cache/
-.mypy_cache/
-```
+#Environment files
+.env
+.env.local
+.env.*
+
+#Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.tmp
+
+#System files
+.DS_Store
+Thumbs.db
