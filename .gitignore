@@ -1,48 +1,23 @@
-```
-# Compiled files
-*.pyc
-*.class
-*.o
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
+# Shell script files
+*.sh
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-dist/
-build/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-
-# Editor/IDE files
-.vscode/
-.idea/
+# Temporary and log files
+*.tmp
+*.log
 *.swp
 *.swo
-*.tmp
 
-# System files
+# Editor backup files
+*~
+
+# OS generated files
 .DS_Store
 Thumbs.db
+
+# Environment files
 .env
 .env.local
-*.env.*
-
-# Logs
-*.log
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
+.env.*
 
 # Compressed files
 *.zip
@@ -67,4 +42,3 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
