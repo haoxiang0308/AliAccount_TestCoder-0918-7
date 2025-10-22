@@ -1,17 +1,3 @@
 ```
-# Vue.js project
-dist/
-build/
-.node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-.env.local
-.env.*
-.env
-.DS_Store
-*.log
-tmp/
-coverage/
-.nyc_output/
+
 ```
