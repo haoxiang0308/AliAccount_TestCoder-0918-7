@@ -1,0 +1,67 @@
+# Makefile for C++ project
+
+# Compiler
+CXX = g++
+
+# Compiler flags
+CXXFLAGS = -Wall -Wextra -std=c++17 -g
+
+# Directories
+SRCDIR = src
+OBJDIR = obj
+BINDIR = bin
+
+# Source files
+SOURCES = $(wildcard $(SRCDIR)/*.cpp)
+OBJECTS = $(SOURCES:$(SRCDIR)/%.cpp=$(OBJDIR)/%.o)
+TARGET = $(BINDIR)/main
+
+# Test files
+TEST_SOURCES = $(wildcard $(SRCDIR)/test/*.cpp)
+TEST_TARGET = $(BINDIR)/test
+
+.PHONY: all build test clean
+
+# Default target
+all: build
+
+# Build target
+build: $(TARGET)
+
+# Create directories if they don't exist
+$(OBJDIR):
+	mkdir -p $(OBJDIR)
+
+$(BINDIR):
+	mkdir -p $(BINDIR)
+
+# Compile source files
+$(OBJDIR)/%.o: $(SRCDIR)/%.cpp | $(OBJDIR)
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+# Link executable
+$(TARGET): $(OBJECTS) | $(BINDIR)
+	$(CXX) $(CXXFLAGS) $^ -o $@ 
+
+# Test target
+test: $(TEST_TARGET)
+	./$(TEST_TARGET)
+
+$(TEST_TARGET): $(OBJECTS) $(TEST_SOURCES:$(SRCDIR)/test/%.cpp=$(OBJDIR)/test/%.o) | $(OBJDIR) $(BINDIR)
+	mkdir -p $(OBJDIR)/test
+	$(CXX) $(CXXFLAGS) $(OBJECTS) $(TEST_SOURCES) -o $@
+
+# Clean target
+clean:
+	rm -rf $(OBJDIR)
+	rm -f $(TARGET)
+	rm -f $(TEST_TARGET)
+	@echo "Cleaned build artifacts"
+
+# Help target
+help:
+	@echo "Available targets:"
+	@echo "  build  - Compile the project"
+	@echo "  test   - Run tests"
+	@echo "  clean  - Remove build artifacts"
+	@echo "  help   - Show this help message"
