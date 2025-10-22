@@ -1,5 +1,16 @@
-(flask_route_gjbhz1ly.py is a source file, so no ignores needed)
+# SQL files
+*.sql
 
-```python
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
-```
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+.env.
