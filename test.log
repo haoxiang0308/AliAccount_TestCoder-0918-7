@@ -1,0 +1,10 @@
+2023-10-22 10:00:00 INFO Application started
+2023-10-22 10:01:23 ERROR Database connection failed
+2023-10-22 10:02:45 WARNING Low memory detected
+2023-10-22 10:03:12 INFO User login successful
+2023-10-22 10:04:33 ERROR Failed to process request
+2023-10-22 10:05:47 CRITICAL System failure
+2023-10-22 10:06:21 INFO Recovery initiated
+2023-10-22 10:07:55 ERROR Exception in module
+2023-10-22 10:08:12 WARNING Disk space low
+2023-10-22 10:09:33 FATAL Server crash
