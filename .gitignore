@@ -1,7 +1,2 @@
 ```
-# CI/CD
-.gitlab-ci.yml
-
-# Test files
-random_tests_*.yml
 ```
