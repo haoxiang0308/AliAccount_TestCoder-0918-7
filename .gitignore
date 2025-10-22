@@ -1,14 +1,2 @@
-```
-# Shell script backups
-*.sh.bak
-*.sh~
-*.bak
-
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# Logs
-*.log
-```
+# Generated TypeScript file
+profile_lG2999gZ.ts
