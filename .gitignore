@@ -1,37 +1,62 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# Solidity contract files
+*.sol
 
-# Dependencies
-.bundle/
-vendor/bundle/
-*.gem
-.ruby-version
+# IDE and editor files
+.vscode/
+.idea/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Editors
-.vscode/
-.idea/
-*.swp
 *.swo
 
-# System files
+# Environment files
+.env
+.env.local
+.env.*
+
+# Build artifacts
+build/
+dist/
+target/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.mypy_cache/
+
+# Node.js dependencies
+node_modules/
+
+# OS generated files
 .DS_Store
 Thumbs.db
 
-# Ruby specific
-*.rbc
-capybara-*.html
-.rake
-pkg/
-```
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
