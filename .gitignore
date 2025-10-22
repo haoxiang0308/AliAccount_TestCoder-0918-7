@@ -1,13 +1,46 @@
-#Compiled and build artifacts
+# JavaScript project files
+*.js
+*.js.map
+*.min.js
+*.min.js.map
+
+# Node.js dependencies
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# Build artifacts
+dist/
+build/
+.out
+.exe
+.dll
+.so
+.a
+.obj
+.o
+
+# Python cache
+__pycache__/
 *.pyc
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -30,34 +63,3 @@
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-#Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-dist/
-build/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-julia-*/
-zig*/
-#Editors and IDEs
-.vscode/
-.idea/
-*.swp
-*.swo
-*.log
-*.tmp
-#Environment files
-.env
-.env.local
-.env.*
-#System files
-.DS_Store
-Thumbs.db
-#Coverage and test artifacts
-coverage/
-htmlcov/
-.coverage
