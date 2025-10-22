@@ -1,21 +1,22 @@
-```
-# PowerShell session files
-*.ps1
-*.psc1
-*.psd1
-*.psm1
+# Images
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.gif
+*.webm
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
 
 # Environment
 .env
 .env.local
 .env.*
-
-# Editors
-.vscode/
-.idea/
-```
