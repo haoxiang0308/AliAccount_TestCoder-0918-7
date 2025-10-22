@@ -1,14 +1,16 @@
-```
-#Temp files
-*.tmp
-*.temp
-tmp.*
+# PowerShell scripts
+*.ps1
+*.sh
 
-#Logs
+# Temporary files
+*.tmp
 *.log
 
-#Environment
+# Editors
+.vscode/
+.idea/
+
+# Environment files
 .env
 .env.local
 .env.*
-```
