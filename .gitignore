@@ -1,14 +1,2 @@
 ```
-#Temp files
-*.tmp
-*.temp
-tmp.*
-
-#Logs
-*.log
-
-#Environment
-.env
-.env.local
-.env.*
 ```
