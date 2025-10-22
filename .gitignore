@@ -1,34 +1,15 @@
 ```
-# VBA files
-*.vba
-
-# Backup files
-*~
-
-# Compiled files
-*.bin
-*.dll
-*.exe
-*.obj
-*.o
-
-# Logs and temp files
+# Temporary and system files
+temp_filename.txt
+*.ps1
+.DS_Store
+Thumbs.db
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-*.env.*
+*.swo
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
 ```
