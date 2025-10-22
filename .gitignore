@@ -1,1 +1,19 @@
-Nothing should be ignored based on the provided file changes. The added file 'vO7cQir4.rb' is a Ruby source code file, which should not be ignored. There are no build artifacts, dependencies, or temporary files in the changes that require ignoring.
+# Dart files
+*.dart.*.tmp
+*.dart.snapshot
+*.dart.js
+*.dart.map
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+.env.*
