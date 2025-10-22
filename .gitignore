@@ -1,14 +1,2 @@
-```
-# Generated from file changes
-# Thrift generated files
-*.py
-*.js
-*.java
-*.go
-*.cpp
-*.rb
-*.php
-*.c
-*.h
-gen-*/
+.kxz4MIDRGN.cs
 ```
