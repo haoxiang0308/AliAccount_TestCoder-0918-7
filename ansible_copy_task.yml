@@ -1,0 +1,9 @@
+---
+- name: Copy file with random name
+  hosts: localhost
+  tasks:
+    - name: Copy file with random name
+      copy:
+        src: /etc/hosts
+        dest: "/tmp/hosts_copy_{{ 999999 | random | to_uuid }}.txt"
+      delegate_to: localhost
