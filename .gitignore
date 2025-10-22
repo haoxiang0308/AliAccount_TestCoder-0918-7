@@ -1,18 +1,14 @@
 ```
-# Compiled and build artifacts
-*.pl~
-
-# Logs and temp files
+# Temporary or log files
+temp_filename.txt
 *.log
 *.tmp
 *.swp
 
-# Editors
+# Editor files
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
+# Perl script (assuming it's not a source file)
+*.pl
 ```
