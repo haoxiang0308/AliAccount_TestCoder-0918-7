@@ -43,24 +43,21 @@ build/
 target/
 .gradle/
 
-#Editors and IDEs
-.vscode/
-.idea/
-*.swp
-*.swo
+#Logs and temp files
 *.log
 *.tmp
+*.swp
+*.swo
 
-#Environment files
+#Environment
 .env
 .env.local
 .env.*
 
-#System files
+#Editors
+.vscode/
+.idea/
+
+#System/OS files
 .DS_Store
 Thumbs.db
-
-#Coverage and test artifacts
-coverage/
-htmlcov/
-.coverage
