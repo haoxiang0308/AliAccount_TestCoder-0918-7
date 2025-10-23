@@ -42,8 +42,6 @@ build/
 .pytest_cache/
 target/
 .gradle/
-julia-*/
-zig*/
 
 # Editors and IDEs
 .vscode/
@@ -58,11 +56,11 @@ zig*/
 .env.local
 .env.*
 
-# Coverage and test artifacts
-coverage/
-htmlcov/
-.coverage
-
 # System files
 .DS_Store
 Thumbs.db
+
+# Coverage and test output
+coverage/
+htmlcov/
+.coverage
