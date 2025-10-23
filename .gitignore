@@ -2,11 +2,11 @@
 *.pyc
 *.class
 *.o
-*.obj
 *.exe
 *.dll
 *.so
 *.a
+*.obj
 *.out
 *.log
 *.tmp
