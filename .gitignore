@@ -1,62 +1,13 @@
-# Hardware description files
-*.v
-*.sv
-*.vhd
-*.vhdl
-*.edf
-*.pcf
-*.sdc
-*.tcl
-*.xdc
-*.qsf
-*.qys
-*.sdc
-*.sdf
-*.vcd
-*.fst
-*.gpi
-*.csv
-*.dat
-*.txt
-*.log
-*.tmp
-*.swp
-*.swo
-*.bak
-*.orig
-*.rej
-# System files
-.DS_Store
-Thumbs.db
-# Editors
-.vscode/
-.idea/
-# Build artifacts
-build/
-dist/
+#Compiled and build artifacts
+*.pyc
+*.class
 *.o
 *.obj
-*.a
-*.so
-*.dylib
-*.dll
 *.exe
+*.dll
+*.so
+*.a
 *.out
-# Logs
-*.log
-# Environment
-.env
-.env.local
-.env.*
-# Dependencies
-node_modules/
-venv/
-.venv/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-# Compressed files
 *.zip
 *.gz
 *.tar
@@ -79,3 +30,33 @@ target/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+#Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.tmp
+
+#Environment files
+.env
+.env.local
+.env.*
+
+#Coverage and test artifacts
+coverage/
+htmlcov/
+.coverage
