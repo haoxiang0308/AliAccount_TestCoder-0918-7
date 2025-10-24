@@ -1,41 +1,36 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# Zig build artifacts
+zig-cache/
+zig-out/
 *.o
 *.obj
-*.class
-*.exe
-*.dll
-*.so
-*.a
-*.out
 
 # Dependencies
+node_modules/
 .venv/
 venv/
-node_modules/
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
+__pycache__/
+*.pyc
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
+
+# Build and distribution
+build/
+dist/
+target/
+.gradle/
 
 # System files
 .DS_Store
