@@ -1,15 +1,1 @@
-```
-# Lua compiled files
-*.luac
-
-# Backup and swap files
-*.bak
-*.swp
-*.swo
-
-# Log files
-*.log
-
-# Temporary files
-*.tmp
-```
+Nothing should be ignored since the added files are Lua source code files (.lua) which are source files and should be tracked in version control.
