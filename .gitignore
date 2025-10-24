@@ -1,4 +1,7 @@
 ```
-# Compiled and build artifacts
-*.ex
+# Temporary files
+*.tmp
+
+# Generated HTML files
+random_form_*.html
 ```
