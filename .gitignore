@@ -1,48 +1,15 @@
-# Images
-*.jpg
-*.jpeg
-*.png
-*.bmp
-*.gif
-*.webm
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
+*.nimble
+.nimble/
+nimcache/
+*.o
+*.obj
+*.out
+*.exe
+*.dll
 *.so
-*.egg-info/
-.dist/
-
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*.log
-*.tmp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Build
-dist/
-build/
-target/
-*.class
-
-# Logs
-*.log
-
-# Temp
-*.tmp
-*.temp
-
-# Compressed
+*.a
+*.lib
+*.dylib
 *.zip
 *.gz
 *.tar
@@ -65,3 +32,26 @@ target/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+*.log
+*.tmp
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+coverage/
+htmlcov/
+.coverage
+.mypy_cache/
+.pytest_cache/
+__pycache__/
+node_modules/
+venv/
+.venv/
+target/
+.gradle/
+dist/
+build/
+julia-*/
+zig*/
