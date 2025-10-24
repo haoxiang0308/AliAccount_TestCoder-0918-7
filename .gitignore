@@ -1,31 +1,72 @@
-# Kotlin build artifacts
-*.class
-*.jar
-*.war
-*.ear
-*.log
-# Gradle
-.gradle/
-build/
-# IDE
-.idea/
-.vscode/
-# Temporary files
-*.tmp
-*.swp
-# Environment files
+```
+# Environment
 .env
 .env.local
-.env.*
-# System files
+*.env.*
+
+# Logs
+*.log
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build artifacts
+dist/
+build/
+target/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# System
 .DS_Store
 Thumbs.db
-# Generated files
-temp_uuid.txt
-*.kt
-69ef33ae-cd0a-416b-b656-ef709c629e73.kt
-create_random_kt_file.kt
-network_request_example.kt
-run_network_request.kts
-build.gradle
-settings.gradle
+
+# Testing/coverage
+.coverage
+coverage/
+htmlcov/
+.mypy_cache/
+.pytest_cache/
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+```
