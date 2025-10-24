@@ -1,26 +1,8 @@
 ```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
-*.out
+# CI/CD
+.gitlab-ci.yml
 
-# Dependencies
-target/
-lib/
-*.jar
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
+# YAML files
+*.yml
+*.yaml
 ```
