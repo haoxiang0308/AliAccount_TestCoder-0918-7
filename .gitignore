@@ -1,12 +1,21 @@
 ```
-# Temporary shell scripts
-*.sh~
-
-# Logs and temp files
+# Temporary files
 *.tmp
+*.swp
+
+# Logs
 *.log
 
-# Backup files
-*~
-*.bak
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swo
+
+# Generated files
+point_GG5q6O.swift
 ```
