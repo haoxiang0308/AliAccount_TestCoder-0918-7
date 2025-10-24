@@ -1,32 +1,21 @@
 ```
 # Compiled and build artifacts
-*.swiftmodule
-*.swiftdo
-*.o
-*.obj
-
+*.dart.js
+*.js
+*.map
+build/
 # Dependencies
-Pods/
-Carthage/
-.build/
-
+.pub/
+.dart_tool/
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
 # Environment
 .env
 .env.local
-.env.*
-
+*.env.*
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
 ```
