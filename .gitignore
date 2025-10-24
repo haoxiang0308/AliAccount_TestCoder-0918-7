@@ -1,13 +1,84 @@
-#Compiled and build artifacts
+```
+# Docker-related
+*.dockerfile
+Dockerfile.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Python
+__pycache__/
 *.pyc
-*.class
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/modules/
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+.DS_Store
+Thumbs.db
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+node_modules/
+dist/
+build/
+.nyc_output
+coverage/
+*.lcov
+.npm
+.tamperjs
+.tamperjs.*
+.tamperignore
+.tamperignore.*
+.tamper
+.tamper.*
+
+# Compiled and build artifacts
 *.o
-*.exe
-*.dll
+*.obj
 *.so
 *.a
-*.obj
+*.dll
+*.exe
 *.out
+*.class
+target/
+.gradle/
+build/
+dist/
+tmp/
+temp/
+
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -30,32 +101,30 @@
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-*.log
-*.tmp
-*.swp
-*.swo
-*.env
-*.env.*
-.env.local
+
+# System files
 .DS_Store
 Thumbs.db
-.coverage
-coverage/
-htmlcov/
-#Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-dist/
-build/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-#Editors and IDEs
-.vscode/
-.idea/
-#Generated directories
-*.log
-*.tmp
+ehthumbs.db
+Icon?
+.directory
+*.nib
+*~
+.DS_Store?
+.Trashes
+.AppleDouble
+.LSOverride
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.com.apple.timemachine.supported
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+```
