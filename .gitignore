@@ -1,3 +1,16 @@
-(useCounterHook.jsx is a source file, so no ignores needed)
+```
+# Temporary files
+*.tmp
 
-(empty)
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Backup files
+*.bak
+*~
+```
