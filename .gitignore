@@ -1,3 +1,5 @@
-(config_9331ddff268e.toml is a config file, so it should not be ignored)
-
-(empty — output nothing)
+```
+# Configuration files
+*.yml
+*.yaml
+```
