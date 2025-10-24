@@ -1,20 +1,18 @@
 ```
-# Terraform
-.terraform/
-*.tfstate
-*.tfstate.*
-*.tfvars
-*.tfplan
-*.lock.hcl
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+build/
+dist/
 
 # Dependencies
-.terraform.lock.hcl
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Environment
+__pycache__/
+*.pyc
+*.pyo
+.Python
+venv/
+.venv/
 .env
 .env.local
 *.env.*
@@ -24,8 +22,17 @@
 .idea/
 *.swp
 *.swo
+*.tmp
 
-# OS
+# Logs
+*.log
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# OS generated files
 .DS_Store
 Thumbs.db
 ```
