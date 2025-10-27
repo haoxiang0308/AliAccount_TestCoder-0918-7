@@ -1,42 +1,31 @@
 ```
-# Temporary files
-*.tmp
-*.sh
+# Compiled and build artifacts
+*.mex*
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
+*.a
 
-# Logs
+# Dependencies
+*.mat
+*.fig
+*.m~
+
+# Logs and temp files
 *.log
-
-# Environment
-.env
-.env.local
-.env.*
+*.tmp
+*.swp
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Dependencies
-node_modules/
-.venv/
-venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-
-# Build artifacts
-dist/
-build/
-target/
-*.pyc
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# System files
-.DS_Store
-Thumbs.db
+# MATLAB specific
+*.fig
+*.mat
+*.m~
 ```
