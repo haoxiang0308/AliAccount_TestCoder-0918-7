@@ -1,6 +1,4 @@
 ```
-# Zig build artifacts
-zig-cache/
-*.zig-cache
-.zig/
+# Compiled and build artifacts
+*.pp
 ```
