@@ -1,25 +1,26 @@
 ```
 # Compiled and build artifacts
-*.plc
-*.plx
-*.pmc
-*.pbc
+*.pyc
+__pycache__/
+*.o
+*.obj
 
 # Dependencies
-cpan/
-local/
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-
 # Environment
 .env
 .env.local
 *.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
