@@ -1,1 +1,47 @@
-Nothing needs to be added to .gitignore since only a Kotlin source file (filterStrings.kt) was added, and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Swift build artifacts
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.o
+*.a
+*.dylib
+*.so
+*.bundle
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+*.xcuserdatad/
+*.xcscheme/
+*.xccheckout
+
+# Build directories
+build/
+DerivedData/
+
+# Temporary files
+*.tmp
+*.log
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+*.coverage
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
