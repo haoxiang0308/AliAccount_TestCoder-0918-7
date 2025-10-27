@@ -1,0 +1,55 @@
+/* CSS Rotation Animation */
+.rotating-element {
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  margin: 50px auto;
+  animation: rotate 2s linear infinite;
+  border-radius: 10px;
+}
+
+/* Alternative rotating element with different shape */
+.rotating-circle {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(45deg, #e74c3c, #f39c12);
+  margin: 50px auto;
+  animation: rotate 3s ease-in-out infinite;
+  border-radius: 50%;
+}
+
+/* Keyframes for rotation animation */
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Multiple rotation effects */
+.spinner {
+  width: 60px;
+  height: 60px;
+  border: 5px solid rgba(0, 0, 0, 0.1);
+  border-top: 5px solid #3498db;
+  border-radius: 50%;
+  animation: spin 1.2s linear infinite;
+  margin: 50px auto;
+}
+
+@keyframes spin {
+  0% { 
+    transform: rotate(0deg); 
+  }
+  100% { 
+    transform: rotate(360deg); 
+  }
+}
+
+/* Container for demonstration */
+.container {
+  text-align: center;
+  padding: 20px;
+}
