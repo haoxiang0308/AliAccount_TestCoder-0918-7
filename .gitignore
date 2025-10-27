@@ -1,22 +1,42 @@
 ```
-# System files
-.DS_Store
-Thumbs.db
+# TypeScript/JavaScript build artifacts
+*.js
+*.js.map
+*.tsbuildinfo
 
-# Environment files
+# Dependencies
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
 .env
 .env.local
 *.env.*
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-*.tmp
 
-# Logs
-*.log
+# Coverage
+coverage/
+htmlcov/
+*.coverage
+
+# Python artifacts (if any Python files exist)
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Build directories
+dist/
+build/
+target/
+out/
+lib/
 
 # Compressed files
 *.zip
@@ -41,4 +61,33 @@ Thumbs.db
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE specific
+*.swp
+*.swo
+
+# Cache directories
+.cache/
+.mypy_cache/
+.pytest_cache/
+.nyc_output/
+coverage/
+
+# Gradle
+.gradle/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Temporary files
+*.tmp
+*~
+.DS_Store
 ```
