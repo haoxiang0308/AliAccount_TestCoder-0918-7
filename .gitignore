@@ -4,49 +4,20 @@
 __pycache__/
 *.o
 *.obj
-*.class
-*.exe
+*.mat
+*.mex*
+*.oct
+*.mexw*
+*.mexa*
+*.mexmaci*
+*.mexmac*
 *.dll
 *.so
-*.a
-*.out
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-.env.*
-
-# Build directories
-dist/
-build/
-target/
-.gradle/
-.cargo/
-.mypy_cache/
-.pytest_cache/
-coverage/
-htmlcov/
-
-# Editors and IDEs
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# Temp files
-*.tmp
-
-# Compressed files
+*.dylib
+*.class
+*.jar
+*.war
+*.ear
 *.zip
 *.gz
 *.tar
@@ -69,4 +40,41 @@ Thumbs.db
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+.julia/
+.julia-*/
+.zig/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+*.bak
+*.backup
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
