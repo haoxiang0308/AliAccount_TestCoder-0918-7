@@ -1,1 +1,3 @@
-Nothing should be ignored based on the provided file changes, as they are only Python source files (.py) which are legitimate project files that should be tracked in version control.
+(memory_check.sh is a shell script file, which is source code and should not be ignored)
+
+(empty)
