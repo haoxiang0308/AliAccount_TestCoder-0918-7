@@ -1,34 +1,25 @@
 ```
 # Compiled and build artifacts
-*.css.map
-*.min.css
-*.bundle.css
+*.plc
+*.plx
+*.pmc
+*.pbc
 
-# Cache and temp files
-*.tmp
-*.temp
+# Dependencies
+cpan/
+local/
 
-# Logs
+# Logs and temp files
 *.log
-
-# Environment
-.env
-.env.local
-.env.*
+*.tmp
+*.swp
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Dependencies
-node_modules/
-__pycache__/
-*.egg-info/
-dist/
-build/
-target/
-.venv/
-venv/
+# Environment
+.env
+.env.local
+*.env.*
 ```
