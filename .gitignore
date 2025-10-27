@@ -1,6 +1,4 @@
 ```
-# Puppet-specific ignores
-*.pp.bak
-*.pp~
-.r10k/
+# CI/CD
+.gitlab-ci.yml
 ```
