@@ -1,6 +1,1 @@
-```
-# Puppet-specific ignores
-*.pp.bak
-*.pp~
-.r10k/
-```
+Nothing should be ignored based on the provided file changes. The added file 'tt9pzEZG0h.rb' is a source code file (Ruby file) which should not be ignored.
