@@ -1,1 +1,5 @@
-Nothing to ignore - the added file 'get-user-info.ps1' is a PowerShell script source file and should not be ignored.
+```
+# CI/CD
+.gitlab-ci.yml
+test-job-*.yml
+```
