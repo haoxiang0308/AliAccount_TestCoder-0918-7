@@ -1,6 +1,2 @@
-```
-# Zig build artifacts
-zig-cache/
-*.zig-cache
-.zig/
-```
+# Examples
+*.md
