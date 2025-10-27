@@ -1,28 +1,18 @@
-```r
-# R build artifacts
-.Rproj.user/
-.Rhistory
-.RData
-*.RData
-*.rds
-*.Rds
-*.rda
-*.Rda
+```
+# Compiled and build artifacts
+*.js
 
-# R packages and dependencies
-.packrat/
-renv/library/
-renv/staging/
-renv/activate.R
-
-# Temporary files
-*.tmp
-*.temp
-*~
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# Environment files
-.Renviron
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
