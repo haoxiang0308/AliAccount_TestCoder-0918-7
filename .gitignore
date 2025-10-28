@@ -1,5 +1,1 @@
-```
-# Dependencies
-zig-*/
-```
-zig.tar.xz
+Nothing should be ignored - the added files are source code files (.f90) which should be tracked in version control.
