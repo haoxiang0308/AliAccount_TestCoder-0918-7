@@ -1,1 +1,3 @@
-Nothing to ignore - the added file 'get-user-info.ps1' is a PowerShell script source file and should not be ignored.
+(postgres_connection_12345.py is a source file, so no ignores needed)
+
+(empty output)
