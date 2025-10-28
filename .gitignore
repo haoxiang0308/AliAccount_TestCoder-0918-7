@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore for this change list, as it only contains a Python source file (`flask_app_8f3e2a9b.py`) which should not be ignored.
+Nothing should be ignored based on the provided file changes. The added file `listLength.hs` is a source code file (Haskell) and should not be ignored.
