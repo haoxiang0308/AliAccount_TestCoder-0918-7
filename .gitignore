@@ -1,4 +1,8 @@
 ```
-# Compiled and build artifacts
-*.zig
+# Temporary files
+*.tmp
+tmp.*
+
+# XML files that might be temporary/config
+tmp.*.xml
 ```
