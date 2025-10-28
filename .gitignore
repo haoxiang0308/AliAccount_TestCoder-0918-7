@@ -1,4 +1,30 @@
 ```
 # Compiled and build artifacts
-*.zig
+*.fsi
+*.fsx
+*.exe
+*.dll
+*.so
+*.o
+*.obj
+*.out
+
+# Dependencies
+.paket/
+.packages/
+bin/
+obj/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# F# specific
+*.userprefs
+*.cache
 ```
