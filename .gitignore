@@ -1,1 +1,87 @@
-Nothing to output - the change list contains only a source code file (.java) and no build artifacts, dependencies, or temp files that need to be ignored.
+```
+# Compiled and build artifacts
+*.ji
+*.o
+*.obj
+*.out
+*.so
+*.dll
+*.exe
+*.class
+*.pyc
+*.pyo
+*.jar
+*.war
+*.zip
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+
+# Dependencies
+.julia/
+julia-*/
+deps/
+dist/
+build/
+target/
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+.Python
+env/
+env.bak/
+venv.bak/
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*
+.envrc
+
+# Editors
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+*.coverage
+.coverage.*
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# PyTest
+.pytest_cache/
+
+# Gradle
+.gradle/
+build/
+
+# System files
+.DS_Store
+ehthumbs.db
+Icon?
+Thumbs.db
+```
