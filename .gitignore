@@ -1,33 +1,48 @@
 ```
 # Compiled and build artifacts
-target/
+*.pyc
+__pycache__/
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
 
 # Dependencies
-Cargo.lock
-vendor/
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-
 # Environment
 .env
 .env.local
 *.env.*
 
-# Rust-specific
-**/target/
-Cargo.lock
+# Editors
+.vscode/
+.idea/
+
+# Test files
+*.py.class
+*.pyc.class
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+*.whl
+*.py.class
+*.pyc.class
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+*.whl
 ```
