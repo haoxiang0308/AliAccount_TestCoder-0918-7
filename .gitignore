@@ -1,26 +1,8 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
+# GraphQL schema files (if generated)
+*.graphql
 
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
+# If this is a generated schema file, you might want to ignore it
+# Otherwise, remove this line if it's a source file
+user_schema_*.graphql
 ```
