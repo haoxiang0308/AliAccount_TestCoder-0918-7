@@ -1,54 +1,59 @@
-```
-# Jenkins artifacts
-Jenkinsfile
+```fsharp
+# Bytecode and compiled files
+*.fsi
+*.fsx
+*.fsscript
+*.exe
+*.dll
+*.so
+*.dylib
+*.class
+*.pyc
+*.pyo
+*.o
+*.obj
+*.out
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
+# Build and distribution directories
+bin/
+obj/
 dist/
 build/
 target/
-.gradle/
+release/
+debug/
+
+# Dependencies
+node_modules/
+packages/
+.paket/
+.fake/
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+*.log
 
 # System files
 .DS_Store
 Thumbs.db
+.env
+.env.local
+*.env.*
 
-# Compiled files
-*.pyc
-*.class
-*.o
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
-
-# Coverage
+# Cache directories
+__pycache__/
+.pycache/
+.mypy_cache/
+.pytest_cache/
+.coverage
 coverage/
 htmlcov/
-.coverage
 
-# Compressed files
+# Archives
 *.zip
 *.gz
 *.tar
