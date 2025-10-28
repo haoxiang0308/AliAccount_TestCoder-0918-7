@@ -1,1 +1,47 @@
-Nothing should be ignored based on the provided file changes. The added file `server_random.go` is a source code file that should be tracked in version control.
+```
+# Configuration files
+*.yml
+*.yaml
+
+# Ansible specific
+*.retry
+*.log
+
+# Backup files
+*~
+*.bak
+*.backup
+
+# Temporary files
+*.tmp
+*.temp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies and build artifacts
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+dist/
+build/
+target/
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
+```
