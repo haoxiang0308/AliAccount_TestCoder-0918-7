@@ -1,1 +1,1 @@
-Nothing to ignore - the added file 'get-user-info.ps1' is a PowerShell script source file and should not be ignored.
+Nothing should be ignored based on the provided file changes. The added files (`django_view_template.py` and `svajo0v2.py`) are Python source code files, which should not be ignored. Since there are no build artifacts, dependencies, or temporary files in the changes, no additional ignore rules are needed.
