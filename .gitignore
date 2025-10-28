@@ -1,28 +1,25 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Dependencies
-vendor/
+# PHP related
+*.php~
+*.php.bak
+*.php.swp
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# Binary files
-*.exe
-*.dll
-*.so
-*.a
+# Backup files
+*~
+*.bak
+*.backup
 ```
