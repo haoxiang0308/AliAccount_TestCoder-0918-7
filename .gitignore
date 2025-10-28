@@ -1,12 +1,18 @@
 ```
-# Compiled and build artifacts
-*.css.map
-*.min.css
-*.bundle.css
+# VBA and Office files
+*.vba
+*.bas
+*.cls
+*.frm
+*.vbs
+*.wsf
+*.xlsm
+*.xlsb
 
-# Cache and temp files
+# Temporary files
 *.tmp
 *.temp
+~$*
 
 # Logs
 *.log
@@ -14,7 +20,7 @@
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
@@ -22,13 +28,7 @@
 *.swp
 *.swo
 
-# Dependencies
-node_modules/
-__pycache__/
-*.egg-info/
-dist/
-build/
-target/
-.venv/
-venv/
+# OS
+.DS_Store
+Thumbs.db
 ```
