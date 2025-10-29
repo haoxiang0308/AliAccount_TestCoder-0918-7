@@ -1,0 +1,28 @@
+---
+# Ansible task to copy a file with a random name
+- name: Copy file with random name
+  hosts: localhost
+  tasks:
+    - name: Copy source file with random name
+      copy:
+        src: source_file.txt
+        dest: "{{ playbook_dir }}/{{ item }}"
+      with_random_choice:
+        - "random_file_{{ 1000 | random }}.txt"
+        - "temp_{{ 9999 | random }}.txt"
+        - "backup_{{ 100000 | random }}.txt"
+        - "copy_{{ 5000 | random }}.txt"
+        - "file_{{ 20000 | random }}.txt"
+
+# Alternative approach using set_fact to generate random filename
+- name: Copy file with truly random name
+  hosts: localhost
+  tasks:
+    - name: Generate random filename
+      set_fact:
+        random_filename: "copied_file_{{ 100000 | random }}.txt"
+    
+    - name: Copy source file with generated random name
+      copy:
+        src: source_file.txt
+        dest: "{{ playbook_dir }}/{{ random_filename }}"

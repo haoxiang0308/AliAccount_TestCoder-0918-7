@@ -1,0 +1,15 @@
+---
+# Ansible task to copy a file with a random name using with_random_choice
+- name: Copy file with random name
+  hosts: localhost
+  tasks:
+    - name: Copy source file with random name
+      copy:
+        src: source_file.txt
+        dest: "{{ playbook_dir }}/{{ item }}"
+      with_random_choice:
+        - "random_file_{{ 1000 | random }}.txt"
+        - "temp_{{ 9999 | random }}.txt"
+        - "backup_{{ 100000 | random }}.txt"
+        - "copy_{{ 5000 | random }}.txt"
+        - "file_{{ 20000 | random }}.txt"
