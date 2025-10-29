@@ -1,1 +1,5 @@
-Nothing needs to be added to .gitignore for this change list. The file 'fa6Qss2ptn.pl' appears to be a Perl source file, which should not be ignored.
+```
+# Backup scripts
+*_backup.sh
+backup_script.sh
+```
