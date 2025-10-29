@@ -1,1 +1,30 @@
-Nothing to output - the added file 'HelloScala.scala' is a source code file and should not be ignored.
+```
+# Compiled and build artifacts
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.cmxs
+*.o
+*.obj
+*.out
+
+# Dependencies
+_opam/
+.dune/
+.dune-release/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
