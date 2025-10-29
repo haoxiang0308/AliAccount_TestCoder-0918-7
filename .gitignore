@@ -1,23 +1,11 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-*.exe
-*.dll
-*.so
-*.a
+# Executables
+multiplication_table
+table_d76529818ce6fd41.nim
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# Nim build artifacts
+*.nimble
+*.nims
+*.nim.cfg
+nimcache/
 ```
