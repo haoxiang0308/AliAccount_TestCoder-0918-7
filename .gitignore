@@ -1,1 +1,8 @@
-Nothing should be ignored based on the provided file changes, as they are only Python source files (.py) which are legitimate project files that should be tracked in version control.
+```
+# Configuration files
+*.yaml
+*.yml
+
+# Kubernetes related
+k8s-service-config-*.yaml
+```
