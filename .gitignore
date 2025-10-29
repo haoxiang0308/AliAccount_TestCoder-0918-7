@@ -1,5 +1,4 @@
-(button-shadow.css is a source file, so no .gitignore rules needed)
-
-```text
-
+```
+# Compiled and build artifacts
+*.cr
 ```
