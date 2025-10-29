@@ -1,8 +1,1 @@
-```
-# Configuration and XML files
-*.xml
-
-# Temporary and generated config files
-app-config.xml
-sRhgKaVuUIm6.xml
-```
+Nothing should be ignored based on the provided file changes. The added file 'ancestry_rules.pl' is a source code file (.pl indicates Perl source code) and should not be ignored. There are no build artifacts, dependencies, or temporary files in the changes that would warrant adding ignore rules.
