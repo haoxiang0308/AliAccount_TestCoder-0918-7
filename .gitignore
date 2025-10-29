@@ -1,39 +1,49 @@
 ```
-# Dependencies
-.venv/
-venv/
-node_modules/
-
 # Compiled and build artifacts
 *.pyc
 __pycache__/
 *.o
 *.obj
-*.so
-*.dll
-*.exe
 dist/
 build/
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+.venv/
+venv/
+node_modules/
 target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+pip-log.txt
+pipenv.lock
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 *.swo
+*.bak
+*.backup
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
+.env.local.*
 
 # Editors
 .vscode/
 .idea/
 *.swp
 *.swo
-
-# System files
+*~
 .DS_Store
 Thumbs.db
 
@@ -41,19 +51,6 @@ Thumbs.db
 coverage/
 htmlcov/
 .coverage
-
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-*.so
-.coverage
-.coverage.*
-.cache
-.pytest_cache/
-.mypy_cache/
 
 # Compressed files
 *.zip
