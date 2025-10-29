@@ -1,5 +1,28 @@
 ```
-# CI/CD
-.gitlab-ci.yml
-test-job-*.yml
+# Compiled and build artifacts
+*.beam
+*.o
+*.obj
+
+# Erlang/OTP specific
+.eunit/
+.coverage/
+.erlang.cookie
+
+# Dependencies
+rebar3/
+_build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
