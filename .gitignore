@@ -1,11 +1,4 @@
 ```
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Configuration backup/temp files
-*.toml.bak
-*.toml~
-config_*.toml
+# Configuration files
+*.yaml
 ```
