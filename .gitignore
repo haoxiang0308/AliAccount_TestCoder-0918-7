@@ -1,34 +1,13 @@
 ```
-# VBA and Office files
-*.vba
-*.bas
-*.cls
-*.frm
-*.vbs
-*.wsf
-*.xlsm
-*.xlsb
-
-# Temporary files
-*.tmp
-*.temp
-~$*
-
-# Logs
-*.log
-
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+# Random/temporary files
+.random_filename
 
-# OS
-.DS_Store
-Thumbs.db
+# PHP specific
+*.php~
+*.php.bak
 ```
