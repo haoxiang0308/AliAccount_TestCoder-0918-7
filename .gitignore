@@ -1,60 +1,182 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.out
+# System files
+.DS_Store
+Thumbs.db
 
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
+# Logs
+*.log
 
-# Coverage
-.coverage
-coverage/
-htmlcov/
+# Temporary files
+*.tmp
+*.swp
+*.swo
 
-# Python specific
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Build artifacts
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
+
+# Python
+__pycache__/
 *.pyc
 *.pyo
 *.pyd
 .Python
-*.so
-*.egg-info/
-dist/
-build/
-*.dist-info/
-
-# MyPy
+env/
+venv/
+.venv/
+.venv3/
+.venv2/
+.venv32/
+.venv64/
+.conda/
 .mypy_cache/
-
-# PyTest
 .pytest_cache/
+.coverage
+htmlcov/
+coverage/
 
-# Distribution / packaging
-.Python
-*.so
-*.egg-info/
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.npmrc
+.cache/
 dist/
 build/
-*.dist-info/
-*.egg
-*.tar.gz
-*.whl
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+target/
+.gradle/
+build/
+out/
+
+# C/C++
+*.o
+*.a
+*.so
+*.dll
+*.exe
+*.out
+obj/
+*.obj
+*.ilk
+*.pdb
+*.iobj
+*.ipdb
+
+# Go
+*.o
+*.a
+*.so
+*.exe
+*.out
+bin/
+pkg/
+
+# Rust
+target/
+*.so
+*.dylib
+*.dll
+
+# Ruby
+*.gem
+*.rbc
+.bundle/
+vendor/bundle/
+Gemfile.lock
+
+# .NET
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+*.userprefs
+*.userosscache
+*.sln.docstates
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+*.pyc
+*.pyo
+*.pyd
+*.sln.docstates
+
+# OS generated files
+.DS_Store?
+ehthumbs.db
+Icon?
+Thumbs.db
+desktop.ini
+*.lnk
+
+# Backup files
+*~
+*.bak
+*.old
+*.orig
+*~
+
+# IDE specific
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+.vscode/settings.json
+
+# Shell scripts (excluding the added one since it's source)
+*.sh.bak
+*.sh~
+
+# The added script file should not be ignored as it appears to be source
+# bb6677130ed83681.sh
 ```
