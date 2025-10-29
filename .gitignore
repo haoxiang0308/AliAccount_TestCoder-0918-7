@@ -1,1 +1,19 @@
-Nothing to output - the added files are both Python source files (.py) which should not be ignored.
+```
+# Compiled and build artifacts
+*.plc
+*.plx
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
