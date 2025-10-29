@@ -1,1 +1,56 @@
-(redis_set_0jqxb1bv.py is a source file, and there are no build artifacts, dependencies, or temp files in the changes)
+```yaml
+# Configuration files
+*.yml
+*.yaml
+
+# Ansible specific
+*.retry
+*.log
+
+# Backup and temp files
+*.tmp
+*.bak
+*~
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+```
