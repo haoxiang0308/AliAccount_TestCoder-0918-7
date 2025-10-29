@@ -1,13 +1,49 @@
-```
-# Environment files
+```fsharp
+# Compiled and build artifacts
+*.exe
+*.dll
+*.so
+*.o
+*.obj
+*.out
+*.pdb
+*.dll.config
+*.exe.config
+*.nupkg
+*.snupkg
+
+# Dependencies
+packages/
+lib/
+bin/
+obj/
+out/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
 .env
 .env.local
 *.env.*
 
-# Random/temporary files
-.random_filename
+# Editors
+.vscode/
+.idea/
+*.userprefs
+*.user
 
-# PHP specific
-*.php~
-*.php.bak
+# Build outputs
+dist/
+build/
+target/
+release/
+debug/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
