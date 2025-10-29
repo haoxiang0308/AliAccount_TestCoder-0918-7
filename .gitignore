@@ -1,28 +1,9 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.o
-*.obj
-
-# Erlang/OTP specific
-.eunit/
-.coverage/
-.erlang.cookie
-
-# Dependencies
-rebar3/
-_build/
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
+temp_*.txt
 
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# Perl-specific
+*.pl~
+*.plx~
 ```
