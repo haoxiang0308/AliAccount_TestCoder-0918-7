@@ -1,140 +1,44 @@
 ```
-# Environment and config files
+# Configuration files
+*.yml
+*.yaml
+
+# Ansible specific
+*.retry
+*.log
+
+# Environment
 .env
 .env.local
 .env.*
 
-# Logs and temporary files
+# Logs
 *.log
-*.tmp
-*.swp
 
-# Editors
+# Temporary files
+*.tmp
+*.temp
+
+# Editor/IDE
 .vscode/
 .idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage*
-.noserc
-.noseids
-.pytest_cache/
-.mypy_cache/
-.hypothesis/
-
-# Node.js
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-node_modules/
-dist/
-build/
-.nyc_output
-coverage/
-*.log
-
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-*.class
-*.jar
-*.war
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-
-# Java
-target/
-.gradle/
-build/
-out/
-*.class
-*.jar
-*.war
-*.ear
-*.zip
-
-# Go
-*.exe
-*.exe~
-*.dll
-*.so
-*.dylib
-
-# C/C++
-*.o
-*.a
-*.so
-*.obj
-*.out
-*.exe
-*.dll
-*.so
-*.dylib
-*.pyc
-*.pyo
-*.pyd
-
-# Ruby
-*.gem
-*.rbc
-coverage/
-*.dSYM/
-*.dSYM.zip
-
-# Other
 *.swp
 *.swo
-*~
+
+# OS generated files
 .DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
 Thumbs.db
+
+# Dependencies (if any)
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 ```
