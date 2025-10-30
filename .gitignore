@@ -1,5 +1,1 @@
-```
-# Randomly generated Fortran files
-*.f90
-random_*.f90
-```
+Nothing should be ignored - all added files are Python source code files (.py) which are legitimate project files that should be tracked in version control.
