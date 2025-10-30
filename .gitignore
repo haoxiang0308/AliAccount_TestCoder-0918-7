@@ -1,9 +1,9 @@
 ```
-# Script files that might be temporary
-*.sh
-
-# Backup and temp files
-*.tmp
-*.bak
-*~
+# Compiled and build artifacts
+*.ex
+*.exs
+compile_info_*.ex
+compiler_info_macro.ex
+compiler_info_macro_backup.ex
+test_macro.exs
 ```
