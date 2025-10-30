@@ -1,1 +1,8 @@
-Nothing should be ignored based on the provided file changes. The added file 'ydkd8v2ima.py' is a source code file that should be tracked in version control.
+```
+# HTML files that appear to be generated/temporary
+*.html
+
+# If these are temporary/generated files, ignore them
+*kaLOjuuZs.html
+*hello_world_*.html
+```
