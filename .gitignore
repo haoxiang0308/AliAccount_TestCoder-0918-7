@@ -1,5 +1,1 @@
-```
-# Generated from file changes
-# Thrift generated files
-*.thrift
-```
+(numbers_loop.f90 is a source code file, so no .gitignore rules needed)
