@@ -1,34 +1,4 @@
 ```
-# VBA and Office files
-*.vba
-*.bas
-*.cls
-*.frm
-*.vbs
-*.wsf
-*.xlsm
-*.xlsb
-
-# Temporary files
-*.tmp
-*.temp
-~$*
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
+# Configuration files
+*.hcl
 ```
