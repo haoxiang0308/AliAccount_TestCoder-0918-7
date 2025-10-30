@@ -1,16 +1,1 @@
-```
-# Compiled and build artifacts
-*.js
-
-# Dependencies
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-```
+Nothing to output - the added file 'histogram_generator.R' is a source code file and should not be ignored.
