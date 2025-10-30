@@ -1,49 +1,15 @@
 ```
-# Compiled files
-*.pyc
-*.pp
+# Generated from file changes
+# Thrift generated files
+*.thrift~
 
-# Cache directories
-__pycache__/
-*.cache
-
-# Logs and temp files
-*.log
+# Temporary and backup files
 *.tmp
-*.temp
+*~
+```
 
-# Environment files
-.env
-.env.local
-*.env.*
+Wait, let me reconsider - the only file added is `message_types_8f3a9b2c.thrift` which appears to be a source file (Thrift definition file), not a build artifact or temporary file. This should not be ignored.
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+```
 
-# Dependencies
-node_modules/
-.venv/
-venv/
-pip-wheel-metadata/
-*.egg-info/
-
-# Build artifacts
-dist/
-build/
-*.so
-*.dll
-*.exe
-*.out
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# OS generated files
-.DS_Store
-Thumbs.db
 ```
