@@ -1,3 +1,36 @@
-(postgres_connection_12345.py is a source file, so no ignores needed)
+```
+# Julia specific
+*.ji
+*.jl.c
+*.jl.so
+*.o
+*.obj
 
-(empty output)
+# Dependencies
+.julia/
+.julia-*/
+julia-*/
+
+# Build artifacts
+build/
+dist/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
