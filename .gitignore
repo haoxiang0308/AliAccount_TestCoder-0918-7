@@ -1,10 +1,10 @@
 ```
-# Web artifacts
-*.html
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-# Temp files
+# Temporary files
 *.tmp
-
-# Logs
-*.log
+random_file*.txt
 ```
