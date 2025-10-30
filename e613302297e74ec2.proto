@@ -1,0 +1,84 @@
+syntax = "proto3";
+
+package example;
+
+// Service definition for a simple user management service
+service UserService {
+  // Get a user by ID
+  rpc GetUser (GetUserRequest) returns (GetUserResponse);
+  
+  // Create a new user
+  rpc CreateUser (CreateUserRequest) returns (CreateUserResponse);
+  
+  // Update an existing user
+  rpc UpdateUser (UpdateUserRequest) returns (UpdateUserResponse);
+  
+  // Delete a user
+  rpc DeleteUser (DeleteUserRequest) returns (DeleteUserResponse);
+  
+  // List all users
+  rpc ListUsers (ListUsersRequest) returns (ListUsersResponse);
+}
+
+// Request and response message definitions
+
+message GetUserRequest {
+  int32 user_id = 1;
+}
+
+message GetUserResponse {
+  User user = 1;
+  bool success = 2;
+  string message = 3;
+}
+
+message CreateUserRequest {
+  User user = 1;
+}
+
+message CreateUserResponse {
+  User user = 1;
+  bool success = 2;
+  string message = 3;
+}
+
+message UpdateUserRequest {
+  int32 user_id = 1;
+  User user = 2;
+}
+
+message UpdateUserResponse {
+  User user = 1;
+  bool success = 2;
+  string message = 3;
+}
+
+message DeleteUserRequest {
+  int32 user_id = 1;
+}
+
+message DeleteUserResponse {
+  bool success = 1;
+  string message = 2;
+}
+
+message ListUsersRequest {
+  int32 page_size = 1;
+  int32 page_number = 2;
+}
+
+message ListUsersResponse {
+  repeated User users = 1;
+  int32 total_count = 2;
+  bool success = 3;
+  string message = 4;
+}
+
+// User message definition
+message User {
+  int32 id = 1;
+  string name = 2;
+  string email = 3;
+  int32 age = 4;
+  string created_at = 5;
+}
