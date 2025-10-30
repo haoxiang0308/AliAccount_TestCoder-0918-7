@@ -1,4 +1,11 @@
 ```
-# Compiled and build artifacts
-*.pp
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+*.backup
+*.lock.hcl
 ```
