@@ -1,0 +1,12 @@
+FROM ubuntu:20.04
+
+# Create a volume to store application data
+VOLUME ["/app/data"]
+
+# Set working directory
+WORKDIR /app
+
+# Example: Create the volume directory
+RUN mkdir -p /app/data
+
+CMD ["bash"]
