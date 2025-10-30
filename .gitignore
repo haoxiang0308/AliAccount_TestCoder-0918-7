@@ -1,1 +1,4 @@
-Nothing should be ignored since the added files are Lua source code files (.lua) which are source files and should be tracked in version control.
+```
+# Configuration files
+*.xml
+```
