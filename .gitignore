@@ -1,9 +1,3 @@
 ```
-# Temporary shell scripts
-*_*.sh
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+*.txt
 ```

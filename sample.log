@@ -1,0 +1,10 @@
+2023-06-15 10:30:15 INFO Application started
+2023-06-15 10:30:16 ERROR Database connection failed
+2023-06-15 10:30:17 WARNING Low disk space
+2023-06-15 10:30:18 INFO User login
+2023-06-15 10:30:19 ERROR Invalid credentials
+2023-06-15 10:30:20 CRITICAL Server overload
+2023-06-15 10:30:21 FATAL System shutdown
+2023-06-15 10:30:22 ERROR File not found
+2023-06-15 10:30:23 WARNING Memory usage high
+2023-06-15 10:30:24 ERROR Permission denied
