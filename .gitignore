@@ -1,26 +1,4 @@
 ```
-# System files
-Thumbs.db
-.DS_Store
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# PowerShell specific
-*.ps1~
-*~
+# PowerShell temp files
+*.ps1
 ```
