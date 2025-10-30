@@ -1,6 +1,6 @@
 program circle_area
     implicit none
-    real, parameter :: pi = 3.14159265
+    real, parameter :: pi = 3.141592653589793
     real :: radius, area
     
     write(*,*) 'Enter the radius of the circle:'
