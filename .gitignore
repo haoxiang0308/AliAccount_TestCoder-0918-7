@@ -1,5 +1,55 @@
-(car.dart is a source file, so no .gitignore content needed)
-
-```dart
-
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.bin
+*.hex
+*.vcd
+*.fst
+*.lxt
+*.lxt2
+*.vvp
+# Dependencies
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+# Simulation and synthesis tools
+*.pb
+*.d
+*.cache
+*.run
+*.sdf
+*.sdb
+*.ddb
+*.ghw
+*.vstf
+*.trn
+# Project specific temp files
+*.bak
+*.~
+*~
+# Simulation outputs
+sim/
+simulation/
+work/
+lib/
+# Synthesis outputs
+synth/
+synthesis/
+impl/
+# Testbench outputs
+*.tr
+*.tr0
+*.tr1
+*.tr2
+*.tr3
+*.tr4
+*.tr5
+*.tr6
+*.tr7
+*.tr8
+*.tr9
 ```
