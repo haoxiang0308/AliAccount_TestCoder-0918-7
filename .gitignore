@@ -1,34 +1,42 @@
 ```
-# Compiled and build artifacts
-*.exe
-*.dll
-*.so
-*.o
-*.obj
-*.out
-obj/
-bin/
-# Dependencies
-node_modules/
-venv/
-.venv/
-packages/
-# Logs and temp files
+# LaTeX auxiliary files
+*.aux
 *.log
-*.tmp
-*.swp
-# Environment
-.env
-.env.local
-*.env.*
-# Editors
-.vscode/
-.idea/
-__pycache__/
-*.pyc
-*.class
-target/
-.gradle/
-dist/
-build/
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.nav
+*.snm
+*.vrb
+*.run.xml
+*.bcf
+*.blg
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.aux
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.nav
+*.snm
+*.vrb
+*.run.xml
+*.bcf
 ```
