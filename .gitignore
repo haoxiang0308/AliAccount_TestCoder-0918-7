@@ -1,15 +1,518 @@
 ```
-# LaTeX build artifacts
-*.aux
+# Dependencies
+node_modules/
+
+# Package lock file
+package-lock.json
+
+# Logs
 *.log
-*.toc
-*.lof
-*.lot
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build outputs
+dist/
+build/
+target/
 *.out
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Gradle
+.gradle/
+
+# MyPy
+.mypy_cache/
+
+# PyTest
+.pytest_cache/
+
+# Coverage
+.coverage*
+
+# Distribution / packaging
+.Python
+*.so
+*.egg-info/
+.eggs/
+eggs/
+parts/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+coverage.lcov
+.coverage.*
+.cache
+
+# Translations
+*.mo
+*.pot
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask
+instance/
+.webassets-cache
+
+# Scrapy
+.eggs/
+items.json
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+.pybuilder/
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# PEP 582
+__pypackages__/
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# Sage
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre
+.pyre/
+
+# Pylance
+.vscode/.ropeproject
+
+# FastAPI
+*.db
+*.db-journal
+
+# Express.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp/
+.pnp.js
+
+# Bower
+bower_components/
+
+# Grunt
+.grunt/
+
+# Gulp
+gulpfile.js
+.Gulpfile.js.swp
+
+# Brunch
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Bowser
+.sass-cache/
+connect.lock
+coverage/
+*.lcov
+*.pyc
+.pytest_cache/
+.coverage*
+
+# Webpack
+webpack-stats.json
+
+# Node.js
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Code coverage
+coverage/
+*.lcov
+
+# Browser-sync
+.browser-sync-tunnel/
+bs-config.json
+bs-config.js
+
+# Jekyll
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+
+# Ruby
+*.gem
+*.rbc
+ext/coverage/
+test/tmp/
+test/version_tmp/
+tmp/
+
+# Yarn
+yarn-error.log
+.yarn-integrity
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Phoenix
+deps/
+assets/node_modules/
+cover/
+erl_crash.dump
+*.ez
+
+# Elixir
+mix.lock
+erl_crash.dump
+*.eex
+
+# Elm
+elm-stuff/
+node_modules/
+*.debug.js
+*.min.js
+
+# Go
+*.o
+*.a
+*.so
+*.swp
+.DS_Store
+_coverage
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.tar.gz
+hs_err_pid*
+replay_pid*
+
+# Scala
+*.class
+*.log
+.libs
+config.log
+.libs/
+tags
+
+# Clojure
+.classpath
+.project
+.clj-kondo/
+
+# Gradle
+.gradle/
+build/
+
+# Lein
+.lein/
+lein-repl-history
+
+# C#
+*.sln
+*.csproj
+*.user
+*.userosscache
+*.suo
+*.cache
+*.ilk
+*.meta
+*.pidb
+*.pdb
+*.iobj
+*.boj
+*.obj
+*.o
+*.a
+*.lib
+*.so
+*.dylib
+*.exe
+*.out
+*.app
+*.jar
+*.class
+*.dll
+*.tmp
+*.temp
+*.cache
+*.obj
+*.iobj
+*.ipdb
+*.pdb
+*.exp
+*.ilk
+*.aps
+*.ncb
+*.sdf
+*.opendb
+*.opensdf
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vcxproj.filters
+*.VC.db
+*.VC.VC.opendb
+.vs/
+publish/
+bin/
+obj/
+out/
+appsettings.json
+bundleconfig.json
+
+# Visual Studio Code
+.vscode/
+
+# JetBrains IDEs
+.idea/
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# Eclipse
+.metadata
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~
+.project
+.classpath
+.settings/
+.loadpath
+.recommenders
+
+# IntelliJ IDEA
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Android Studio
+*.iml
+*.ipr
+*.iws
+.idea/
+.gradle/
+build/
+captures/
+.externalNativeBuild
+.cxx/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+ninja*
+compile_commands.json
+Testing/
+cmake_install.cmake
+install_manifest.txt
+pkg/
+*.cmake
+
+# Qt Creator
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qbs.user.*
+*.moc
+*.moc.cpp
+*.qm
+*.prl
+*.mk
+*.cmake
+Makefile
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+QtCreatorTranslations/
+app.qrc
+.qmake.stash
+.qmake.dep
+Makefile*
+
+# Autotools
+config.h*
+.libs/
+.deps/
+.libs
+*.lo
+aclocal.m4
+autom4te.cache/
+compile
+config.guess
+config.log
+config.status
+config.sub
+configure
+depcomp
+install-sh
+ltmain.sh
+missing
+mkinstalldirs
+
+# Linux
+*~
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+Thumbs.db
+ehthumbs.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+desktop.ini
+
+# Temporary folders
+tmp/
+temp/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
 ```
