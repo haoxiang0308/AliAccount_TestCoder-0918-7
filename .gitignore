@@ -1,25 +1,26 @@
 ```
-# Compiled and build artifacts
-*.plc
-*.plx
-*.pmc
-*.pbc
+# System files
+Thumbs.db
+.DS_Store
 
-# Dependencies
-cpan/
-local/
-
-# Logs and temp files
+# Logs
 *.log
+
+# Temporary files
 *.tmp
 *.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
+# PowerShell specific
+*.ps1~
+*~
 ```
