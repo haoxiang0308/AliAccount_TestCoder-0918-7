@@ -1,1 +1,42 @@
-Nothing should be ignored based on the provided file changes, as they are only Python source files (.py) which are legitimate project files that should be tracked in version control.
+```crystal
+# Compiled and build artifacts
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.out
+
+# Dependencies
+lib/
+deps/
+.crystal/
+.sass-cache/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build directories
+build/
+dist/
+target/
+```
