@@ -1,5 +1,1 @@
-```
-# Puppet related
-*.pp.bak
-*.pp~
-```
+Nothing to output - the change list contains only a source code file (.ts) which should not be ignored.
