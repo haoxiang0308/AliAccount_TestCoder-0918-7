@@ -1,34 +1,23 @@
-```
-# Compiled and build artifacts
-*.css.map
-*.min.css
-*.bundle.css
-
-# Cache and temp files
-*.tmp
-*.temp
-
-# Logs
-*.log
-
-# Environment
+```bash
+# Environment files
 .env
 .env.local
-.env.*
+*.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Dependencies
-node_modules/
-__pycache__/
-*.egg-info/
-dist/
-build/
-target/
-.venv/
-venv/
+# System files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*aSxRWu8BjWCz.sh*
+*backup_script.sh*
 ```
