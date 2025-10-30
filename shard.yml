@@ -1,0 +1,10 @@
+name: crystal_example
+version: 0.1.0
+
+dependencies:
+  http_client:
+    github: crystal-lang/http_client
+
+targets:
+  crystal_example:
+    main: src/main.cr

@@ -1,4 +1,25 @@
 ```
-# Generated from file changes
-*.thrift
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+lib/
+deps/
+.sass-cache/
+.crystal/
+coverage/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Crystal specific
+.cr/
 ```
