@@ -1,1 +1,33 @@
-Nothing to output - the change list contains only a source code file (.adb) and no build artifacts, dependencies, or temp files that need to be ignored.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.mod
+*.exe
+*.out
+
+# Dependencies
+*.mod/
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
+```
