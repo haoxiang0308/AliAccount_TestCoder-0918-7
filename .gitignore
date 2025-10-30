@@ -1,19 +1,39 @@
 ```
-# Temporary files
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs and temp files
+*.log
 *.tmp
-temp_*.txt
-
-# CSS/Build artifacts
-*.css.map
-*.css.gz
-*.css.br
-
-# General temp files
-*~
 *.swp
-*.swo
 
-# OS generated files
+# Editors
+.vscode/
+.idea/
+
+# System files
 .DS_Store
 Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build directories
+dist/
+build/
+target/
 ```
