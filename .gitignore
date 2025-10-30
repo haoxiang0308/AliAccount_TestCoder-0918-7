@@ -1,1 +1,25 @@
-Nothing should be ignored since the added file '9j4rihw8rn.py' is a source code file and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Zig build artifacts
+zig-cache/
+zig-out/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+.zig-cache/
+zig-cache/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+```
