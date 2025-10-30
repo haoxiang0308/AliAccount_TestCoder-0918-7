@@ -1,5 +1,1 @@
-```
-# Dependencies
-zig-*/
-```
-zig.tar.xz
+Nothing needs to be added to .gitignore for this change list. The added file `zJyGrCzu8vJm.js` is a JavaScript source file which should be tracked in version control, and there are no build artifacts, dependencies, or temporary files to ignore.
