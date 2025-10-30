@@ -1,4 +1,4 @@
-```bash
-# Temporary/Generated scripts
-*memory_check*.sh
+```
+# Configuration files
+*.hcl
 ```
