@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root source="application_data" version="1.0" created_date="2023-10-31" author="XML_Processor" processing_status="completed">
+    <section id="1" source="application_data" version="1.0" created_date="2023-10-31" author="XML_Processor" processing_status="completed">
+        <item name="exemplo1" source="application_data" version="1.0" created_date="2023-10-31" author="XML_Processor" processing_status="completed">Conteúdo 1</item>
+        <item name="exemplo2" source="application_data" version="1.0" created_date="2023-10-31" author="XML_Processor" processing_status="completed">Conteúdo 2</item>
+    </section>
+    <section id="2" source="application_data" version="1.0" created_date="2023-10-31" author="XML_Processor" processing_status="completed">
+        <item name="exemplo3" source="application_data" version="1.0" created_date="2023-10-31" author="XML_Processor" processing_status="completed">Conteúdo 3</item>
+    </section>
+</root>
