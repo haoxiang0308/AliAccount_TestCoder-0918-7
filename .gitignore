@@ -1,1 +1,5 @@
-(empty)
+```
+# SQL query files - assuming this is a source file that should be versioned
+# No build artifacts, dependencies, or temp files detected in changes
+# Source file user_orders_join_query.sql should be tracked
+```
