@@ -1,35 +1,29 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Dependencies
-vendor/
-
-# Logs and temp files
-*.log
+# Temporary and build files
 *.tmp
-*.swp
+*.temp
 
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
+# Docker related
+.dockerenv
+!docker-compose*.yml
 
-# Go-specific
-*.a
-*.so
-*.dylib
-*.exe
-*.dll
-*.obj
-*.out
-*.test
-*.prof
-*.syso
+# OpenSSL generated files
+*.pem
+*.key
+*.crt
+*.csr
+
+# Backup files
+*~
+*.bak
+*.backup
+
+# System files
+.DS_Store
+Thumbs.db
 ```
