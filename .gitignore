@@ -1,20 +1,27 @@
 ```
-# GraphQL files
-*.graphql
-
-# Temporary files
-*.tmp
-*.swp
-
-# Logs
-*.log
-
 # Environment files
 .env
 .env.local
 *.env.*
 
-# Dependency directories
+# Temporary/intermediate files
+*.tmp
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Editor/IDE files
+.vscode/
+.idea/
+
+# Build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
 node_modules/
 venv/
 .venv/
@@ -25,11 +32,6 @@ dist/
 build/
 target/
 .gradle/
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swo
 
 # System files
 .DS_Store
