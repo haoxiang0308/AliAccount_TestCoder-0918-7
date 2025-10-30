@@ -1,17 +1,20 @@
 ```
-# Compiled and build artifacts
-*.ex
-*.pyc
-*.class
-*.o
-*.obj
-*.out
-*.dll
-*.so
-*.a
-*.exe
+# GraphQL files
+*.graphql
 
-# Dependencies
+# Temporary files
+*.tmp
+*.swp
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Dependency directories
 node_modules/
 venv/
 .venv/
@@ -23,20 +26,10 @@ build/
 target/
 .gradle/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
+*.swo
 
 # System files
 .DS_Store
