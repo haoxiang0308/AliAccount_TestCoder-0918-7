@@ -1,1 +1,4 @@
-Nothing should be ignored since the added files are all Python source files (.py) which are source code files and not build artifacts, dependencies, or temporary files.
+```
+__pycache__/
+*.pyc
+```
