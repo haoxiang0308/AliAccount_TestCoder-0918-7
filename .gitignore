@@ -1,29 +1,52 @@
 ```
-# Temporary and build files
-*.tmp
-*.temp
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.pl~
 
-# Environment files
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
 .env
 .env.local
 *.env.*
 
-# Docker related
-.dockerenv
-!docker-compose*.yml
-
-# OpenSSL generated files
-*.pem
-*.key
-*.crt
-*.csr
-
-# Backup files
-*~
-*.bak
-*.backup
+# Editors
+.vscode/
+.idea/
 
 # System files
 .DS_Store
 Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+*.egg~
+.eggs/
+.coverage*
+.tox/
+.nox/
 ```
