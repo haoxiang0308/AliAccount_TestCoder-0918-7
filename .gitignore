@@ -1,18 +1,59 @@
-```
-# System files
-*.swp
-*.swo
+*.pl~*
+*.plx~*
+*.pm~*
+*.pod~*
+
+# Backup files
+*~
+*.bak
+*.old
+*.orig
+
+# Temporary files
 *.tmp
+*.temp
 *.log
 
-# Environment
+# Compiled files
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
+# Dependency directories
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+coverage/
+htmlcov/
+.julia/
+zig*/
+julia-*/
 
 # Compressed files
 *.zip
@@ -37,4 +78,3 @@
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
