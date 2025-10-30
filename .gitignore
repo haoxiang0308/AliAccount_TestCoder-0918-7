@@ -1,4 +1,8 @@
 ```
-# XML files
-*.xml
+# Database files
+*.sql
+
+# Backup/temporary SQL files
+*.sql.bak
+*.sql~
 ```
