@@ -1,4 +1,5 @@
 ```
-# Compiled and build artifacts
-*.proto
+# Generated from file changes
+# Thrift generated files
+*.thrift
 ```
