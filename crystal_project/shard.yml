@@ -1,0 +1,16 @@
+name: crystal_demo
+version: 0.1.0
+
+dependencies:
+  http_client:
+    github: crystal-lang/http_client
+    version: ~> 0.1.0
+
+development_dependencies:
+  ameba:
+    github: crystal-ameba/ameba
+    version: ~> 1.0.0
+
+targets:
+  crystal_demo:
+    main: src/main.cr
