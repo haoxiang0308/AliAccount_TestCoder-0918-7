@@ -1,4 +1,8 @@
 ```
-# JSON data files
-*.json
+*.rs.bk
+*.rs~
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
 ```
