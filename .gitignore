@@ -1,8 +1,1 @@
-```
-# Temporary files
-*.tmp
-tmp.*
-
-# XML files that might be temporary/config
-tmp.*.xml
-```
+Nothing needs to be added to .gitignore for this change list. The added file `form_12345.html` is a source code file that should be tracked in version control.
