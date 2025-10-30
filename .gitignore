@@ -1,1 +1,8 @@
-Nothing should be ignored based on the provided file changes. The added file `main_daba4f9d.py` is a Python source file that should be tracked in version control.
+```
+# Terraform files
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+.terraform.lock.hcl
+```
