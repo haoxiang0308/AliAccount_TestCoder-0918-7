@@ -1,4 +1,55 @@
-```
-# Compiled and build artifacts
-*.proto
+```csharp
+# Unity/Mono generated files
+*.cs.meta
+*.meta
+Library/
+obj/
+Temp/
+Logs/
+.vs/
+*.userprefs
+*.suo
+*.user
+*.unityproj
+*.booproj
+*.svd
+*.pidb
+*.userprefs
+*.usermeta
+*.unity3d
+*.unitypackage
+*.unityweb
+*.unityproj
+*.booproj
+*.svd
+*.pidb
+*.userprefs
+*.usermeta
+*.unity3d
+*.unitypackage
+*.unityweb
+
+# Build output
+build/
+Build/
+
+# Compiled assembly files
+*.dll
+*.exe
+*.pdb
+*.mdb
+*.exe.meta
+*.dll.meta
+
+# Configuration
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+.env.
+
+# Logs
+*.log
 ```
