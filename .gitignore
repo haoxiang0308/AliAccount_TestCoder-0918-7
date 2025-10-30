@@ -1,4 +1,19 @@
 ```
-# Compiled and build artifacts
-*.cr
+# Temporary files
+*.tmp
+temp_*.txt
+
+# CSS/Build artifacts
+*.css.map
+*.css.gz
+*.css.br
+
+# General temp files
+*~
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
