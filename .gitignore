@@ -1,9 +1,15 @@
 ```
-# Script files that might be temporary
-*.sh
-
-# Backup and temp files
-*.tmp
-*.bak
-*~
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
 ```
