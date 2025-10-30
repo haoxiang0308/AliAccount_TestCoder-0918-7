@@ -1,3 +1,23 @@
 ```
-*.pp
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# VBA specific
+*.vba.bak
+*.vba~
 ```
