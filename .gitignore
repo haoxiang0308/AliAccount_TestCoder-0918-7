@@ -1,36 +1,23 @@
 ```
-# Compiled Java class files
-*.class
-
-# Dependencies and build artifacts
-target/
-build/
-dist/
-
-# IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
+# Compiled and build artifacts
+*.ex
+*.exs
+compile_info_*.ex
+compile_info_*.exs
+compile_info_macro.ex
+test_macro.exs
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
-# Environment files
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Coverage reports
-coverage/
-htmlcov/
-*.coverage
-
-# Package manager caches
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
+# Editors
+.vscode/
+.idea/
 ```
