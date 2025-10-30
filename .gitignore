@@ -1,1 +1,21 @@
-Nothing should be ignored based on the provided file changes. The added file 'ancestry_rules.pl' is a source code file (.pl indicates Perl source code) and should not be ignored. There are no build artifacts, dependencies, or temporary files in the changes that would warrant adding ignore rules.
+```
+# Compiled and build artifacts
+*.f
+*.o
+*.obj
+*.out
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+```
