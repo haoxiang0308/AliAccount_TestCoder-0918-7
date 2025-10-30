@@ -1,1 +1,18 @@
-Nothing should be ignored in this case. The added files are Python source files (`hello_function_abc123.py`, `hello_vnmstk5d.py`) which are legitimate source code files that should be tracked in version control. There are no build artifacts, dependency directories, or temporary files in the change list that would warrant adding ignore rules.
+```
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+*.tfvars.json
+*.lock.hcl
+
+# Temporary files
+*.tmp
+*.temp
+
+# Environment files
+.env
+.env.local
+*.env.*
+```
