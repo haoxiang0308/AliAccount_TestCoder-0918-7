@@ -1,4 +1,1 @@
-```bash
-# Temporary/Generated scripts
-*memory_check*.sh
-```
+Nothing should be ignored based on the provided file changes. The added file `word_freq.pl` is a source code file (Perl script) that should be tracked in version control, and there are no build artifacts, dependencies, or temporary files in the change list.
