@@ -1,1 +1,10 @@
-Nothing should be ignored based on the provided file changes, as they are all source code files (.py files) without any build artifacts, dependencies, or temporary files.
+```
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+.terraform.lock.hcl
+```
