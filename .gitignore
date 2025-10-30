@@ -3,21 +3,25 @@
 *.o
 *.obj
 *.out
+*.so
+*.dll
+*.exe
+*.class
+*.pyc
+__pycache__/
 
 # Dependencies
-__pycache__/
-*.pyc
-*.pyo
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+*.env.*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-*.env.*
 
 # Editors
 .vscode/
@@ -33,7 +37,7 @@ htmlcov/
 .coverage
 
 # Build directories
-build/
 dist/
+build/
 target/
 ```
