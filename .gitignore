@@ -1,23 +1,4 @@
 ```
-# Dart/Flutter
-.dart_tool/
-.dart_server/
-.ios/
-android/
-build/
-ios/
-lib/
-test/
-
-# Dependencies
-pubspec.lock
-
-# Generated files
-*.g.dart
-*.freezed.dart
-
-# Environment
-.env
-.env.local
-.env.*
+# Compiled and build artifacts
+*.ex
 ```
