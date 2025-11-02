@@ -1,1 +1,8 @@
-Nothing should be ignored based on the provided file changes. The added file 'D4OgUKMM3kug.rb' is a source code file and should not be added to .gitignore.
+```
+# CI/CD
+.gitlab-ci.yml
+
+# Configuration files
+*.yml
+*.yaml
+```
