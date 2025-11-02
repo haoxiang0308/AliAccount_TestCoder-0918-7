@@ -1,23 +1,32 @@
 ```
-# Compiled and build artifacts
-*.groovy.class
-*.class
-
-# Dependencies
-.gradle/
-build/
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
+tmp*/
+
+# YAML/Config files that might be generated
+*.yml
+*.yaml
+
+# Serverless framework
+.serverless/
+.sls/
+.serverless_plugins/
+
+# Logs
+*.log
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
 ```
