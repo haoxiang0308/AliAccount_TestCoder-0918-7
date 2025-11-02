@@ -1,1 +1,45 @@
-Nothing to output - the added file 'greeting_module.ex' is a source code file (Elixir module) and should not be ignored. There are no build artifacts, dependencies, or temporary files in the change list that require ignoring.
+```
+# Dependencies
+node_modules/
+
+# Compiled/Build artifacts
+dist/
+build/
+*.js.map
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Python (if applicable)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Virtual environments
+venv/
+.venv/
+```
