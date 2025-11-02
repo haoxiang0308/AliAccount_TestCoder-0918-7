@@ -2,13 +2,13 @@
 # Compiled and build artifacts
 *.pyc
 __pycache__/
-*.class
 *.o
 *.obj
 *.out
-build/
-dist/
-target/
+*.exe
+*.dll
+*.so
+*.a
 
 # Dependencies
 node_modules/
@@ -27,8 +27,6 @@ venv/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # System files
 .DS_Store
@@ -38,6 +36,12 @@ Thumbs.db
 coverage/
 htmlcov/
 .coverage
+
+# Build directories
+dist/
+build/
+target/
+.gradle/
 
 # Python specific
 .mypy_cache/
