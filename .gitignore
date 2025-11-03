@@ -1,45 +1,45 @@
 ```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.bin
+*.hex
+*.vcd
+*.fst
+*.log
+*.tmp
+
 # Dependencies
 node_modules/
-
-# Compiled/Build artifacts
-dist/
-build/
-*.js.map
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Logs
-*.log
-
-# Python (if applicable)
+venv/
+.venv/
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
 
-# Temporary files
-*.tmp
+# Simulation and synthesis tools
+*.vvp
+*.blif
+*.edif
+*.ngc
+*.bit
+*.mif
+*.hex
+
+# Editors
+.vscode/
+.idea/
 *.swp
 *.swo
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Virtual environments
-venv/
-.venv/
+# Environment
+.env
+.env.local
+*.env.*
 ```
