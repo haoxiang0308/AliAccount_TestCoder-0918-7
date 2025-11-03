@@ -1,19 +1,8 @@
 ```
-# Temporary/Generated TypeScript files
-*.ts~*
-*.tmp
+# Configuration and XML files
+*.xml
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
+# Temporary and generated config files
+app-config.xml
+sa9i20DiWwHw.xml
 ```
