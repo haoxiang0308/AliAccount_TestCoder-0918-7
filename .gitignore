@@ -1,3 +1,45 @@
-(linear_regression_model_8f3b1a9c.py is a source file, no build artifacts, dependencies, or temp files in the changes)
+```
+# Configuration files
+*.yml
+*.yaml
 
-(empty - output nothing)
+# Serverless framework
+.serverless/
+.sls/
+.serverless_plugins/
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+
+# System files
+.DS_Store
+Thumbs.db
+```
