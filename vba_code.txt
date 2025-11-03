@@ -1,0 +1,53 @@
+Sub FillCellsUsingLoops()
+    ' This subroutine uses loops to fill Excel cells with values
+    
+    Dim i As Integer
+    Dim j As Integer
+    Dim rowCount As Integer
+    Dim colCount As Integer
+    
+    ' Define the range to fill
+    rowCount = 10  ' Number of rows to fill
+    colCount = 5   ' Number of columns to fill
+    
+    ' Loop through rows
+    For i = 1 To rowCount
+        ' Loop through columns
+        For j = 1 To colCount
+            ' Fill the cell with a value that shows row and column
+            Cells(i, j).Value = "R" & i & "C" & j
+        Next j
+    Next i
+    
+    ' Optional: Add headers to the columns
+    For j = 1 To colCount
+        Cells(11, j).Value = "Col " & j
+    Next j
+    
+    MsgBox "Cells filled successfully using loops!"
+End Sub
+
+Sub FillCellsWithNumbers()
+    ' Alternative example: Fill cells with numbers using loops
+    Dim i As Integer
+    Dim j As Integer
+    
+    For i = 1 To 5
+        For j = 1 To 5
+            Cells(i + 12, j).Value = i * j  ' Multiplication table
+        Next j
+    Next i
+End Sub
+
+Sub FillCellsWithRandomData()
+    ' Fill cells with random data using loops
+    Dim i As Integer
+    Dim j As Integer
+    
+    For i = 1 To 8
+        For j = 1 To 4
+            ' Random number between 1 and 100
+            Cells(i + 18, j).Value = Int((100 - 1 + 1) * Rnd + 1)
+        Next j
+    Next i
+End Sub
