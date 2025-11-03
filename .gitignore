@@ -1,13 +1,31 @@
 ```
-# Environment files
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdoc
+*.swo
+*.swp
+
+# Dependencies
+Pods/
+Carthage/
+build/
+DerivedData/
+
+# Environment
 .env
 .env.local
-*.env.*
+.env.
 
-# Random/temporary files
-.random_filename
+# Logs and temp files
+*.log
+*.tmp
 
-# PHP specific
-*.php~
-*.php.bak
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
 ```
