@@ -1,1 +1,4 @@
-Nothing needs to be added to .gitignore for the given file changes. The added files (backup_script.sh, test_file.txt) are source/config files that should be tracked in version control.
+```
+# Configuration file
+handler_reiniciar_servico_random.yml
+```
