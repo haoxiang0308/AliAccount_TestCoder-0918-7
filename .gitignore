@@ -1,3 +1,43 @@
-(dot_product_subroutine.f is a source file, so no ignores needed)
+```
+# Julia specific
+*.ji
+*.jl.c
+*.jl.so
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.lib
+*.obj
 
-(empty - output nothing)
+# Build artifacts
+build/
+dist/
+*.build/
+*.dist/
+
+# Dependencies
+.julia/
+.julia_packages/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.julia_scratch/
+.repl_history.jl
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+```
