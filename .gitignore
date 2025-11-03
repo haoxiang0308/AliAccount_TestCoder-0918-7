@@ -1,9 +1,4 @@
 ```
-# SQL query files - assuming this might be a generated/temporary file
-*.sql
-
-# If this is a database project, you might want to ignore database dumps/exports
-*.db
-*.sqlite
-*.sqlite3
+# Generated from file changes
+*.thrift
 ```
