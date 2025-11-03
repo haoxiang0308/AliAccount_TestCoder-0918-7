@@ -1,4 +1,18 @@
 ```
-# Configuration file
-handler_reiniciar_servico_random.yml
+# Build artifacts
+*.o
+*.obj
+*.out
+
+# Temp files
+*.tmp
+*.swp
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
