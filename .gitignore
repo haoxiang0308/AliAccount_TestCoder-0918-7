@@ -1,1 +1,6 @@
-Nothing needs to be added to .gitignore for this change list. The added file 'MyComponent.vue' is a source code file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.pp
+```
