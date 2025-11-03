@@ -1,51 +1,11 @@
 ```
-# VBA/Office files
-*.bas
-*.vba
-*.doc
-*.docx
-*.xls
-*.xlsx
-*.ppt
-*.pptx
-*.accdb
-*.mdb
-*.vsd
-*.vsdx
+# Jenkins artifacts
+Jenkinsfile
 
-# Office temporary files
-*.tmp
-*~
-Thumbs.db
-.DS_Store
-
-# Build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-coverage/
-htmlcov/
-.coverage
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
@@ -55,8 +15,38 @@ htmlcov/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
+
+# Compiled files
+*.pyc
+*.class
+*.o
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
 # Compressed files
 *.zip
