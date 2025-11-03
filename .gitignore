@@ -1,1 +1,23 @@
-Nothing needs to be added to .gitignore for this change list. The added file 'load_and_summarize.r' is a source code file that should be tracked in version control.
+```
+# Puppet related
+*.pp.bak
+*.pp~
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*~
+```
+
+Wait, let me reconsider. The only file added is `nginx_install.pp` which appears to be a Puppet configuration file. This is a source code file that should be tracked, not ignored. There are no build artifacts, dependency directories, or temporary files in the changes. The file is a legitimate configuration file that should be version controlled.
+
+```
+
+```
