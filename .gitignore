@@ -1,5 +1,22 @@
-(matrix_mult_abc123.py is a source file, so no ignores needed)
+```
+# Environment files
+.env
+.env.local
+*.env.*
 
-```python
+# Configuration files
+server_config_*.json
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
