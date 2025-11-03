@@ -1,1 +1,1 @@
-Nothing to output - the change list contains only a source code file (.java) and no build artifacts, dependencies, or temp files that need to be ignored.
+Nothing should be ignored since the added files are all Erlang source files (.erl) which are source code files and not build artifacts, dependencies, or temporary files.
