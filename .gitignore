@@ -1,25 +1,29 @@
 ```
 # Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
-*.out
+dist/
+build/
+*.css
 
 # Dependencies
-lib/
-deps/
-.sass-cache/
-.crystal/
-coverage/
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+.env.*
+
 # Editors
 .vscode/
 .idea/
-
-# Crystal specific
-.cr/
 ```
