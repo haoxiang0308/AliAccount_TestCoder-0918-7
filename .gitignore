@@ -1,27 +1,7 @@
 ```
-# Compiled and build artifacts
-*.swiftmodule
-*.swiftdoc
-*.swo
-*.swp
-
-# Dependencies
-Packages/
-.build/
-.swift-version
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+# Docker
+docker-compose-*.yml
 ```
