@@ -1,0 +1,25 @@
+# Конфигурация приложения
+title = "Конфигурация приложения"
+
+[database]
+host = "localhost"
+port = 5432
+username = "admin"
+password = "secret"
+database_name = "myapp"
+
+[server]
+host = "0.0.0.0"
+port = 8080
+debug = true
+max_connections = 100
+
+[logging]
+level = "info"
+format = "json"
+output = "stdout"
+
+[features]
+enable_cache = true
+enable_metrics = false
+max_cache_size = 1000
