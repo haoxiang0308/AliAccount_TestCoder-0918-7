@@ -1,0 +1,1 @@
+contact_info = {:name=>"Juan Pérez", :email=>"juan.perez@example.com", :phone=>"+1-555-123-4567", :address=>{:street=>"123 Main St", :city=>"Anytown", :state=>"CA", :zip_code=>"90210"}, :company=>"Tech Solutions Inc.", :position=>"Software Developer"}
