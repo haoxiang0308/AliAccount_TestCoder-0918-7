@@ -1,23 +1,68 @@
 ```
-# Compiled files
-*.class
-
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Logs and temp files
-*.log
+# Compiled and build artifacts
+*.fsi
+*.fsx
+*.exe
+*.dll
+*.so
+*.o
+*.obj
+*.out
+*.a
+*.lib
+*.pdb
+*.ilk
+*.exp
+*.tlb
+*.tli
+*.tlh
 *.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
+*.log
+*.cache
+*.build
+*.bin
+*.obj
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+profile-random
+# Dependencies
+.paket/
+packages/
+lib/
+# Editor/IDE files
+.vs/
 .vscode/
-.idea/
+*.swp
+*.swo
+*.tmp
+*.log
+# System files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+desktop.ini
+# Configuration
+.config/dotnet-tools.json
+artifacts/
+out/
+publish/
+.nuget/
+.nuget.packages/
+# F# specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.coverage
+htmlcov/
+coverage/
+.mypy_cache/
+.nyc_output/
+istanbul/
 ```
