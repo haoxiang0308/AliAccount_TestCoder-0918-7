@@ -1,0 +1,24 @@
+syntax = "proto3";
+
+package status;
+
+// 定义状态码枚举
+enum StatusCode {
+  // 通用状态码
+  UNKNOWN = 0;           // 未知状态
+  SUCCESS = 200;         // 成功
+  BAD_REQUEST = 400;     // 请求错误
+  UNAUTHORIZED = 401;    // 未授权
+  FORBIDDEN = 403;       // 禁止访问
+  NOT_FOUND = 404;       // 未找到
+  INTERNAL_ERROR = 500;  // 内部错误
+  NOT_IMPLEMENTED = 501; // 未实现
+  UNAVAILABLE = 503;     // 服务不可用
+  
+  // 业务特定状态码
+  USER_NOT_EXISTS = 1001;    // 用户不存在
+  INVALID_CREDENTIALS = 1002; // 凭证无效
+  SESSION_EXPIRED = 1003;     // 会话过期
+  RATE_LIMITED = 1004;        // 访问频率受限
+  VALIDATION_ERROR = 1005;    // 验证错误
+}
