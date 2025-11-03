@@ -1,4 +1,4 @@
 ```
-*.tmp
-tmp.*
+# PowerShell session files
+*.ps1
 ```
