@@ -1,0 +1,41 @@
+/* 旋转动画样式 */
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* 应用旋转动画的元素 */
+.rotating-element {
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  margin: 50px auto;
+  animation: rotate 2s linear infinite;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 可选：添加一些样式使动画元素更美观 */
+.rotating-element::before {
+  content: " rotating ";
+  color: white;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+
+/* 更快的旋转动画示例 */
+.fast-rotate {
+  animation: rotate 0.5s linear infinite;
+}
+
+/* 慢速旋转动画示例 */
+.slow-rotate {
+  animation: rotate 4s linear infinite;
+}
