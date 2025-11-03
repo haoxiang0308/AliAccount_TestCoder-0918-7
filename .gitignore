@@ -1,1 +1,13 @@
-Nothing to output - the added file 'django_view_2e8f4a7c.py' is a Python source file and should not be ignored.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+main
+swap_result_*.txt
+swap_template
+
+# Logs and temp files
+*.tmp
+*.log
+```
