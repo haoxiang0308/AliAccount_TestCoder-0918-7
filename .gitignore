@@ -1,8 +1,7 @@
 ```
 # Compiled and build artifacts
-*.css.map
-*.min.css
-*.bundle.css
+*.pyc
+__pycache__/
 
 # Logs and temp files
 *.log
@@ -12,9 +11,13 @@
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
+
+# VBA specific
+*.vba.bak
+*.vba~
 ```
