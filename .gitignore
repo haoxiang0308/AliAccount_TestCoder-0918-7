@@ -1,13 +1,4 @@
 ```
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Random/temporary files
-.random_filename
-
-# PHP specific
-*.php~
-*.php.bak
+# JSON files
+*.json
 ```
