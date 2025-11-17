@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.fs
-```
+Nothing should be ignored based on the provided file changes. The added file `area_calc_011431.lua` is a source code file that should be tracked in version control.
