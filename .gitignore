@@ -1,1 +1,1 @@
-(todo-list.jsx is a source file, so no ignores needed)
+Nothing needs to be added to .gitignore since only a source code file (.cpp) was added without any build artifacts, dependencies, or temporary files.
