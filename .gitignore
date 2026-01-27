@@ -1,53 +1,56 @@
-```
-# Temp files
-*.tmp
-*.swp
-*.swo
+# Terraform files
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+*.backup
+*.lock.hcl
+.terragrunt-cache/
 
-# Logs
-*.log
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Environment files
+# Environment specific
 .env
 .env.local
 *.env.*
 
-# Editors
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# IDE/Editor
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Python
+# OS
+.DS_Store
+Thumbs.db
+
+# Dependencies and build artifacts
+node_modules/
+dist/
+build/
+target/
 __pycache__/
 *.pyc
-*.pyo
-*.pyd
-.Python
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 venv/
 .venv/
-.env/
-.venv.bak/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-.pytest_cache/
 .mypy_cache/
-.hypothesis/
-
-# PowerShell
-*.tmp
-*.log
-
-# Temp file from changes
-8mRm0JLoLu_20251117_124357.txt
-```
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
+.gradle/
