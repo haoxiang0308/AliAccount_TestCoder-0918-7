@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore since only a source code file (.cpp) was added without any build artifacts, dependencies, or temporary files.
+Nothing to output - the change list contains only a source code file (.hs) which should not be ignored.
