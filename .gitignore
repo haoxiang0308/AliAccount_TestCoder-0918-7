@@ -1,1 +1,40 @@
-Nothing should be ignored in this case, as only a single Java source file was added without any build artifacts, dependencies, or temporary files.
+# Elixir/Erlang specific ignores
+*.beam
+*.ez
+ebin/
+_build/
+cover/
+erl_crash.dump
+*.plt
+*.dump
+
+# Dependencies
+deps/
+_node_version.txt
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Coverage
+cover/
+
+# Test files
+test/fixtures/
+test/support/
