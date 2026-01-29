@@ -1,29 +1,20 @@
-# MATLAB/Octave
-*.m~
-
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Logs and temp files
-*.log
+```
+# Temporary files
 *.tmp
-*.swp
 
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
+# Logs
+*.log
+
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # Python
 __pycache__/
@@ -33,13 +24,34 @@ __pycache__/
 .Python
 *.so
 
-# Build directories
+# Build artifacts
 build/
 dist/
-target/
-*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
 
-# Compression files
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+coverage/
+htmlcov/
+.coverage
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -62,16 +74,4 @@ target/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Testing
-.mypy_cache/
-.pytest_cache/
+```
