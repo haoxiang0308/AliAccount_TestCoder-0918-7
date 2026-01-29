@@ -1,0 +1,22 @@
+# Makefile для компиляции программы на C
+
+CC = gcc
+CFLAGS = -Wall -Wextra -std=c99
+
+# Целевой файл
+TARGET = program
+
+# Исходный файл
+SRC = main.c
+
+# Правило компиляции
+all: $(TARGET)
+
+$(TARGET): $(SRC)
+	$(CC) $(CFLAGS) -o $(TARGET) $(SRC)
+
+# Очистка
+clean:
+	rm -f $(TARGET)
+
+.PHONY: all clean
