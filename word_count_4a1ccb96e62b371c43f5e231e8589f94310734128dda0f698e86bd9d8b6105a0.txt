@@ -1,0 +1,15 @@
+Contagem de palavras:
+==============================
+
+comer: 1
+de: 1
+do: 1
+gato: 2
+gosta: 1
+nada: 1
+no: 1
+o: 4
+observa: 1
+peixe: 3
+rio: 1
+telhado: 1
