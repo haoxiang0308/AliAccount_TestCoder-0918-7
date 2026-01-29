@@ -1,1 +1,5 @@
-Nothing should be ignored in this case, as only a single Java source file was added without any build artifacts, dependencies, or temporary files.
+```ruby
+# No build artifacts, dependencies, or temp files detected in changes
+# Only source file ruby_inheritance_example.rb was added
+# No ignores needed
+```
