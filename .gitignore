@@ -1,46 +1,23 @@
-```rust
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-target/
+```
+# Zig build artifacts
+zig-cache/
+zig-out/
+*.zig-cache
 
 # Dependencies
-Cargo.lock
-vendor/
-.cargo/
+deps/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Rust-specific
-**/*.rs.bk
-```
-
- ownership_demo.rs is a source file and shouldn't be ignored, so no need to add it to .gitignore. However, since we're dealing with a Rust project (as indicated by the .rs file), I've included common Rust-related ignore patterns like target/ directory, Cargo.lock (though this wasn't in the original, it's common), and other typical Rust build artifacts. Wait, let me reconsider - the file ownership_demo.rs is just a regular source file that was added, and there are no build artifacts or temporary files in the changes list. According to rule 6, if the change list contains only source files with no build artifacts, dependencies, or temp files, the output should be empty.
-
-```rust
-
+# Editors
+.vscode/
+.idea/
+*.swp
 ```
