@@ -1,0 +1,40 @@
+{
+  "pedido": {
+    "id": "PED-2024-001",
+    "data": "2024-04-14T15:30:00Z",
+    "cliente": {
+      "id": "CLI-789",
+      "nome": "Maria Silva",
+      "email": "maria.silva@email.com",
+      "endereco": {
+        "rua": "Rua das Flores, 123",
+        "cidade": "São Paulo",
+        "estado": "SP",
+        "cep": "01234-567"
+      }
+    },
+    "itens": [
+      {
+        "produto_id": "PROD-001",
+        "nome": "Notebook Gamer",
+        "quantidade": 1,
+        "preco_unitario": 4500.00,
+        "subtotal": 4500.00
+      },
+      {
+        "produto_id": "PROD-002",
+        "nome": "Mouse Wireless",
+        "quantidade": 2,
+        "preco_unitario": 150.00,
+        "subtotal": 300.00
+      }
+    ],
+    "pagamento": {
+      "metodo": "cartao_credito",
+      "parcelas": 3,
+      "status": "aprovado"
+    },
+    "total": 4800.00,
+    "status": "em_processamento"
+  }
+}
