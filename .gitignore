@@ -1,1 +1,7 @@
-Nothing should be ignored based on the provided file changes. The added file 'imoijnnl.py' is a source code file that should be tracked in version control.
+```
+# R-specific files
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
+```
