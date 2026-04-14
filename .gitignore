@@ -1,1 +1,21 @@
-Nothing to output - the added files (`grades_3689.lua`, `student_grades.lua`) are source code files and do not require any additional ignore rules.
+```
+# Temporary and generated files
+*.tmp
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+
+# Shell scripts (if generated)
+script_*.sh
+```
