@@ -1,1 +1,50 @@
-(empty)
+```
+# Ruby specific
+*.gem
+*.rbc
+coverage/
+InstalledFiles
+pkg/
+spec/reports/
+test/tmp/
+test/version_tmp/
+*.so
+*.o
+*.pyc
+*.pyo
+__pycache__/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Dependencies
+node_modules/
+vendor/bundle/
+.bundle/
+
+# Build artifacts
+build/
+dist/
+*.gem
+*.so
+*.o
+*.pyc
+*.pyo
+__pycache__/
+
+# Logs
+*.log
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# OS generated
+.DS_Store
+Thumbs.db
+```
